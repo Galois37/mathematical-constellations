@@ -5,6 +5,7 @@ import seedData from './data.js';
 import { branches, branchById, modes, relationNames, searchNodes, filterGraph, graphMetrics, nodeYear, endpointId } from './catalog.js';
 import { Observatory } from './graph';
 import { CanvasObservatory } from './canvas-graph';
+import type { GraphCallbacks } from './interaction';
 import type { AtlasData, AtlasNode, AtlasLink, BranchId, Filters, Relation, ViewMode } from './types';
 
 const $ = <T extends HTMLElement = HTMLElement>(id:string):T => {const e=document.getElementById(id);if(!e)throw new Error(`Missing interface element: ${id}`);return e as T;};
@@ -16,6 +17,8 @@ let nodeMap:Map<string,AtlasNode>;
 let metrics:ReturnType<typeof graphMetrics>;
 let mode:ViewMode='concept';
 let selected:AtlasNode|null=null;
+let pinned:AtlasNode|null=null;
+let visibleIds=new Set<string>();
 let observatory:Observatory|CanvasObservatory|null=null;
 let filters:Filters;
 let minYear=1700,maxYear=2026;
@@ -43,9 +46,42 @@ function renderRange(){
   inputMin.setAttribute('aria-valuetext',`${filters.from} 年`);inputMax.setAttribute('aria-valuetext',`${filters.to} 年`);
   document.querySelector('.range-ticks')!.innerHTML=`<span>${minYear}</span><span>1800</span><span>1900</span><span>${maxYear}</span>`;
 }
-function updateGraph(resetCamera=false){
+function renderSelectionStatus(){
+  const pinStatus=$('pin-status');
+  pinStatus.hidden=!pinned;
+  if(pinned){
+    pinStatus.dataset.nodeId=pinned.id;
+    $('pin-message').textContent=`已锁定 · ${pinned.name}${visibleIds.has(pinned.id)?'':'（当前视图未显示）'}`;
+  }else{
+    delete pinStatus.dataset.nodeId;
+    $('pin-message').textContent='';
+  }
+  const detailPin=$('pin-detail');
+  const detailPinned=!!selected&&selected.id===pinned?.id;
+  detailPin.setAttribute('aria-pressed',String(detailPinned));
+  detailPin.classList.toggle('is-active',detailPinned);
+  detailPin.title=detailPinned?'解除当前星点锁定':'锁定当前星点';
+
+  const notice=$('detail-visibility');
+  notice.hidden=!selected||visibleIds.has(selected.id);
+  if(!notice.hidden)notice.textContent=mode==='genealogy'&&selected?.kind==='theory'
+    ? '学术谱系仅显示数学家，这项理论的详情已保留。'
+    : '当前筛选隐藏了这颗星，调整学科或年代可重新显示。';
+}
+function setPinned(node:AtlasNode|null){
+  pinned=node;
+  observatory?.setPinned(node?.id??null);
+  renderSelectionStatus();
+}
+function togglePin(id:string){
+  const node=nodeMap.get(id);
+  if(node)setPinned(pinned?.id===id?null:node);
+}
+function updateGraph(reframe=false){
+  hideTooltip();
   const view=filterGraph(data,mode,filters) as {nodes:AtlasNode[],links:Relation[]};
-  if(selected&&!view.nodes.some(n=>n.id===selected!.id))closeDetail();
+  const previouslyVisible=visibleIds;
+  visibleIds=new Set(view.nodes.map(n=>n.id));
   observatory?.setData(view.nodes,view.links,mode);
   $('view-caption').textContent=modes[mode].title;
   $('mode-description').textContent=modes[mode].description;
@@ -56,9 +92,12 @@ function updateGraph(resetCamera=false){
   if(!view.nodes.length){$('empty-state').innerHTML='<h2>这一片星空暂时安静</h2><p>当前学科与年代没有交集，请调整筛选。</p><button class="source-link" data-action="reset">恢复完整星图</button>';$('empty-state').hidden=false;}
   else if(graphFailed){renderFallback(view.nodes);}
   else $('empty-state').hidden=true;
-  if(resetCamera)observatory?.resetCamera();
+  renderSelectionStatus();
+  const target=[selected,pinned].find(node=>node&&visibleIds.has(node.id));
+  if(target&&(reframe||!previouslyVisible.has(target.id)))observatory?.frameNode(target.id);
+  else if(reframe)observatory?.resetCamera();
 }
-function setMode(next:ViewMode){if(mode===next)return;mode=next;hideTooltip();closeDetail();setRotation(false);updateGraph(true);}
+function setMode(next:ViewMode){if(mode===next)return;mode=next;hideTooltip();setRotation(false);updateGraph(true);}
 function resetFilters(){filters.branches=new Set(branches.map(b=>b.id as BranchId));filters.from=minYear;filters.to=maxYear;filters.influences=filters.collaborators=true;$<HTMLInputElement>('include-influences').checked=true;$<HTMLInputElement>('include-collaborators').checked=true;renderBranches();renderRange();updateGraph(true);}
 function hideTooltip(){$('node-tooltip').hidden=true;}
 function tooltipPosition(){const t=$('node-tooltip');t.style.left=`${Math.max(12,Math.min(innerWidth-t.offsetWidth-16,mouse.x+18))}px`;t.style.top=`${Math.max(12,Math.min(innerHeight-t.offsetHeight-16,mouse.y+18))}px`;}
@@ -100,12 +139,12 @@ function selectNode(id:string,writeHash=true){
   if(!filters.branches.has(node.branch)){filters.branches.add(node.branch);changed=true;}
   const year=nodeYear(node)!;if(year<filters.from){filters.from=year;changed=true;}if(year>filters.to){filters.to=year;changed=true;}
   if(changed){renderBranches();renderRange();updateGraph();toast('已调整筛选，显示所选星点。');}
-  selected=node;renderDetail(node);$('detail-panel').hidden=false;$('detail-panel').dataset.nodeId=id;
+  selected=node;renderDetail(node);$('detail-panel').hidden=false;$('detail-panel').dataset.nodeId=id;renderSelectionStatus();
   searchResults.hidden=true;search.setAttribute('aria-expanded','false');$('sidebar').classList.remove('is-open');$('mobile-filters').setAttribute('aria-expanded','false');
   hideTooltip();setRotation(false);observatory?.focus(id);
   if(writeHash)history.replaceState(null,'',`${location.pathname}${location.search}#${encodeURIComponent(id)}`);
 }
-function closeDetail(clearHash=true){selected=null;$('detail-panel').hidden=true;delete $('detail-panel').dataset.nodeId;observatory?.clearSelection();if(clearHash&&location.hash)history.replaceState(null,'',`${location.pathname}${location.search}`);}
+function closeDetail(clearHash=true){selected=null;$('detail-panel').hidden=true;delete $('detail-panel').dataset.nodeId;observatory?.clearSelection();renderSelectionStatus();if(clearHash&&location.hash)history.replaceState(null,'',`${location.pathname}${location.search}`);}
 function renderSearch(){
   results=searchNodes(data.nodes,search.value,10) as AtlasNode[];searchIndex=0;
   if(!search.value.trim()){searchResults.hidden=true;search.setAttribute('aria-expanded','false');return;}
@@ -116,7 +155,7 @@ function setSearchIndex(index:number){if(!results.length)return;searchIndex=(ind
 function setRotation(on:boolean){rotate=on;observatory?.setRotation(on);$('toggle-rotation').setAttribute('aria-pressed',String(on));$('toggle-rotation').classList.toggle('is-active',on);$('toggle-rotation').setAttribute('aria-label',on?'暂停自动旋转':'开启自动旋转');}
 function renderAbout(){
   const qids=data.nodes.filter(n=>n.qid).length,advisors=data.links.filter(l=>l.type==='advisor').length,verified=data.links.filter(l=>l.verification==='wikidata').length;
-  $('about-content').innerHTML=`<p>这是一部可以漫游的数学思想地图。${data.nodes.filter(n=>n.kind==='person').length} 位数学家与 ${data.nodes.filter(n=>n.kind==='theory').length} 项理论，通过 ${data.links.length} 条有来源的关系相连。</p><h3>阅读星图</h3><p>球形代表数学家，八面体代表理论。颜色表示主要研究分支；数学家的工作往往跨越多个领域。悬停查看邻近星点，点击打开详情；详情标签可以继续漫游。</p><p>在学术谱系中，粒子沿博士导师至学生的方向流动。学术影响与合作可以分别关闭。时间轴以人物出生年、理论的代表性形成或发表年份定位。</p><h3>数据与尺度</h3><p>收录 ${advisors} 条博士师承；${verified} 条关系带有 Wikidata 核对记录。${qids} 个节点关联了 Wikidata 实体。人物条目、结构化关系与人工整理的成果关联保留来源；Wikidata 仍可能有缺漏。</p><p>星点大小与亮度来自本图中的关系数量、博士后代与成果数量，经对数压缩后映射。它用于阅读网络，不是数学家的学术排名，也不是 Erdős 数。</p><h3>操作与快捷键</h3><p>左键拖动旋转，滚轮缩放，右键平移。触屏单指旋转、双指缩放和平移。按 <kbd>/</kbd> 搜索，按 <kbd>Esc</kbd> 关闭详情；搜索支持中英文、去重音与轻微英文拼写误差。Shift 点击学科可单独查看该分支。</p><div class="source-links"><a class="source-link" href="./data.json" download="mathematical-constellations-data.json">下载完整数据 JSON</a><a class="source-link" href="https://www.wikidata.org/wiki/Property:P184" target="_blank" rel="noopener noreferrer">博士导师属性 P184</a><a class="source-link" href="https://mathgenealogy.org/" target="_blank" rel="noopener noreferrer">Mathematics Genealogy Project</a></div><p class="data-note">数据库内的空白关系表示本次未收录，不能推断该关系不存在。理论日期取代表性节点，不表示一项理论在一年内完成。</p>`;
+  $('about-content').innerHTML=`<p>这是一部可以漫游的数学思想地图。${data.nodes.filter(n=>n.kind==='person').length} 位数学家与 ${data.nodes.filter(n=>n.kind==='theory').length} 项理论，通过 ${data.links.length} 条有来源的关系相连。</p><h3>阅读星图</h3><p>球形代表数学家，八面体代表理论。颜色表示主要研究分支；数学家的工作往往跨越多个领域。悬停查看邻近星点，点击打开详情；详情标签可以继续漫游。</p><p>在学术谱系中，粒子沿博士导师至学生的方向流动。学术影响与合作可以分别关闭。时间轴以人物出生年、理论的代表性形成或发表年份定位。</p><h3>数据与尺度</h3><p>收录 ${advisors} 条博士师承；${verified} 条关系带有 Wikidata 核对记录。${qids} 个节点关联了 Wikidata 实体。人物条目、结构化关系与人工整理的成果关联保留来源；Wikidata 仍可能有缺漏。</p><p>星点大小与亮度来自本图中的关系数量、博士后代与成果数量，经对数压缩后映射。它用于阅读网络，不是数学家的学术排名，也不是 Erdős 数。</p><h3>操作与快捷键</h3><p>左键拖动旋转，滚轮缩放，右键拖动平移。右键点击星点或使用详情中的锁定按钮，可固定该星点及其相邻连线。左键可继续探索。再次右键同一星点或按 <kbd>Esc</kbd> 解除锁定。触屏单指旋转、双指缩放和平移。按 <kbd>/</kbd> 搜索；搜索支持中英文、去重音与轻微英文拼写误差。Shift 点击学科可单独查看该分支。</p><div class="source-links"><a class="source-link" href="./data.json" download="mathematical-constellations-data.json">下载完整数据 JSON</a><a class="source-link" href="https://www.wikidata.org/wiki/Property:P184" target="_blank" rel="noopener noreferrer">博士导师属性 P184</a><a class="source-link" href="https://mathgenealogy.org/" target="_blank" rel="noopener noreferrer">Mathematics Genealogy Project</a></div><p class="data-note">数据库内的空白关系表示本次未收录，不能推断该关系不存在。理论日期取代表性节点，不表示一项理论在一年内完成。</p>`;
 }
 function renderFallback(nodes:AtlasNode[]){$('empty-state').classList.add('fallback-state');$('empty-state').innerHTML=`<h2>以目录方式继续探索</h2><p>当前设备未能启用 WebGL。搜索、筛选与人物详情仍可使用。</p><div class="fallback-list">${nodes.slice(0,36).map(n=>`<button class="relation-tag" data-node="${escape(n.id)}">${escape(n.name)}</button>`).join('')}</div>`;$('empty-state').hidden=false;}
 
@@ -148,11 +187,24 @@ function bindEvents(){
   inputMin.addEventListener('input',()=>rangeChanged('min'));inputMax.addEventListener('input',()=>rangeChanged('max'));
   $('reset-filters').addEventListener('click',resetFilters);$('include-influences').addEventListener('change',e=>{filters.influences=(e.target as HTMLInputElement).checked;updateGraph();});$('include-collaborators').addEventListener('change',e=>{filters.collaborators=(e.target as HTMLInputElement).checked;updateGraph();});
   search.setAttribute('role','combobox');search.setAttribute('aria-expanded','false');search.addEventListener('input',renderSearch);search.addEventListener('focus',()=>{if(search.value)renderSearch();});
-  search.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();setSearchIndex(searchIndex+1);}else if(e.key==='ArrowUp'){e.preventDefault();setSearchIndex(searchIndex-1);}else if(e.key==='Enter'&&results[searchIndex]){e.preventDefault();selectNode(results[searchIndex].id);}else if(e.key==='Escape'){searchResults.hidden=true;search.blur();}});
+  search.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();setSearchIndex(searchIndex+1);}else if(e.key==='ArrowUp'){e.preventDefault();setSearchIndex(searchIndex-1);}else if(e.key==='Enter'&&results[searchIndex]){e.preventDefault();selectNode(results[searchIndex].id);}});
   document.addEventListener('click',e=>{const target=e.target as Element;const node=target.closest<HTMLElement>('[data-node]');if(node){selectNode(node.dataset.node!);return;}if(!target.closest('#sidebar')){searchResults.hidden=true;search.setAttribute('aria-expanded','false');}const action=target.closest<HTMLElement>('[data-action]')?.dataset.action;if(action==='reset')resetFilters();if(action==='share'&&selected){navigator.clipboard.writeText(location.href).then(()=>toast('已复制星点链接。')).catch(()=>toast('可直接复制地址栏中的星点链接。'));}});
-  document.addEventListener('keydown',e=>{const typing=e.target instanceof HTMLInputElement||e.target instanceof HTMLTextAreaElement;if(e.key==='/'&&!typing&&!dialog.open){e.preventDefault();$('sidebar').classList.add('is-open');$('mobile-filters').setAttribute('aria-expanded','true');search.focus();}if(e.key==='Escape'&&!dialog.open){if(!searchResults.hidden){searchResults.hidden=true;}else closeDetail();$('sidebar').classList.remove('is-open');$('mobile-filters').setAttribute('aria-expanded','false');}});
+  document.addEventListener('keydown',e=>{
+    const typing=e.target instanceof HTMLInputElement||e.target instanceof HTMLTextAreaElement;
+    if(e.key==='/'&&!typing&&!dialog.open){e.preventDefault();$('sidebar').classList.add('is-open');$('mobile-filters').setAttribute('aria-expanded','true');search.focus();}
+    if(e.key!=='Escape'||dialog.open||e.repeat)return;
+    if(pinned){e.preventDefault();setPinned(null);return;}
+    if(!searchResults.hidden){searchResults.hidden=true;search.setAttribute('aria-expanded','false');search.blur();}
+    else closeDetail();
+    $('sidebar').classList.remove('is-open');$('mobile-filters').setAttribute('aria-expanded','false');
+  });
   document.addEventListener('pointermove',e=>{mouse={x:e.clientX,y:e.clientY};if(!$('node-tooltip').hidden)tooltipPosition();});
   $('close-detail').addEventListener('click',()=>closeDetail());$('zoom-in').addEventListener('click',()=>observatory?.zoom(.76));$('zoom-out').addEventListener('click',()=>observatory?.zoom(1.32));$('reset-camera').addEventListener('click',()=>{closeDetail();setRotation(false);observatory?.resetCamera();});
+  $('pin-detail').addEventListener('click',()=>{if(selected)togglePin(selected.id);});
+  $('unlock-pin').addEventListener('click',()=>{
+    setPinned(null);
+    (selected?$('pin-detail'):document.querySelector<HTMLButtonElement>('[data-mode][aria-pressed="true"]'))?.focus();
+  });
   $('toggle-rotation').addEventListener('click',()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches){toast('已遵循设备的“减少动态效果”设置。');return;}setRotation(!rotate);});
   $('toggle-labels').addEventListener('click',()=>{showLabels=!showLabels;observatory?.setLabels(showLabels);$('toggle-labels').setAttribute('aria-pressed',String(showLabels));$('toggle-labels').classList.toggle('is-active',showLabels);$('toggle-labels').setAttribute('aria-label',showLabels?'隐藏节点名称':'显示节点名称');});
   $('random-node').addEventListener('click',()=>{const visible=filterGraph(data,mode,filters).nodes;if(!visible.length)return toast('请先选择一个学科或扩大年代范围。');selectNode(visible[Math.floor(Math.random()*visible.length)].id);});
@@ -169,7 +221,7 @@ async function boot(){
   minYear=Math.min(1700,...data.nodes.map(n=>nodeYear(n)??1700));maxYear=Math.max(2026,...data.nodes.map(n=>nodeYear(n)??2026));
   filters={branches:new Set(branches.map(b=>b.id as BranchId)),from:minYear,to:maxYear,influences:true,collaborators:true};
   updateCounts();renderBranches();renderRange();renderAbout();bindEvents();
-  const callbacks={onNode:(n:AtlasNode)=>selectNode(n.id),onHover:hoverNode,onLinkHover:hoverLink,onBackground:()=>{hideTooltip();searchResults.hidden=true;}};
+  const callbacks:GraphCallbacks={onNode:n=>selectNode(n.id),onPin:n=>togglePin(n.id),onHover:hoverNode,onLinkHover:hoverLink,onBackground:()=>{hideTooltip();searchResults.hidden=true;}};
   try{observatory=new Observatory($('graph'),data.nodes,metrics,callbacks);$('graph').dataset.renderer='webgl';}catch(error){console.warn('WebGL unavailable; using perspective Canvas renderer.',error);try{observatory=new CanvasObservatory($('graph'),data.nodes,metrics,callbacks);$('graph').dataset.renderer='canvas-perspective';}catch(fallbackError){console.error('Rendering unavailable:',fallbackError);graphFailed=true;}}
   updateGraph();observatory?.resetCamera(false);$('loading-screen').hidden=true;
   const initial=decodeURIComponent(location.hash.slice(1));if(nodeMap.has(initial))selectNode(initial,false);

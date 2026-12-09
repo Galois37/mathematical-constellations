@@ -124,6 +124,10 @@
         <div class="canvas-heading-copy">
           <div class="canvas-heading-topline"><span id="view-caption">思想星图 <span class="caption-separator">/</span> CONCEPTUAL NETWORK</span><span id="visible-count" class="visible-count"></span></div>
           <p id="mode-description">数学家与理论之间，思想的联结渐次显现。</p>
+          <div id="pin-status" class="pin-status glass-panel" hidden>
+            <span id="pin-message" role="status"></span>
+            <button id="unlock-pin" type="button" title="再次右键同一星点或按 Esc">解除锁定</button>
+          </div>
         </div>
       </div>
 
@@ -170,12 +174,19 @@
 
       <footer class="canvas-footer">
         <span class="footer-coordinate">MATHEMATICS, CONNECTED.</span>
-        <p class="gesture-guide"><span>拖动旋转</span><i>·</i><span>滚轮缩放</span><i>·</i><span>右键平移</span><i>·</i><span>点击探索</span></p>
+        <p class="gesture-guide"><span>拖动旋转</span><i>·</i><span>滚轮缩放</span><i>·</i><span>右键锁定 / 拖动平移</span><i>·</i><span>点击探索</span></p>
         <span class="footer-edition">EST. 1707 — PRESENT</span>
       </footer>
 
       <aside id="detail-panel" class="detail-panel glass-panel" aria-label="节点详情" hidden>
-        <div class="detail-topbar"><span>THE OBSERVATION ROOM</span><button id="close-detail" class="icon-button" type="button" aria-label="关闭详情"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+        <div class="detail-topbar">
+          <span>THE OBSERVATION ROOM</span>
+          <div class="detail-actions">
+            <button id="pin-detail" class="icon-button" type="button" aria-label="锁定当前星点" aria-pressed="false" title="锁定当前星点"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 10V7a4 4 0 0 1 8 0v3"/><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M12 14v3"/></svg></button>
+            <button id="close-detail" class="icon-button" type="button" aria-label="关闭详情"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+          </div>
+        </div>
+        <p id="detail-visibility" class="detail-visibility" role="status" hidden></p>
         <div id="detail-content" class="detail-content"></div>
         <div class="detail-footer"><span class="detail-footer-mark">✧</span><span>每一次联结，都是思想的延伸</span></div>
       </aside>
