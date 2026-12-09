@@ -32,3 +32,5 @@
 2026-12-09 从已发布的预览源码迁移到公开仓库 `Galois37/mathematical-constellations`。原预览在本机 Chrome 中进入了 WebGL 渲染路径，可以看到星点辉光。正式构建保留相对资源路径，发布到 [GitHub Pages](https://galois37.github.io/mathematical-constellations/) 的项目子路径。构建与发布状态见 [部署工作流](https://github.com/Galois37/mathematical-constellations/actions/workflows/deploy.yml)。
 
 为提高首屏可读性，降低思想星图中跨学科连线的默认亮度，并给节点名称增加基于屏幕位置的碰撞避让。WebGL 与兼容渲染器都为窄屏详情面板预留了相机焦点空间。画布与辉光合成器使用同一像素比上限。
+
+正式站验收补充了画布与详情面板之间的指针边界处理，并同步清理因切换视图或日期筛选而关闭的详情链接。为便于复测，在网址加 `?diagnostics=1`，可从 `#graph` 的 `data-fps` 与 `data-frame-p95-ms` 读取 60 帧滚动采样。采样按浏览器动画帧回调统计，适合比较同一设备中的交互场景。

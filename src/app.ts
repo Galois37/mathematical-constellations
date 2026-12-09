@@ -45,7 +45,7 @@ function renderRange(){
 }
 function updateGraph(resetCamera=false){
   const view=filterGraph(data,mode,filters) as {nodes:AtlasNode[],links:Relation[]};
-  if(selected&&!view.nodes.some(n=>n.id===selected!.id))closeDetail(false);
+  if(selected&&!view.nodes.some(n=>n.id===selected!.id))closeDetail();
   observatory?.setData(view.nodes,view.links,mode);
   $('view-caption').textContent=modes[mode].title;
   $('mode-description').textContent=modes[mode].description;
@@ -58,7 +58,7 @@ function updateGraph(resetCamera=false){
   else $('empty-state').hidden=true;
   if(resetCamera)observatory?.resetCamera();
 }
-function setMode(next:ViewMode){if(mode===next)return;mode=next;hideTooltip();closeDetail(false);setRotation(false);updateGraph(true);}
+function setMode(next:ViewMode){if(mode===next)return;mode=next;hideTooltip();closeDetail();setRotation(false);updateGraph(true);}
 function resetFilters(){filters.branches=new Set(branches.map(b=>b.id as BranchId));filters.from=minYear;filters.to=maxYear;filters.influences=filters.collaborators=true;$<HTMLInputElement>('include-influences').checked=true;$<HTMLInputElement>('include-collaborators').checked=true;renderBranches();renderRange();updateGraph(true);}
 function hideTooltip(){$('node-tooltip').hidden=true;}
 function tooltipPosition(){const t=$('node-tooltip');t.style.left=`${Math.max(12,Math.min(innerWidth-t.offsetWidth-16,mouse.x+18))}px`;t.style.top=`${Math.max(12,Math.min(innerHeight-t.offsetHeight-16,mouse.y+18))}px`;}
@@ -120,6 +120,25 @@ function renderAbout(){
 }
 function renderFallback(nodes:AtlasNode[]){$('empty-state').classList.add('fallback-state');$('empty-state').innerHTML=`<h2>以目录方式继续探索</h2><p>当前设备未能启用 WebGL。搜索、筛选与人物详情仍可使用。</p><div class="fallback-list">${nodes.slice(0,36).map(n=>`<button class="relation-tag" data-node="${escape(n.id)}">${escape(n.name)}</button>`).join('')}</div>`;$('empty-state').hidden=false;}
 
+function sampleFrameRate(graph:HTMLElement){
+  let previous=0;
+  let intervals:number[]=[];
+  function sample(time:number){
+    if(previous)intervals.push(time-previous);
+    previous=time;
+    if(intervals.length===60){
+      const elapsed=intervals.reduce((sum,interval)=>sum+interval,0);
+      const sorted=intervals.slice().sort((a,b)=>a-b);
+      graph.dataset.fps=(60000/elapsed).toFixed(1);
+      graph.dataset.frameP95Ms=sorted[56].toFixed(1);
+      intervals=[];
+    }
+    requestAnimationFrame(sample);
+  }
+  document.addEventListener('visibilitychange',()=>{previous=0;intervals=[];});
+  requestAnimationFrame(sample);
+}
+
 function bindEvents(){
   document.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode as ViewMode)));
   $('branch-filters').addEventListener('click',e=>{const button=(e.target as Element).closest<HTMLButtonElement>('[data-branch]');if(!button)return;const branch=button.dataset.branch as BranchId;if((e as MouseEvent).shiftKey)filters.branches=new Set([branch]);else if(filters.branches.has(branch))filters.branches.delete(branch);else filters.branches.add(branch);renderBranches();updateGraph();});
@@ -154,5 +173,6 @@ async function boot(){
   try{observatory=new Observatory($('graph'),data.nodes,metrics,callbacks);$('graph').dataset.renderer='webgl';}catch(error){console.warn('WebGL unavailable; using perspective Canvas renderer.',error);try{observatory=new CanvasObservatory($('graph'),data.nodes,metrics,callbacks);$('graph').dataset.renderer='canvas-perspective';}catch(fallbackError){console.error('Rendering unavailable:',fallbackError);graphFailed=true;}}
   updateGraph();observatory?.resetCamera(false);$('loading-screen').hidden=true;
   const initial=decodeURIComponent(location.hash.slice(1));if(nodeMap.has(initial))selectNode(initial,false);
+  if(new URLSearchParams(location.search).get('diagnostics')==='1')sampleFrameRate($('graph'));
 }
 boot().catch(error=>{console.error(error);$('loading-status').textContent='星图未能载入，请刷新页面重试。';});

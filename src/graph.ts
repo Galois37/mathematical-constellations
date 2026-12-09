@@ -42,6 +42,7 @@ export class Observatory {
   private mode: ViewMode='concept';
   private selected: string|null=null;
   private hovered: string|null=null;
+  private pointerOverGraph=false;
   private labels=true;
   private rotating=false;
   private reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -64,6 +65,7 @@ export class Observatory {
   constructor(private element:HTMLElement, nodes:AtlasNode[], private metrics:{degree:Map<string,number>;descendants:Map<string,number>;works:Map<string,number>}, callbacks:Observatory['observerCallbacks']) {
     this.nodeMap=new Map(nodes.map(n=>[n.id,{...n}])); this.observerCallbacks=callbacks;
     this.graph=new ForceGraph3D(element,{controlType:'orbit',rendererConfig:{antialias:true,alpha:true,powerPreference:'high-performance'}}) as unknown as ForceGraph3DInstance<AtlasNode,AtlasLink>;
+    const isGraphClick=(event:MouseEvent)=>element.contains(document.elementFromPoint(event.clientX,event.clientY));
     this.graph.backgroundColor('#00000000').showNavInfo(false).nodeLabel('').linkLabel('').enableNodeDrag(false)
       .nodeThreeObject(n=>this.createNode(n)).linkOpacity(1).linkWidth(l=>this.edgeFocused(l)?.55:0)
       .linkColor(l=>this.linkColor(l)).linkCurvature(l=>l.type==='collaborator'?.13:l.type==='influence'?.08:.025)
@@ -71,13 +73,23 @@ export class Observatory {
       .linkDirectionalParticleColor(l=>branchById.get(this.nodeMap.get(endpointId(l.target))!.branch)?.color||'#d6c29b')
       .linkDirectionalArrowLength(l=>this.mode==='genealogy' && l.type==='advisor'?2.2:0)
       .linkDirectionalArrowRelPos(.94).linkDirectionalArrowColor(()=> '#c5b88f')
-      .onNodeClick(n=>callbacks.onNode(n)).onNodeHover(n=>{this.hovered=n?.id||null;this.highlight();callbacks.onHover(n);element.style.cursor=n?'pointer':'grab';})
-      .onLinkHover(l=>callbacks.onLinkHover(l)).onBackgroundClick(()=>callbacks.onBackground())
+      .onNodeClick((node,event)=>{if(isGraphClick(event))callbacks.onNode(node);})
+      .onNodeHover(node=>{if(!this.pointerOverGraph||this.fly)return;this.hovered=node?.id||null;this.highlight();callbacks.onHover(node);element.style.cursor=node?'pointer':'grab';})
+      .onLinkHover(link=>{if(this.pointerOverGraph&&!this.fly)callbacks.onLinkHover(link);})
+      .onBackgroundClick(event=>{if(isGraphClick(event))callbacks.onBackground();})
       .warmupTicks(40).cooldownTicks(180).d3AlphaDecay(.025).d3VelocityDecay(.58);
+    element.addEventListener('pointerenter',()=>{this.pointerOverGraph=true;});
+    element.addEventListener('pointerleave',()=>{
+      this.pointerOverGraph=false;
+      this.hovered=null;
+      this.highlight();
+      callbacks.onHover(null);
+    });
     const renderer=this.graph.renderer(); renderer.outputColorSpace=THREE.SRGBColorSpace;
     const composer=this.graph.postProcessingComposer();
     this.bloom=new UnrealBloomPass(new THREE.Vector2(element.clientWidth,element.clientHeight),.38,.5,.3);
     composer.addPass(this.bloom);
+    element.dataset.bloom=String(this.bloom.enabled);
     const controls=this.graph.controls() as Orbit; controls.enableDamping=true;controls.dampingFactor=.08;controls.autoRotateSpeed=.18;controls.minDistance=35;controls.maxDistance=3000;
     controls.addEventListener('start',()=>{this.fly=null;});
     this.graph.d3Force('charge')?.strength(-22);
