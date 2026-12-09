@@ -5,7 +5,7 @@ import { branchById, branches, endpointId } from './catalog.js';
 import type { AtlasNode, AtlasLink, Relation, ViewMode, BranchId } from './types';
 
 type Vec = { x: number; y: number; z: number };
-type Visual = { group: THREE.Group; body: THREE.Mesh; halo: THREE.Sprite; ring: THREE.Mesh; label?: HTMLSpanElement; radius: number };
+type Visual = { group: THREE.Group; body: THREE.Mesh; halo: THREE.Sprite; label?: HTMLSpanElement; radius: number };
 type LabelBox = { left: number; right: number; top: number; bottom: number };
 type Orbit = { target: THREE.Vector3; autoRotate: boolean; autoRotateSpeed: number; enableDamping: boolean; dampingFactor: number; minDistance: number; maxDistance: number; addEventListener: (event: string, callback: () => void) => void; };
 const C = [[-220,145,40],[-40,210,-90],[235,95,0],[210,-135,70],[-10,-180,-60],[-240,-100,70],[-350,65,-90],[30,5,-170]];
@@ -49,7 +49,7 @@ export class Observatory {
   private haloTexture=glowTexture();
   private sphereGeometry=new THREE.SphereGeometry(1,12,10);
   private theoryGeometry=new THREE.OctahedronGeometry(1,0);
-  private ringGeometry=new THREE.RingGeometry(1.65,1.68,64);
+  private focusRing=new THREE.Mesh(new THREE.RingGeometry(1.65,1.68,64),new THREE.MeshBasicMaterial({transparent:true,opacity:.75,side:THREE.DoubleSide,depthWrite:false}));
   private timelineGroup=new THREE.Group();
   private animation=0;
   private needsHighlight=false;
@@ -66,7 +66,7 @@ export class Observatory {
     this.nodeMap=new Map(nodes.map(n=>[n.id,{...n}])); this.observerCallbacks=callbacks;
     this.graph=new ForceGraph3D(element,{controlType:'orbit',rendererConfig:{antialias:true,alpha:true,powerPreference:'high-performance'}}) as unknown as ForceGraph3DInstance<AtlasNode,AtlasLink>;
     const isGraphClick=(event:MouseEvent)=>element.contains(document.elementFromPoint(event.clientX,event.clientY));
-    this.graph.backgroundColor('#00000000').showNavInfo(false).nodeLabel('').linkLabel('').enableNodeDrag(false)
+    this.graph.backgroundColor('#00000000').showNavInfo(false).nodeLabel('').linkLabel('').enableNodeDrag(false).enablePointerInteraction(false)
       .nodeThreeObject(n=>this.createNode(n)).linkOpacity(1).linkWidth(l=>this.edgeFocused(l)?.55:0)
       .linkColor(l=>this.linkColor(l)).linkCurvature(l=>l.type==='collaborator'?.13:l.type==='influence'?.08:.025)
       .linkDirectionalParticles(l=>this.particles(l)).linkDirectionalParticleWidth(.8).linkDirectionalParticleSpeed(.003)
@@ -78,9 +78,10 @@ export class Observatory {
       .onLinkHover(link=>{if(this.pointerOverGraph&&!this.fly)callbacks.onLinkHover(link);})
       .onBackgroundClick(event=>{if(isGraphClick(event))callbacks.onBackground();})
       .warmupTicks(40).cooldownTicks(180).d3AlphaDecay(.025).d3VelocityDecay(.58);
-    element.addEventListener('pointerenter',()=>{this.pointerOverGraph=true;});
+    element.addEventListener('pointerenter',()=>{this.pointerOverGraph=true;this.graph.enablePointerInteraction(true);});
     element.addEventListener('pointerleave',()=>{
       this.pointerOverGraph=false;
+      this.graph.enablePointerInteraction(false);
       this.hovered=null;
       this.highlight();
       callbacks.onHover(null);
@@ -103,6 +104,8 @@ export class Observatory {
         node.vz=(node.vz||0)+(p.z-(node.z||0))*alpha*strength;
       }
     });
+    this.focusRing.visible=false;
+    this.graph.scene().add(this.focusRing);
     this.addEnvironment();
     this.labelLayer=document.createElement('div');this.labelLayer.className='cluster-labels';this.labelLayer.setAttribute('aria-hidden','true');element.append(this.labelLayer);
     for (const branch of branches) { const label=document.createElement('div');label.className='cluster-label';label.style.setProperty('--cluster-color',branch.color);label.innerHTML=`<span>${branch.nameEn}</span><small>${branch.name}</small>`;this.labelLayer.append(label);this.clusterLabels.set(branch.id as BranchId,label); }
@@ -151,8 +154,7 @@ export class Observatory {
     const body=new THREE.Mesh(node.kind==='person'?this.sphereGeometry:this.theoryGeometry,material);body.scale.setScalar(radius);group.add(body);
     if(node.kind==='theory')body.rotation.set(.3,.45,.2);
     const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:this.haloTexture,color,transparent:true,opacity:.62,depthWrite:false,blending:THREE.AdditiveBlending,toneMapped:false}));halo.scale.setScalar(radius*9);group.add(halo);
-    const ring=new THREE.Mesh(this.ringGeometry,new THREE.MeshBasicMaterial({color,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false}));ring.scale.setScalar(radius);group.add(ring);
-    const visual:Visual={group,body,halo,ring,radius};this.visuals.set(node.id,visual);this.needsHighlight=true;
+    const visual:Visual={group,body,halo,radius};this.visuals.set(node.id,visual);this.needsHighlight=true;
     return group;
   }
 
@@ -192,8 +194,13 @@ export class Observatory {
       const isActive=id===active,near=related?.has(id),dim=!!active&&!isActive&&!near;
       (visual.body.material as THREE.MeshBasicMaterial).opacity=dim?.14:1;
       visual.halo.material.opacity=dim?.055:isActive?.95:near?.8:.55;
-      (visual.ring.material as THREE.MeshBasicMaterial).opacity=isActive?.75:0;
       visual.body.scale.setScalar(visual.radius*(isActive?1.25:1));
+    }
+    const focused=active?this.visuals.get(active):undefined;
+    this.focusRing.visible=!!focused;
+    if(focused){
+      this.focusRing.material.color.copy((focused.body.material as THREE.MeshBasicMaterial).color);
+      this.focusRing.scale.setScalar(focused.radius);
     }
     if(this.labels){
       const candidates=this.visibleNodes.filter(node=>active?node.id===active||related?.has(node.id):featured.has(node.id));
@@ -275,11 +282,15 @@ export class Observatory {
     if(this.needsHighlight){this.needsHighlight=false;this.highlight();}
     if(this.fly){const elapsed=this.fly.duration?(performance.now()-this.fly.start)/this.fly.duration:1;const p=ease(Math.min(1,elapsed));this.graph.cameraPosition(mix(this.fly.from,this.fly.to,p),mix(this.fly.fromTarget,this.fly.target,p),0);if(elapsed>=1)this.fly=null;}
     const active=this.hovered||this.selected;
-    if(active)this.visuals.get(active)?.ring.quaternion.copy(this.graph.camera().quaternion);
+    const focused=active?this.nodeMap.get(active):undefined;
+    if(focused){
+      this.focusRing.position.set(focused.x||0,focused.y||0,focused.z||0);
+      this.focusRing.quaternion.copy(this.graph.camera().quaternion);
+    }
     const width=this.graph.width(),height=this.graph.height();
     if(this.labels)this.positionNodeLabels(width,height);
     if(this.mode==='concept'&&this.labels){for(const [id,label] of this.clusterLabels){const i=branches.findIndex(b=>b.id===id);const [x,y,z]=C[i];const point=this.graph.graph2ScreenCoords(x,y+124,z);const depth=this.labelPoint.set(x,y+124,z).project(this.graph.camera()).z;const visible=this.visibleNodes.some(n=>n.branch===id)&&depth>=-1&&depth<=1&&point.x>285&&point.x<width-90&&point.y>130&&point.y<height-175;label.style.display=visible?'block':'none';label.style.transform=`translate(${point.x}px,${point.y}px) translate(-50%,-50%)`;label.style.opacity=active?'.3':'.7';}}
   };
 
-  destroy(){cancelAnimationFrame(this.animation);this.resizeObserver.disconnect();this.graph._destructor();this.labelLayer.remove();this.bloom.dispose();this.haloTexture.dispose();this.sphereGeometry.dispose();this.theoryGeometry.dispose();this.ringGeometry.dispose();for(const v of this.visuals.values()){(v.body.material as THREE.Material).dispose();v.halo.material.dispose();(v.ring.material as THREE.Material).dispose();}}
+  destroy(){cancelAnimationFrame(this.animation);this.resizeObserver.disconnect();this.graph._destructor();this.labelLayer.remove();this.bloom.dispose();this.haloTexture.dispose();this.sphereGeometry.dispose();this.theoryGeometry.dispose();this.focusRing.geometry.dispose();this.focusRing.material.dispose();for(const v of this.visuals.values()){(v.body.material as THREE.Material).dispose();v.halo.material.dispose();}}
 }
