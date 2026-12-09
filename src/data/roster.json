@@ -1,0 +1,6927 @@
+[
+  {
+    "id": "euler",
+    "kind": "person",
+    "name": "欧拉",
+    "nameEn": "Leonhard Euler",
+    "born": 1707,
+    "died": 1783,
+    "country": "瑞士",
+    "branch": "analysis",
+    "wikiTitle": "Leonhard Euler",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leonhard_Euler",
+      "https://www.wikidata.org/wiki/Q7604"
+    ],
+    "aliases": [
+      "Euler",
+      "欧拉",
+      "Leonhard Euler"
+    ],
+    "wikidataId": "Q7604",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7604"
+  },
+  {
+    "id": "dalembert",
+    "kind": "person",
+    "name": "达朗贝尔",
+    "nameEn": "Jean le Rond d'Alembert",
+    "born": 1717,
+    "died": 1783,
+    "country": "法国",
+    "branch": "applied",
+    "wikiTitle": "Jean Le Rond d'Alembert",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Le_Rond_d%27Alembert",
+      "https://www.wikidata.org/wiki/Q153232"
+    ],
+    "aliases": [
+      "d'Alembert",
+      "达朗贝尔",
+      "Jean le Rond d'Alembert",
+      "Jean Le Rond d'Alembert"
+    ],
+    "wikidataId": "Q153232",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q153232"
+  },
+  {
+    "id": "lagrange",
+    "kind": "person",
+    "name": "拉格朗日",
+    "nameEn": "Joseph-Louis Lagrange",
+    "born": 1736,
+    "died": 1813,
+    "country": "意大利、法国",
+    "branch": "analysis",
+    "wikiTitle": "Joseph-Louis Lagrange",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange",
+      "https://www.wikidata.org/wiki/Q80222"
+    ],
+    "aliases": [
+      "Lagrange",
+      "拉格朗日",
+      "Joseph-Louis Lagrange"
+    ],
+    "wikidataId": "Q80222",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q80222"
+  },
+  {
+    "id": "laplace",
+    "kind": "person",
+    "name": "拉普拉斯",
+    "nameEn": "Pierre-Simon Laplace",
+    "born": 1749,
+    "died": 1827,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Pierre-Simon Laplace",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace",
+      "https://www.wikidata.org/wiki/Q44481"
+    ],
+    "aliases": [
+      "Laplace",
+      "拉普拉斯",
+      "Pierre-Simon Laplace"
+    ],
+    "wikidataId": "Q44481",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q44481"
+  },
+  {
+    "id": "legendre",
+    "kind": "person",
+    "name": "勒让德",
+    "nameEn": "Adrien-Marie Legendre",
+    "born": 1752,
+    "died": 1833,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "Adrien-Marie Legendre",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adrien-Marie_Legendre",
+      "https://www.wikidata.org/wiki/Q191021"
+    ],
+    "aliases": [
+      "Legendre",
+      "勒让德",
+      "Adrien-Marie Legendre"
+    ],
+    "wikidataId": "Q191021",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q191021"
+  },
+  {
+    "id": "gauss",
+    "kind": "person",
+    "name": "高斯",
+    "nameEn": "Carl Friedrich Gauss",
+    "born": 1777,
+    "died": 1855,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Carl Friedrich Gauss",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss",
+      "https://www.wikidata.org/wiki/Q6722"
+    ],
+    "aliases": [
+      "Gauss",
+      "高斯",
+      "Carl Friedrich Gauss"
+    ],
+    "wikidataId": "Q6722",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q6722"
+  },
+  {
+    "id": "poisson",
+    "kind": "person",
+    "name": "泊松",
+    "nameEn": "Siméon Denis Poisson",
+    "born": 1781,
+    "died": 1840,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Siméon Denis Poisson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sim%C3%A9on_Denis_Poisson",
+      "https://www.wikidata.org/wiki/Q190772"
+    ],
+    "aliases": [
+      "Poisson",
+      "泊松",
+      "Siméon Denis Poisson"
+    ],
+    "wikidataId": "Q190772",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q190772"
+  },
+  {
+    "id": "fourier",
+    "kind": "person",
+    "name": "傅里叶",
+    "nameEn": "Joseph Fourier",
+    "born": 1768,
+    "died": 1830,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Joseph Fourier",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Fourier",
+      "https://www.wikidata.org/wiki/Q8772"
+    ],
+    "aliases": [
+      "Fourier",
+      "傅里叶",
+      "Joseph Fourier"
+    ],
+    "wikidataId": "Q8772",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q8772"
+  },
+  {
+    "id": "bolzano",
+    "kind": "person",
+    "name": "波尔查诺",
+    "nameEn": "Bernard Bolzano",
+    "born": 1781,
+    "died": 1848,
+    "country": "波希米亚",
+    "branch": "analysis",
+    "wikiTitle": "Bernard Bolzano",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernard_Bolzano",
+      "https://www.wikidata.org/wiki/Q184735"
+    ],
+    "aliases": [
+      "Bolzano",
+      "波尔查诺",
+      "Bernard Bolzano"
+    ],
+    "wikidataId": "Q184735",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q184735"
+  },
+  {
+    "id": "cauchy",
+    "kind": "person",
+    "name": "柯西",
+    "nameEn": "Augustin-Louis Cauchy",
+    "born": 1789,
+    "died": 1857,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Augustin-Louis Cauchy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy",
+      "https://www.wikidata.org/wiki/Q8814"
+    ],
+    "aliases": [
+      "Cauchy",
+      "柯西",
+      "Augustin-Louis Cauchy"
+    ],
+    "wikidataId": "Q8814",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q8814"
+  },
+  {
+    "id": "lobachevsky",
+    "kind": "person",
+    "name": "罗巴切夫斯基",
+    "nameEn": "Nikolai Lobachevsky",
+    "born": 1792,
+    "died": 1856,
+    "country": "俄罗斯",
+    "branch": "geometry",
+    "wikiTitle": "Nikolai Lobachevsky",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nikolai_Lobachevsky",
+      "https://www.wikidata.org/wiki/Q129199"
+    ],
+    "aliases": [
+      "Lobachevsky",
+      "罗巴切夫斯基",
+      "Nikolai Lobachevsky"
+    ],
+    "wikidataId": "Q129199",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q129199"
+  },
+  {
+    "id": "babbage",
+    "kind": "person",
+    "name": "巴贝奇",
+    "nameEn": "Charles Babbage",
+    "born": 1791,
+    "died": 1871,
+    "country": "英国",
+    "branch": "applied",
+    "wikiTitle": "Charles Babbage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Babbage",
+      "https://www.wikidata.org/wiki/Q46633"
+    ],
+    "aliases": [
+      "Babbage",
+      "巴贝奇",
+      "Charles Babbage"
+    ],
+    "wikidataId": "Q46633",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q46633"
+  },
+  {
+    "id": "germain",
+    "kind": "person",
+    "name": "索菲·热尔曼",
+    "nameEn": "Sophie Germain",
+    "born": 1776,
+    "died": 1831,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "Sophie Germain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sophie_Germain",
+      "https://www.wikidata.org/wiki/Q7103"
+    ],
+    "aliases": [
+      "Germain",
+      "索菲·热尔曼",
+      "Sophie Germain"
+    ],
+    "wikidataId": "Q7103",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7103"
+  },
+  {
+    "id": "abel",
+    "kind": "person",
+    "name": "阿贝尔",
+    "nameEn": "Niels Henrik Abel",
+    "born": 1802,
+    "died": 1829,
+    "country": "挪威",
+    "branch": "analysis",
+    "wikiTitle": "Niels Henrik Abel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Niels_Henrik_Abel",
+      "https://www.wikidata.org/wiki/Q124115"
+    ],
+    "aliases": [
+      "Abel",
+      "阿贝尔",
+      "Niels Henrik Abel"
+    ],
+    "wikidataId": "Q124115",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q124115"
+  },
+  {
+    "id": "jacobi",
+    "kind": "person",
+    "name": "雅可比",
+    "nameEn": "Carl Gustav Jacob Jacobi",
+    "born": 1804,
+    "died": 1851,
+    "country": "德国",
+    "branch": "analysis",
+    "wikiTitle": "Carl Gustav Jacob Jacobi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi",
+      "https://www.wikidata.org/wiki/Q76564"
+    ],
+    "aliases": [
+      "Jacobi",
+      "雅可比",
+      "Carl Gustav Jacob Jacobi"
+    ],
+    "wikidataId": "Q76564",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q76564"
+  },
+  {
+    "id": "dirichlet",
+    "kind": "person",
+    "name": "狄利克雷",
+    "nameEn": "Peter Gustav Lejeune Dirichlet",
+    "born": 1805,
+    "died": 1859,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Peter Gustav Lejeune Dirichlet",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet",
+      "https://www.wikidata.org/wiki/Q29193"
+    ],
+    "aliases": [
+      "Dirichlet",
+      "狄利克雷",
+      "Peter Gustav Lejeune Dirichlet"
+    ],
+    "wikidataId": "Q29193",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q29193"
+  },
+  {
+    "id": "hamilton",
+    "kind": "person",
+    "name": "哈密顿",
+    "nameEn": "William Rowan Hamilton",
+    "born": 1805,
+    "died": 1865,
+    "country": "爱尔兰",
+    "branch": "algebra",
+    "wikiTitle": "William Rowan Hamilton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Rowan_Hamilton",
+      "https://www.wikidata.org/wiki/Q11887"
+    ],
+    "aliases": [
+      "Hamilton",
+      "哈密顿",
+      "William Rowan Hamilton"
+    ],
+    "wikidataId": "Q11887",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q11887"
+  },
+  {
+    "id": "grassmann",
+    "kind": "person",
+    "name": "格拉斯曼",
+    "nameEn": "Hermann Grassmann",
+    "born": 1809,
+    "died": 1877,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Hermann Grassmann",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hermann_Grassmann",
+      "https://www.wikidata.org/wiki/Q77219"
+    ],
+    "aliases": [
+      "Grassmann",
+      "格拉斯曼",
+      "Hermann Grassmann"
+    ],
+    "wikidataId": "Q77219",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q77219"
+  },
+  {
+    "id": "liouville",
+    "kind": "person",
+    "name": "刘维尔",
+    "nameEn": "Joseph Liouville",
+    "born": 1809,
+    "died": 1882,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Joseph Liouville",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Liouville",
+      "https://www.wikidata.org/wiki/Q214549"
+    ],
+    "aliases": [
+      "Liouville",
+      "刘维尔",
+      "Joseph Liouville"
+    ],
+    "wikidataId": "Q214549",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q214549"
+  },
+  {
+    "id": "galois",
+    "kind": "person",
+    "name": "伽罗瓦",
+    "nameEn": "Évariste Galois",
+    "born": 1811,
+    "died": 1832,
+    "country": "法国",
+    "branch": "algebra",
+    "wikiTitle": "Évariste Galois",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89variste_Galois",
+      "https://www.wikidata.org/wiki/Q7091"
+    ],
+    "aliases": [
+      "Galois",
+      "伽罗瓦",
+      "Évariste Galois"
+    ],
+    "wikidataId": "Q7091",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7091"
+  },
+  {
+    "id": "kummer",
+    "kind": "person",
+    "name": "库默尔",
+    "nameEn": "Ernst Kummer",
+    "born": 1810,
+    "died": 1893,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Ernst Kummer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernst_Kummer",
+      "https://www.wikidata.org/wiki/Q57245"
+    ],
+    "aliases": [
+      "Kummer",
+      "库默尔",
+      "Ernst Kummer"
+    ],
+    "wikidataId": "Q57245",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57245"
+  },
+  {
+    "id": "weierstrass",
+    "kind": "person",
+    "name": "魏尔斯特拉斯",
+    "nameEn": "Karl Weierstrass",
+    "born": 1815,
+    "died": 1897,
+    "country": "德国",
+    "branch": "analysis",
+    "wikiTitle": "Karl Weierstrass",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karl_Weierstrass",
+      "https://www.wikidata.org/wiki/Q57103"
+    ],
+    "aliases": [
+      "Weierstrass",
+      "魏尔斯特拉斯",
+      "Karl Weierstrass"
+    ],
+    "wikidataId": "Q57103",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57103"
+  },
+  {
+    "id": "boole",
+    "kind": "person",
+    "name": "布尔",
+    "nameEn": "George Boole",
+    "born": 1815,
+    "died": 1864,
+    "country": "英国",
+    "branch": "logic",
+    "wikiTitle": "George Boole",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Boole",
+      "https://www.wikidata.org/wiki/Q134661"
+    ],
+    "aliases": [
+      "Boole",
+      "布尔",
+      "George Boole"
+    ],
+    "wikidataId": "Q134661",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q134661"
+  },
+  {
+    "id": "sylvester",
+    "kind": "person",
+    "name": "西尔维斯特",
+    "nameEn": "James Joseph Sylvester",
+    "born": 1814,
+    "died": 1897,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "James Joseph Sylvester",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Joseph_Sylvester",
+      "https://www.wikidata.org/wiki/Q310781"
+    ],
+    "aliases": [
+      "Sylvester",
+      "西尔维斯特",
+      "James Joseph Sylvester"
+    ],
+    "wikidataId": "Q310781",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q310781"
+  },
+  {
+    "id": "cayley",
+    "kind": "person",
+    "name": "凯莱",
+    "nameEn": "Arthur Cayley",
+    "born": 1821,
+    "died": 1895,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "Arthur Cayley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Cayley",
+      "https://www.wikidata.org/wiki/Q159430"
+    ],
+    "aliases": [
+      "Cayley",
+      "凯莱",
+      "Arthur Cayley"
+    ],
+    "wikidataId": "Q159430",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q159430"
+  },
+  {
+    "id": "hermite",
+    "kind": "person",
+    "name": "埃尔米特",
+    "nameEn": "Charles Hermite",
+    "born": 1822,
+    "died": 1901,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "Charles Hermite",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Hermite",
+      "https://www.wikidata.org/wiki/Q168401"
+    ],
+    "aliases": [
+      "Hermite",
+      "埃尔米特",
+      "Charles Hermite"
+    ],
+    "wikidataId": "Q168401",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q168401"
+  },
+  {
+    "id": "kronecker",
+    "kind": "person",
+    "name": "克罗内克",
+    "nameEn": "Leopold Kronecker",
+    "born": 1823,
+    "died": 1891,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Leopold Kronecker",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leopold_Kronecker",
+      "https://www.wikidata.org/wiki/Q76410"
+    ],
+    "aliases": [
+      "Kronecker",
+      "克罗内克",
+      "Leopold Kronecker"
+    ],
+    "wikidataId": "Q76410",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q76410"
+  },
+  {
+    "id": "riemann",
+    "kind": "person",
+    "name": "黎曼",
+    "nameEn": "Bernhard Riemann",
+    "born": 1826,
+    "died": 1866,
+    "country": "德国",
+    "branch": "geometry",
+    "wikiTitle": "Bernhard Riemann",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bernhard_Riemann",
+      "https://www.wikidata.org/wiki/Q42299"
+    ],
+    "aliases": [
+      "Riemann",
+      "黎曼",
+      "Bernhard Riemann"
+    ],
+    "wikidataId": "Q42299",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q42299"
+  },
+  {
+    "id": "dedekind",
+    "kind": "person",
+    "name": "戴德金",
+    "nameEn": "Richard Dedekind",
+    "born": 1831,
+    "died": 1916,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Richard Dedekind",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Dedekind",
+      "https://www.wikidata.org/wiki/Q76556"
+    ],
+    "aliases": [
+      "Dedekind",
+      "戴德金",
+      "Richard Dedekind"
+    ],
+    "wikidataId": "Q76556",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q76556"
+  },
+  {
+    "id": "clebsch",
+    "kind": "person",
+    "name": "克莱布施",
+    "nameEn": "Alfred Clebsch",
+    "born": 1833,
+    "died": 1872,
+    "country": "德国",
+    "branch": "geometry",
+    "wikiTitle": "Alfred Clebsch",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Clebsch",
+      "https://www.wikidata.org/wiki/Q61737"
+    ],
+    "aliases": [
+      "Clebsch",
+      "克莱布施",
+      "Alfred Clebsch"
+    ],
+    "wikidataId": "Q61737",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61737"
+  },
+  {
+    "id": "lie",
+    "kind": "person",
+    "name": "索菲斯·李",
+    "nameEn": "Sophus Lie",
+    "born": 1842,
+    "died": 1899,
+    "country": "挪威",
+    "branch": "geometry",
+    "wikiTitle": "Sophus Lie",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sophus_Lie",
+      "https://www.wikidata.org/wiki/Q30769"
+    ],
+    "aliases": [
+      "Lie",
+      "索菲斯·李",
+      "Sophus Lie"
+    ],
+    "wikidataId": "Q30769",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q30769"
+  },
+  {
+    "id": "cantor",
+    "kind": "person",
+    "name": "康托尔",
+    "nameEn": "Georg Cantor",
+    "born": 1845,
+    "died": 1918,
+    "country": "德国",
+    "branch": "logic",
+    "wikiTitle": "Georg Cantor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Georg_Cantor",
+      "https://www.wikidata.org/wiki/Q76420"
+    ],
+    "aliases": [
+      "Cantor",
+      "康托尔",
+      "Georg Cantor"
+    ],
+    "wikidataId": "Q76420",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q76420"
+  },
+  {
+    "id": "klein",
+    "kind": "person",
+    "name": "克莱因",
+    "nameEn": "Felix Klein",
+    "born": 1849,
+    "died": 1925,
+    "country": "德国",
+    "branch": "geometry",
+    "wikiTitle": "Felix Klein",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Felix_Klein",
+      "https://www.wikidata.org/wiki/Q76641"
+    ],
+    "aliases": [
+      "Klein",
+      "克莱因",
+      "Felix Klein"
+    ],
+    "wikidataId": "Q76641",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q76641"
+  },
+  {
+    "id": "poincare",
+    "kind": "person",
+    "name": "庞加莱",
+    "nameEn": "Henri Poincaré",
+    "born": 1854,
+    "died": 1912,
+    "country": "法国",
+    "branch": "topology",
+    "wikiTitle": "Henri Poincaré",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9",
+      "https://www.wikidata.org/wiki/Q81082"
+    ],
+    "aliases": [
+      "Poincaré",
+      "庞加莱",
+      "Henri Poincaré"
+    ],
+    "wikidataId": "Q81082",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q81082"
+  },
+  {
+    "id": "hilbert",
+    "kind": "person",
+    "name": "希尔伯特",
+    "nameEn": "David Hilbert",
+    "born": 1862,
+    "died": 1943,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "David Hilbert",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Hilbert",
+      "https://www.wikidata.org/wiki/Q41585"
+    ],
+    "aliases": [
+      "Hilbert",
+      "希尔伯特",
+      "David Hilbert"
+    ],
+    "wikidataId": "Q41585",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q41585"
+  },
+  {
+    "id": "minkowski",
+    "kind": "person",
+    "name": "闵可夫斯基",
+    "nameEn": "Hermann Minkowski",
+    "born": 1864,
+    "died": 1909,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Hermann Minkowski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hermann_Minkowski",
+      "https://www.wikidata.org/wiki/Q57246"
+    ],
+    "aliases": [
+      "Minkowski",
+      "闵可夫斯基",
+      "Hermann Minkowski"
+    ],
+    "wikidataId": "Q57246",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57246"
+  },
+  {
+    "id": "frobenius",
+    "kind": "person",
+    "name": "弗罗贝尼乌斯",
+    "nameEn": "Ferdinand Georg Frobenius",
+    "born": 1849,
+    "died": 1917,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Ferdinand Georg Frobenius",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferdinand_Georg_Frobenius",
+      "https://www.wikidata.org/wiki/Q57228"
+    ],
+    "aliases": [
+      "Frobenius",
+      "弗罗贝尼乌斯",
+      "Ferdinand Georg Frobenius"
+    ],
+    "wikidataId": "Q57228",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57228"
+  },
+  {
+    "id": "hurwitz",
+    "kind": "person",
+    "name": "赫尔维茨",
+    "nameEn": "Adolf Hurwitz",
+    "born": 1859,
+    "died": 1919,
+    "country": "德国",
+    "branch": "analysis",
+    "wikiTitle": "Adolf Hurwitz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adolf_Hurwitz",
+      "https://www.wikidata.org/wiki/Q58809"
+    ],
+    "aliases": [
+      "Hurwitz",
+      "赫尔维茨",
+      "Adolf Hurwitz"
+    ],
+    "wikidataId": "Q58809",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q58809"
+  },
+  {
+    "id": "hadamard",
+    "kind": "person",
+    "name": "阿达马",
+    "nameEn": "Jacques Hadamard",
+    "born": 1865,
+    "died": 1963,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Jacques Hadamard",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jacques_Hadamard",
+      "https://www.wikidata.org/wiki/Q164425"
+    ],
+    "aliases": [
+      "Hadamard",
+      "阿达马",
+      "Jacques Hadamard"
+    ],
+    "wikidataId": "Q164425",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q164425"
+  },
+  {
+    "id": "de-la-vallee-poussin",
+    "kind": "person",
+    "name": "德拉瓦莱·普桑",
+    "nameEn": "Charles Jean de la Vallée Poussin",
+    "born": 1866,
+    "died": 1962,
+    "country": "比利时",
+    "branch": "number",
+    "wikiTitle": "Charles-Jean de La Vallée Poussin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles-Jean_de_La_Vall%C3%A9e_Poussin",
+      "https://www.wikidata.org/wiki/Q982518"
+    ],
+    "aliases": [
+      "Poussin",
+      "德拉瓦莱·普桑",
+      "Charles Jean de la Vallée Poussin",
+      "Charles-Jean de La Vallée Poussin"
+    ],
+    "wikidataId": "Q982518",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q982518"
+  },
+  {
+    "id": "peano",
+    "kind": "person",
+    "name": "皮亚诺",
+    "nameEn": "Giuseppe Peano",
+    "born": 1858,
+    "died": 1932,
+    "country": "意大利",
+    "branch": "logic",
+    "wikiTitle": "Giuseppe Peano",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Giuseppe_Peano",
+      "https://www.wikidata.org/wiki/Q191029"
+    ],
+    "aliases": [
+      "Peano",
+      "皮亚诺",
+      "Giuseppe Peano"
+    ],
+    "wikidataId": "Q191029",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q191029"
+  },
+  {
+    "id": "frege",
+    "kind": "person",
+    "name": "弗雷格",
+    "nameEn": "Gottlob Frege",
+    "born": 1848,
+    "died": 1925,
+    "country": "德国",
+    "branch": "logic",
+    "wikiTitle": "Gottlob Frege",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gottlob_Frege",
+      "https://www.wikidata.org/wiki/Q60028"
+    ],
+    "aliases": [
+      "Frege",
+      "弗雷格",
+      "Gottlob Frege"
+    ],
+    "wikidataId": "Q60028",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q60028"
+  },
+  {
+    "id": "lebesgue",
+    "kind": "person",
+    "name": "勒贝格",
+    "nameEn": "Henri Lebesgue",
+    "born": 1875,
+    "died": 1941,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Henri Lebesgue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henri_Lebesgue",
+      "https://www.wikidata.org/wiki/Q206005"
+    ],
+    "aliases": [
+      "Lebesgue",
+      "勒贝格",
+      "Henri Lebesgue"
+    ],
+    "wikidataId": "Q206005",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q206005"
+  },
+  {
+    "id": "borel",
+    "kind": "person",
+    "name": "埃米尔·博雷尔",
+    "nameEn": "Émile Borel",
+    "born": 1871,
+    "died": 1956,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Émile Borel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89mile_Borel",
+      "https://www.wikidata.org/wiki/Q154356"
+    ],
+    "aliases": [
+      "Borel",
+      "埃米尔·博雷尔",
+      "Émile Borel"
+    ],
+    "wikidataId": "Q154356",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q154356"
+  },
+  {
+    "id": "hausdorff",
+    "kind": "person",
+    "name": "豪斯多夫",
+    "nameEn": "Felix Hausdorff",
+    "born": 1868,
+    "died": 1942,
+    "country": "德国",
+    "branch": "topology",
+    "wikiTitle": "Felix Hausdorff",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Felix_Hausdorff",
+      "https://www.wikidata.org/wiki/Q75856"
+    ],
+    "aliases": [
+      "Hausdorff",
+      "豪斯多夫",
+      "Felix Hausdorff"
+    ],
+    "wikidataId": "Q75856",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q75856"
+  },
+  {
+    "id": "zermelo",
+    "kind": "person",
+    "name": "策梅洛",
+    "nameEn": "Ernst Zermelo",
+    "born": 1871,
+    "died": 1953,
+    "country": "德国",
+    "branch": "logic",
+    "wikiTitle": "Ernst Zermelo",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ernst_Zermelo",
+      "https://www.wikidata.org/wiki/Q57248"
+    ],
+    "aliases": [
+      "Zermelo",
+      "策梅洛",
+      "Ernst Zermelo"
+    ],
+    "wikidataId": "Q57248",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57248"
+  },
+  {
+    "id": "noether",
+    "kind": "person",
+    "name": "埃米·诺特",
+    "nameEn": "Emmy Noether",
+    "born": 1882,
+    "died": 1935,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Emmy Noether",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emmy_Noether",
+      "https://www.wikidata.org/wiki/Q7099"
+    ],
+    "aliases": [
+      "Noether",
+      "埃米·诺特",
+      "Emmy Noether"
+    ],
+    "wikidataId": "Q7099",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7099"
+  },
+  {
+    "id": "artin",
+    "kind": "person",
+    "name": "埃米尔·阿廷",
+    "nameEn": "Emil Artin",
+    "born": 1898,
+    "died": 1962,
+    "country": "奥地利、德国",
+    "branch": "number",
+    "wikiTitle": "Emil Artin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emil_Artin",
+      "https://www.wikidata.org/wiki/Q57283"
+    ],
+    "aliases": [
+      "Artin",
+      "埃米尔·阿廷",
+      "Emil Artin"
+    ],
+    "wikidataId": "Q57283",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q57283"
+  },
+  {
+    "id": "hecke",
+    "kind": "person",
+    "name": "赫克",
+    "nameEn": "Erich Hecke",
+    "born": 1887,
+    "died": 1947,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Erich Hecke",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Erich_Hecke",
+      "https://www.wikidata.org/wiki/Q687638"
+    ],
+    "aliases": [
+      "Hecke",
+      "赫克",
+      "Erich Hecke"
+    ],
+    "wikidataId": "Q687638",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q687638"
+  },
+  {
+    "id": "hardy",
+    "kind": "person",
+    "name": "哈代",
+    "nameEn": "G. H. Hardy",
+    "born": 1877,
+    "died": 1947,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "G. H. Hardy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G._H._Hardy",
+      "https://www.wikidata.org/wiki/Q184337"
+    ],
+    "aliases": [
+      "Hardy",
+      "哈代",
+      "G. H. Hardy"
+    ],
+    "wikidataId": "Q184337",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q184337"
+  },
+  {
+    "id": "littlewood",
+    "kind": "person",
+    "name": "李特尔伍德",
+    "nameEn": "John Edensor Littlewood",
+    "born": 1885,
+    "died": 1977,
+    "country": "英国",
+    "branch": "analysis",
+    "wikiTitle": "John Edensor Littlewood",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Edensor_Littlewood",
+      "https://www.wikidata.org/wiki/Q353426"
+    ],
+    "aliases": [
+      "Littlewood",
+      "李特尔伍德",
+      "John Edensor Littlewood"
+    ],
+    "wikidataId": "Q353426",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q353426"
+  },
+  {
+    "id": "ramanujan",
+    "kind": "person",
+    "name": "拉马努金",
+    "nameEn": "Srinivasa Ramanujan",
+    "born": 1887,
+    "died": 1920,
+    "country": "印度",
+    "branch": "number",
+    "wikiTitle": "Srinivasa Ramanujan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
+      "https://www.wikidata.org/wiki/Q83163"
+    ],
+    "aliases": [
+      "Ramanujan",
+      "拉马努金",
+      "Srinivasa Ramanujan"
+    ],
+    "wikidataId": "Q83163",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q83163"
+  },
+  {
+    "id": "weyl",
+    "kind": "person",
+    "name": "赫尔曼·外尔",
+    "nameEn": "Hermann Weyl",
+    "born": 1885,
+    "died": 1955,
+    "country": "德国",
+    "branch": "geometry",
+    "wikiTitle": "Hermann Weyl",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hermann_Weyl",
+      "https://www.wikidata.org/wiki/Q71029"
+    ],
+    "aliases": [
+      "Weyl",
+      "赫尔曼·外尔",
+      "Hermann Weyl"
+    ],
+    "wikidataId": "Q71029",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q71029"
+  },
+  {
+    "id": "cartan",
+    "kind": "person",
+    "name": "埃利·嘉当",
+    "nameEn": "Élie Cartan",
+    "born": 1869,
+    "died": 1951,
+    "country": "法国",
+    "branch": "geometry",
+    "wikiTitle": "Élie Cartan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%C3%89lie_Cartan",
+      "https://www.wikidata.org/wiki/Q274639"
+    ],
+    "aliases": [
+      "Cartan",
+      "埃利·嘉当",
+      "Élie Cartan"
+    ],
+    "wikidataId": "Q274639",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q274639"
+  },
+  {
+    "id": "henri-cartan",
+    "kind": "person",
+    "name": "亨利·嘉当",
+    "nameEn": "Henri Cartan",
+    "born": 1904,
+    "died": 2008,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Henri Cartan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henri_Cartan",
+      "https://www.wikidata.org/wiki/Q164405"
+    ],
+    "aliases": [
+      "Cartan",
+      "亨利·嘉当",
+      "Henri Cartan"
+    ],
+    "wikidataId": "Q164405",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q164405"
+  },
+  {
+    "id": "brouwer",
+    "kind": "person",
+    "name": "布劳威尔",
+    "nameEn": "L. E. J. Brouwer",
+    "born": 1881,
+    "died": 1966,
+    "country": "荷兰",
+    "branch": "topology",
+    "wikiTitle": "L. E. J. Brouwer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L._E._J._Brouwer",
+      "https://www.wikidata.org/wiki/Q155887"
+    ],
+    "aliases": [
+      "Brouwer",
+      "布劳威尔",
+      "L. E. J. Brouwer"
+    ],
+    "wikidataId": "Q155887",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q155887"
+  },
+  {
+    "id": "banach",
+    "kind": "person",
+    "name": "巴拿赫",
+    "nameEn": "Stefan Banach",
+    "born": 1892,
+    "died": 1945,
+    "country": "波兰",
+    "branch": "analysis",
+    "wikiTitle": "Stefan Banach",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stefan_Banach",
+      "https://www.wikidata.org/wiki/Q180217"
+    ],
+    "aliases": [
+      "Banach",
+      "巴拿赫",
+      "Stefan Banach"
+    ],
+    "wikidataId": "Q180217",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q180217"
+  },
+  {
+    "id": "steinhaus",
+    "kind": "person",
+    "name": "斯坦豪斯",
+    "nameEn": "Hugo Steinhaus",
+    "born": 1887,
+    "died": 1972,
+    "country": "波兰",
+    "branch": "analysis",
+    "wikiTitle": "Hugo Steinhaus",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugo_Steinhaus",
+      "https://www.wikidata.org/wiki/Q226072"
+    ],
+    "aliases": [
+      "Steinhaus",
+      "斯坦豪斯",
+      "Hugo Steinhaus"
+    ],
+    "wikidataId": "Q226072",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q226072"
+  },
+  {
+    "id": "sierpinski",
+    "kind": "person",
+    "name": "谢尔平斯基",
+    "nameEn": "Wacław Sierpiński",
+    "born": 1882,
+    "died": 1969,
+    "country": "波兰",
+    "branch": "logic",
+    "wikiTitle": "Wacław Sierpiński",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wac%C5%82aw_Sierpi%C5%84ski",
+      "https://www.wikidata.org/wiki/Q297206"
+    ],
+    "aliases": [
+      "Sierpiński",
+      "谢尔平斯基",
+      "Wacław Sierpiński"
+    ],
+    "wikidataId": "Q297206",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q297206"
+  },
+  {
+    "id": "kuratowski",
+    "kind": "person",
+    "name": "库拉托夫斯基",
+    "nameEn": "Kazimierz Kuratowski",
+    "born": 1896,
+    "died": 1980,
+    "country": "波兰",
+    "branch": "topology",
+    "wikiTitle": "Kazimierz Kuratowski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kazimierz_Kuratowski",
+      "https://www.wikidata.org/wiki/Q161846"
+    ],
+    "aliases": [
+      "Kuratowski",
+      "库拉托夫斯基",
+      "Kazimierz Kuratowski"
+    ],
+    "wikidataId": "Q161846",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q161846"
+  },
+  {
+    "id": "von-neumann",
+    "kind": "person",
+    "name": "冯·诺伊曼",
+    "nameEn": "John von Neumann",
+    "born": 1903,
+    "died": 1957,
+    "country": "匈牙利、美国",
+    "branch": "analysis",
+    "wikiTitle": "John von Neumann",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_von_Neumann",
+      "https://www.wikidata.org/wiki/Q17455"
+    ],
+    "aliases": [
+      "Neumann",
+      "冯·诺伊曼",
+      "John von Neumann"
+    ],
+    "wikidataId": "Q17455",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q17455"
+  },
+  {
+    "id": "godel",
+    "kind": "person",
+    "name": "哥德尔",
+    "nameEn": "Kurt Gödel",
+    "born": 1906,
+    "died": 1978,
+    "country": "奥地利、美国",
+    "branch": "logic",
+    "wikiTitle": "Kurt Gödel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del",
+      "https://www.wikidata.org/wiki/Q41390"
+    ],
+    "aliases": [
+      "Gödel",
+      "哥德尔",
+      "Kurt Gödel"
+    ],
+    "wikidataId": "Q41390",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q41390"
+  },
+  {
+    "id": "turing",
+    "kind": "person",
+    "name": "图灵",
+    "nameEn": "Alan Turing",
+    "born": 1912,
+    "died": 1954,
+    "country": "英国",
+    "branch": "logic",
+    "wikiTitle": "Alan Turing",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Turing",
+      "https://www.wikidata.org/wiki/Q7251"
+    ],
+    "aliases": [
+      "Turing",
+      "图灵",
+      "Alan Turing"
+    ],
+    "wikidataId": "Q7251",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7251"
+  },
+  {
+    "id": "church",
+    "kind": "person",
+    "name": "丘奇",
+    "nameEn": "Alonzo Church",
+    "born": 1903,
+    "died": 1995,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Alonzo Church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alonzo_Church",
+      "https://www.wikidata.org/wiki/Q92741"
+    ],
+    "aliases": [
+      "Church",
+      "丘奇",
+      "Alonzo Church"
+    ],
+    "wikidataId": "Q92741",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q92741"
+  },
+  {
+    "id": "tarski",
+    "kind": "person",
+    "name": "塔斯基",
+    "nameEn": "Alfred Tarski",
+    "born": 1901,
+    "died": 1983,
+    "country": "波兰、美国",
+    "branch": "logic",
+    "wikiTitle": "Alfred Tarski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Tarski",
+      "https://www.wikidata.org/wiki/Q207534"
+    ],
+    "aliases": [
+      "Tarski",
+      "塔斯基",
+      "Alfred Tarski"
+    ],
+    "wikidataId": "Q207534",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q207534"
+  },
+  {
+    "id": "kolmogorov",
+    "kind": "person",
+    "name": "柯尔莫哥洛夫",
+    "nameEn": "Andrey Kolmogorov",
+    "born": 1903,
+    "died": 1987,
+    "country": "俄罗斯",
+    "branch": "probability",
+    "wikiTitle": "Andrey Kolmogorov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+      "https://www.wikidata.org/wiki/Q153224"
+    ],
+    "aliases": [
+      "Kolmogorov",
+      "柯尔莫哥洛夫",
+      "Andrey Kolmogorov"
+    ],
+    "wikidataId": "Q153224",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q153224"
+  },
+  {
+    "id": "markov",
+    "kind": "person",
+    "name": "安德烈·马尔可夫",
+    "nameEn": "Andrey Markov",
+    "born": 1856,
+    "died": 1922,
+    "country": "俄罗斯",
+    "branch": "probability",
+    "wikiTitle": "Andrey Markov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrey_Markov",
+      "https://www.wikidata.org/wiki/Q176659"
+    ],
+    "aliases": [
+      "Markov",
+      "安德烈·马尔可夫",
+      "Andrey Markov"
+    ],
+    "wikidataId": "Q176659",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q176659"
+  },
+  {
+    "id": "chebyshev",
+    "kind": "person",
+    "name": "切比雪夫",
+    "nameEn": "Pafnuty Chebyshev",
+    "born": 1821,
+    "died": 1894,
+    "country": "俄罗斯",
+    "branch": "probability",
+    "wikiTitle": "Pafnuty Chebyshev",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pafnuty_Chebyshev",
+      "https://www.wikidata.org/wiki/Q206012"
+    ],
+    "aliases": [
+      "Chebyshev",
+      "切比雪夫",
+      "Pafnuty Chebyshev"
+    ],
+    "wikidataId": "Q206012",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q206012"
+  },
+  {
+    "id": "lyapunov",
+    "kind": "person",
+    "name": "李雅普诺夫",
+    "nameEn": "Aleksandr Lyapunov",
+    "born": 1857,
+    "died": 1918,
+    "country": "俄罗斯",
+    "branch": "applied",
+    "wikiTitle": "Aleksandr Lyapunov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleksandr_Lyapunov",
+      "https://www.wikidata.org/wiki/Q310788"
+    ],
+    "aliases": [
+      "Lyapunov",
+      "李雅普诺夫",
+      "Aleksandr Lyapunov"
+    ],
+    "wikidataId": "Q310788",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q310788"
+  },
+  {
+    "id": "wiener",
+    "kind": "person",
+    "name": "维纳",
+    "nameEn": "Norbert Wiener",
+    "born": 1894,
+    "died": 1964,
+    "country": "美国",
+    "branch": "analysis",
+    "wikiTitle": "Norbert Wiener",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norbert_Wiener",
+      "https://www.wikidata.org/wiki/Q178577"
+    ],
+    "aliases": [
+      "Wiener",
+      "维纳",
+      "Norbert Wiener"
+    ],
+    "wikidataId": "Q178577",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q178577"
+  },
+  {
+    "id": "levy",
+    "kind": "person",
+    "name": "保罗·莱维",
+    "nameEn": "Paul Lévy",
+    "born": 1886,
+    "died": 1971,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Paul Lévy (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_L%C3%A9vy_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q441127"
+    ],
+    "aliases": [
+      "Lévy",
+      "保罗·莱维",
+      "Paul Lévy"
+    ],
+    "wikidataId": "Q441127",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q441127"
+  },
+  {
+    "id": "doob",
+    "kind": "person",
+    "name": "杜布",
+    "nameEn": "Joseph L. Doob",
+    "born": 1910,
+    "died": 2004,
+    "country": "美国",
+    "branch": "probability",
+    "wikiTitle": "Joseph L. Doob",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_L._Doob",
+      "https://www.wikidata.org/wiki/Q1384876"
+    ],
+    "aliases": [
+      "Doob",
+      "杜布",
+      "Joseph L. Doob"
+    ],
+    "wikidataId": "Q1384876",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1384876"
+  },
+  {
+    "id": "ito",
+    "kind": "person",
+    "name": "伊藤清",
+    "nameEn": "Kiyosi Itô",
+    "born": 1915,
+    "died": 2008,
+    "country": "日本",
+    "branch": "probability",
+    "wikiTitle": "Kiyosi Itô",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiyosi_It%C3%B4",
+      "https://www.wikidata.org/wiki/Q455616"
+    ],
+    "aliases": [
+      "Itô",
+      "伊藤清",
+      "Kiyosi Itô"
+    ],
+    "wikidataId": "Q455616",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q455616"
+  },
+  {
+    "id": "feller",
+    "kind": "person",
+    "name": "费勒",
+    "nameEn": "William Feller",
+    "born": 1906,
+    "died": 1970,
+    "country": "克罗地亚、美国",
+    "branch": "probability",
+    "wikiTitle": "William Feller",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Feller",
+      "https://www.wikidata.org/wiki/Q201426"
+    ],
+    "aliases": [
+      "Feller",
+      "费勒",
+      "William Feller"
+    ],
+    "wikidataId": "Q201426",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q201426"
+  },
+  {
+    "id": "frechet",
+    "kind": "person",
+    "name": "莫里斯·弗雷歇",
+    "nameEn": "Maurice Fréchet",
+    "born": 1878,
+    "died": 1973,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "René Maurice Fréchet",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Maurice_Fr%C3%A9chet",
+      "https://www.wikidata.org/wiki/Q22662"
+    ],
+    "aliases": [
+      "Fréchet",
+      "莫里斯·弗雷歇",
+      "Maurice Fréchet",
+      "René Maurice Fréchet"
+    ],
+    "wikidataId": "Q22662",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q22662"
+  },
+  {
+    "id": "riesz-f",
+    "kind": "person",
+    "name": "弗里杰什·里斯",
+    "nameEn": "Frigyes Riesz",
+    "born": 1880,
+    "died": 1956,
+    "country": "匈牙利",
+    "branch": "analysis",
+    "wikiTitle": "Frigyes Riesz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frigyes_Riesz",
+      "https://www.wikidata.org/wiki/Q380366"
+    ],
+    "aliases": [
+      "Riesz",
+      "弗里杰什·里斯",
+      "Frigyes Riesz"
+    ],
+    "wikidataId": "Q380366",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q380366"
+  },
+  {
+    "id": "riesz-m",
+    "kind": "person",
+    "name": "马塞尔·里斯",
+    "nameEn": "Marcel Riesz",
+    "born": 1886,
+    "died": 1969,
+    "country": "匈牙利、瑞典",
+    "branch": "analysis",
+    "wikiTitle": "Marcel Riesz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcel_Riesz",
+      "https://www.wikidata.org/wiki/Q45099"
+    ],
+    "aliases": [
+      "Riesz",
+      "马塞尔·里斯",
+      "Marcel Riesz"
+    ],
+    "wikidataId": "Q45099",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q45099"
+  },
+  {
+    "id": "schwarz",
+    "kind": "person",
+    "name": "赫尔曼·施瓦茨",
+    "nameEn": "Hermann Schwarz",
+    "born": 1843,
+    "died": 1921,
+    "country": "德国",
+    "branch": "analysis",
+    "wikiTitle": "Hermann Schwarz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hermann_Schwarz",
+      "https://www.wikidata.org/wiki/Q61223"
+    ],
+    "aliases": [
+      "Schwarz",
+      "赫尔曼·施瓦茨",
+      "Hermann Schwarz"
+    ],
+    "wikidataId": "Q61223",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61223"
+  },
+  {
+    "id": "schwartz",
+    "kind": "person",
+    "name": "洛朗·施瓦茨",
+    "nameEn": "Laurent Schwartz",
+    "born": 1915,
+    "died": 2002,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Laurent Schwartz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurent_Schwartz",
+      "https://www.wikidata.org/wiki/Q212081"
+    ],
+    "aliases": [
+      "Schwartz",
+      "洛朗·施瓦茨",
+      "Laurent Schwartz"
+    ],
+    "wikidataId": "Q212081",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q212081"
+  },
+  {
+    "id": "sobolev",
+    "kind": "person",
+    "name": "索博列夫",
+    "nameEn": "Sergei Sobolev",
+    "born": 1908,
+    "died": 1989,
+    "country": "俄罗斯",
+    "branch": "analysis",
+    "wikiTitle": "Sergei Sobolev",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergei_Sobolev",
+      "https://www.wikidata.org/wiki/Q323337"
+    ],
+    "aliases": [
+      "Sobolev",
+      "索博列夫",
+      "Sergei Sobolev"
+    ],
+    "wikidataId": "Q323337",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q323337"
+  },
+  {
+    "id": "leray",
+    "kind": "person",
+    "name": "勒雷",
+    "nameEn": "Jean Leray",
+    "born": 1906,
+    "died": 1998,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Jean Leray",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Leray",
+      "https://www.wikidata.org/wiki/Q441143"
+    ],
+    "aliases": [
+      "Leray",
+      "勒雷",
+      "Jean Leray"
+    ],
+    "wikidataId": "Q441143",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q441143"
+  },
+  {
+    "id": "schauder",
+    "kind": "person",
+    "name": "绍德尔",
+    "nameEn": "Juliusz Schauder",
+    "born": 1899,
+    "died": 1943,
+    "country": "波兰",
+    "branch": "analysis",
+    "wikiTitle": "Juliusz Schauder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juliusz_Schauder",
+      "https://www.wikidata.org/wiki/Q653658"
+    ],
+    "aliases": [
+      "Schauder",
+      "绍德尔",
+      "Juliusz Schauder"
+    ],
+    "wikidataId": "Q653658",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q653658"
+  },
+  {
+    "id": "lax",
+    "kind": "person",
+    "name": "拉克斯",
+    "nameEn": "Peter Lax",
+    "born": 1926,
+    "died": 2025,
+    "country": "匈牙利、美国",
+    "branch": "analysis",
+    "wikiTitle": "Peter Lax",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Lax",
+      "https://www.wikidata.org/wiki/Q323331"
+    ],
+    "aliases": [
+      "Lax",
+      "拉克斯",
+      "Peter Lax"
+    ],
+    "wikidataId": "Q323331",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q323331"
+  },
+  {
+    "id": "courant",
+    "kind": "person",
+    "name": "柯朗",
+    "nameEn": "Richard Courant",
+    "born": 1888,
+    "died": 1972,
+    "country": "德国、美国",
+    "branch": "analysis",
+    "wikiTitle": "Richard Courant",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Courant",
+      "https://www.wikidata.org/wiki/Q61046"
+    ],
+    "aliases": [
+      "Courant",
+      "柯朗",
+      "Richard Courant"
+    ],
+    "wikidataId": "Q61046",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61046"
+  },
+  {
+    "id": "fritz-john",
+    "kind": "person",
+    "name": "弗里茨·约翰",
+    "nameEn": "Fritz John",
+    "born": 1910,
+    "died": 1994,
+    "country": "德国、美国",
+    "branch": "analysis",
+    "wikiTitle": "Fritz John",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fritz_John",
+      "https://www.wikidata.org/wiki/Q215975"
+    ],
+    "aliases": [
+      "John",
+      "弗里茨·约翰",
+      "Fritz John"
+    ],
+    "wikidataId": "Q215975",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q215975"
+  },
+  {
+    "id": "federer",
+    "kind": "person",
+    "name": "费德勒",
+    "nameEn": "Herbert Federer",
+    "born": 1920,
+    "died": 2010,
+    "country": "奥地利、美国",
+    "branch": "analysis",
+    "wikiTitle": "Herbert Federer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Federer",
+      "https://www.wikidata.org/wiki/Q112505"
+    ],
+    "aliases": [
+      "Federer",
+      "费德勒",
+      "Herbert Federer"
+    ],
+    "wikidataId": "Q112505",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q112505"
+  },
+  {
+    "id": "de-giorgi",
+    "kind": "person",
+    "name": "德乔尔吉",
+    "nameEn": "Ennio De Giorgi",
+    "born": 1928,
+    "died": 1996,
+    "country": "意大利",
+    "branch": "analysis",
+    "wikiTitle": "Ennio De Giorgi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ennio_De_Giorgi",
+      "https://www.wikidata.org/wiki/Q982690"
+    ],
+    "aliases": [
+      "Giorgi",
+      "德乔尔吉",
+      "Ennio De Giorgi"
+    ],
+    "wikidataId": "Q982690",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q982690"
+  },
+  {
+    "id": "nash",
+    "kind": "person",
+    "name": "纳什",
+    "nameEn": "John Nash",
+    "born": 1928,
+    "died": 2015,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "John Forbes Nash Jr.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+      "https://www.wikidata.org/wiki/Q128736"
+    ],
+    "aliases": [
+      "Nash",
+      "纳什",
+      "John Nash",
+      "John Forbes Nash Jr."
+    ],
+    "wikidataId": "Q128736",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q128736"
+  },
+  {
+    "id": "nirenberg",
+    "kind": "person",
+    "name": "尼伦伯格",
+    "nameEn": "Louis Nirenberg",
+    "born": 1925,
+    "died": 2020,
+    "country": "加拿大、美国",
+    "branch": "analysis",
+    "wikiTitle": "Louis Nirenberg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_Nirenberg",
+      "https://www.wikidata.org/wiki/Q596590"
+    ],
+    "aliases": [
+      "Nirenberg",
+      "尼伦伯格",
+      "Louis Nirenberg"
+    ],
+    "wikidataId": "Q596590",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q596590"
+  },
+  {
+    "id": "hormander",
+    "kind": "person",
+    "name": "赫尔曼德",
+    "nameEn": "Lars Hörmander",
+    "born": 1931,
+    "died": 2012,
+    "country": "瑞典",
+    "branch": "analysis",
+    "wikiTitle": "Lars Hörmander",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lars_H%C3%B6rmander",
+      "https://www.wikidata.org/wiki/Q333941"
+    ],
+    "aliases": [
+      "Hörmander",
+      "赫尔曼德",
+      "Lars Hörmander"
+    ],
+    "wikidataId": "Q333941",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333941"
+  },
+  {
+    "id": "calderon",
+    "kind": "person",
+    "name": "卡尔德龙",
+    "nameEn": "Alberto Calderón",
+    "born": 1920,
+    "died": 1998,
+    "country": "阿根廷、美国",
+    "branch": "analysis",
+    "wikiTitle": "Alberto Calderón",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alberto_Calder%C3%B3n",
+      "https://www.wikidata.org/wiki/Q578918"
+    ],
+    "aliases": [
+      "Calderón",
+      "卡尔德龙",
+      "Alberto Calderón"
+    ],
+    "wikidataId": "Q578918",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q578918"
+  },
+  {
+    "id": "zygmund",
+    "kind": "person",
+    "name": "齐格蒙德",
+    "nameEn": "Antoni Zygmund",
+    "born": 1900,
+    "died": 1992,
+    "country": "波兰、美国",
+    "branch": "analysis",
+    "wikiTitle": "Antoni Zygmund",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Antoni_Zygmund",
+      "https://www.wikidata.org/wiki/Q598132"
+    ],
+    "aliases": [
+      "Zygmund",
+      "齐格蒙德",
+      "Antoni Zygmund"
+    ],
+    "wikidataId": "Q598132",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q598132"
+  },
+  {
+    "id": "stein",
+    "kind": "person",
+    "name": "伊莱亚斯·斯坦因",
+    "nameEn": "Elias M. Stein",
+    "born": 1931,
+    "died": 2018,
+    "country": "美国",
+    "branch": "analysis",
+    "wikiTitle": "Elias M. Stein",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elias_M._Stein",
+      "https://www.wikidata.org/wiki/Q1329182"
+    ],
+    "aliases": [
+      "Stein",
+      "伊莱亚斯·斯坦因",
+      "Elias M. Stein"
+    ],
+    "wikidataId": "Q1329182",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1329182"
+  },
+  {
+    "id": "carleson",
+    "kind": "person",
+    "name": "卡尔松",
+    "nameEn": "Lennart Carleson",
+    "born": 1928,
+    "died": null,
+    "country": "瑞典",
+    "branch": "analysis",
+    "wikiTitle": "Lennart Carleson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lennart_Carleson",
+      "https://www.wikidata.org/wiki/Q343420"
+    ],
+    "aliases": [
+      "Carleson",
+      "卡尔松",
+      "Lennart Carleson"
+    ],
+    "wikidataId": "Q343420",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q343420"
+  },
+  {
+    "id": "fefferman",
+    "kind": "person",
+    "name": "查尔斯·费弗曼",
+    "nameEn": "Charles Fefferman",
+    "born": 1949,
+    "died": null,
+    "country": "美国",
+    "branch": "analysis",
+    "wikiTitle": "Charles Fefferman",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Fefferman",
+      "https://www.wikidata.org/wiki/Q284129"
+    ],
+    "aliases": [
+      "Fefferman",
+      "查尔斯·费弗曼",
+      "Charles Fefferman"
+    ],
+    "wikidataId": "Q284129",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q284129"
+  },
+  {
+    "id": "bourgain",
+    "kind": "person",
+    "name": "布尔甘",
+    "nameEn": "Jean Bourgain",
+    "born": 1954,
+    "died": 2018,
+    "country": "比利时",
+    "branch": "analysis",
+    "wikiTitle": "Jean Bourgain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean_Bourgain",
+      "https://www.wikidata.org/wiki/Q260802"
+    ],
+    "aliases": [
+      "Bourgain",
+      "布尔甘",
+      "Jean Bourgain"
+    ],
+    "wikidataId": "Q260802",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q260802"
+  },
+  {
+    "id": "tao",
+    "kind": "person",
+    "name": "陶哲轩",
+    "nameEn": "Terence Tao",
+    "born": 1975,
+    "died": null,
+    "country": "澳大利亚、美国",
+    "branch": "analysis",
+    "wikiTitle": "Terence Tao",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terence_Tao",
+      "https://www.wikidata.org/wiki/Q295981"
+    ],
+    "aliases": [
+      "Tao",
+      "陶哲轩",
+      "Terence Tao"
+    ],
+    "wikidataId": "Q295981",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q295981"
+  },
+  {
+    "id": "caffarelli",
+    "kind": "person",
+    "name": "卡法雷利",
+    "nameEn": "Luis Caffarelli",
+    "born": 1948,
+    "died": null,
+    "country": "阿根廷、美国",
+    "branch": "analysis",
+    "wikiTitle": "Luis Caffarelli",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Caffarelli",
+      "https://www.wikidata.org/wiki/Q1076636"
+    ],
+    "aliases": [
+      "Caffarelli",
+      "卡法雷利",
+      "Luis Caffarelli"
+    ],
+    "wikidataId": "Q1076636",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1076636"
+  },
+  {
+    "id": "villani",
+    "kind": "person",
+    "name": "维拉尼",
+    "nameEn": "Cédric Villani",
+    "born": 1973,
+    "died": null,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Cédric Villani",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C%C3%A9dric_Villani",
+      "https://www.wikidata.org/wiki/Q334065"
+    ],
+    "aliases": [
+      "Villani",
+      "维拉尼",
+      "Cédric Villani"
+    ],
+    "wikidataId": "Q334065",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334065"
+  },
+  {
+    "id": "figalli",
+    "kind": "person",
+    "name": "菲加利",
+    "nameEn": "Alessio Figalli",
+    "born": 1984,
+    "died": null,
+    "country": "意大利",
+    "branch": "analysis",
+    "wikiTitle": "Alessio Figalli",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alessio_Figalli",
+      "https://www.wikidata.org/wiki/Q2641168"
+    ],
+    "aliases": [
+      "Figalli",
+      "菲加利",
+      "Alessio Figalli"
+    ],
+    "wikidataId": "Q2641168",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q2641168"
+  },
+  {
+    "id": "vazquez",
+    "kind": "person",
+    "name": "胡安·路易斯·巴斯克斯",
+    "nameEn": "Juan Luis Vázquez",
+    "born": 1946,
+    "died": null,
+    "country": "西班牙",
+    "branch": "analysis",
+    "wikiTitle": "Juan Luis Vázquez Suárez",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juan_Luis_V%C3%A1zquez_Su%C3%A1rez",
+      "https://www.wikidata.org/wiki/Q1710552"
+    ],
+    "aliases": [
+      "Vázquez",
+      "胡安·路易斯·巴斯克斯",
+      "Juan Luis Vázquez",
+      "Juan Luis Vázquez Suárez"
+    ],
+    "sourceChecked": "2026-12-08",
+    "wikidataId": "Q1710552",
+    "qid": "Q1710552"
+  },
+  {
+    "id": "evans",
+    "kind": "person",
+    "name": "劳伦斯·埃文斯",
+    "nameEn": "Lawrence C. Evans",
+    "born": 1949,
+    "died": null,
+    "country": "美国",
+    "branch": "analysis",
+    "wikiTitle": "Lawrence C. Evans",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrence_C._Evans",
+      "https://www.wikidata.org/wiki/Q1749608"
+    ],
+    "aliases": [
+      "Evans",
+      "劳伦斯·埃文斯",
+      "Lawrence C. Evans"
+    ],
+    "wikidataId": "Q1749608",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1749608"
+  },
+  {
+    "id": "lions-pierre",
+    "kind": "person",
+    "name": "皮埃尔-路易·利翁斯",
+    "nameEn": "Pierre-Louis Lions",
+    "born": 1956,
+    "died": null,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Pierre-Louis Lions",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierre-Louis_Lions",
+      "https://www.wikidata.org/wiki/Q334030"
+    ],
+    "aliases": [
+      "Lions",
+      "皮埃尔-路易·利翁斯",
+      "Pierre-Louis Lions"
+    ],
+    "wikidataId": "Q334030",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334030"
+  },
+  {
+    "id": "lions-jacques",
+    "kind": "person",
+    "name": "雅克-路易·利翁斯",
+    "nameEn": "Jacques-Louis Lions",
+    "born": 1928,
+    "died": 2001,
+    "country": "法国",
+    "branch": "applied",
+    "wikiTitle": "Jacques-Louis Lions",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jacques-Louis_Lions",
+      "https://www.wikidata.org/wiki/Q982534"
+    ],
+    "aliases": [
+      "Lions",
+      "雅克-路易·利翁斯",
+      "Jacques-Louis Lions"
+    ],
+    "wikidataId": "Q982534",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q982534"
+  },
+  {
+    "id": "ladyzhenskaya",
+    "kind": "person",
+    "name": "拉德任斯卡娅",
+    "nameEn": "Olga Ladyzhenskaya",
+    "born": 1922,
+    "died": 2004,
+    "country": "俄罗斯",
+    "branch": "analysis",
+    "wikiTitle": "Olga Ladyzhenskaya",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olga_Ladyzhenskaya",
+      "https://www.wikidata.org/wiki/Q450269"
+    ],
+    "aliases": [
+      "Ladyzhenskaya",
+      "拉德任斯卡娅",
+      "Olga Ladyzhenskaya"
+    ],
+    "wikidataId": "Q450269",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q450269"
+  },
+  {
+    "id": "kovalevskaya",
+    "kind": "person",
+    "name": "柯瓦列夫斯卡娅",
+    "nameEn": "Sofya Kovalevskaya",
+    "born": 1850,
+    "died": 1891,
+    "country": "俄罗斯",
+    "branch": "analysis",
+    "wikiTitle": "Sofya Kovalevskaya",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sofya_Kovalevskaya",
+      "https://www.wikidata.org/wiki/Q184535"
+    ],
+    "aliases": [
+      "Kovalevskaya",
+      "柯瓦列夫斯卡娅",
+      "Sofya Kovalevskaya"
+    ],
+    "wikidataId": "Q184535",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q184535"
+  },
+  {
+    "id": "julia",
+    "kind": "person",
+    "name": "朱利亚",
+    "nameEn": "Gaston Julia",
+    "born": 1893,
+    "died": 1978,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Gaston Julia",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gaston_Julia",
+      "https://www.wikidata.org/wiki/Q323238"
+    ],
+    "aliases": [
+      "Julia",
+      "朱利亚",
+      "Gaston Julia"
+    ],
+    "wikidataId": "Q323238",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q323238"
+  },
+  {
+    "id": "fatou",
+    "kind": "person",
+    "name": "法图",
+    "nameEn": "Pierre Fatou",
+    "born": 1878,
+    "died": 1929,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Pierre Fatou",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierre_Fatou",
+      "https://www.wikidata.org/wiki/Q723574"
+    ],
+    "aliases": [
+      "Fatou",
+      "法图",
+      "Pierre Fatou"
+    ],
+    "wikidataId": "Q723574",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q723574"
+  },
+  {
+    "id": "birkhoff",
+    "kind": "person",
+    "name": "乔治·伯克霍夫",
+    "nameEn": "George David Birkhoff",
+    "born": 1884,
+    "died": 1944,
+    "country": "美国",
+    "branch": "probability",
+    "wikiTitle": "George David Birkhoff",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_David_Birkhoff",
+      "https://www.wikidata.org/wiki/Q327301"
+    ],
+    "aliases": [
+      "Birkhoff",
+      "乔治·伯克霍夫",
+      "George David Birkhoff"
+    ],
+    "wikidataId": "Q327301",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q327301"
+  },
+  {
+    "id": "eberhard-hopf",
+    "kind": "person",
+    "name": "埃伯哈德·霍普夫",
+    "nameEn": "Eberhard Hopf",
+    "born": 1902,
+    "died": 1983,
+    "country": "德国、美国",
+    "branch": "probability",
+    "wikiTitle": "Eberhard Hopf",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eberhard_Hopf",
+      "https://www.wikidata.org/wiki/Q86070"
+    ],
+    "aliases": [
+      "Hopf",
+      "埃伯哈德·霍普夫",
+      "Eberhard Hopf"
+    ],
+    "wikidataId": "Q86070",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q86070"
+  },
+  {
+    "id": "sinai",
+    "kind": "person",
+    "name": "西奈",
+    "nameEn": "Yakov Sinai",
+    "born": 1935,
+    "died": null,
+    "country": "俄罗斯、美国",
+    "branch": "probability",
+    "wikiTitle": "Yakov Sinai",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yakov_Sinai",
+      "https://www.wikidata.org/wiki/Q950897"
+    ],
+    "aliases": [
+      "Sinai",
+      "西奈",
+      "Yakov Sinai"
+    ],
+    "wikidataId": "Q950897",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q950897"
+  },
+  {
+    "id": "arnold",
+    "kind": "person",
+    "name": "阿诺尔德",
+    "nameEn": "Vladimir Arnold",
+    "born": 1937,
+    "died": 2010,
+    "country": "俄罗斯",
+    "branch": "geometry",
+    "wikiTitle": "Vladimir Arnold",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Arnold",
+      "https://www.wikidata.org/wiki/Q157642"
+    ],
+    "aliases": [
+      "Arnold",
+      "阿诺尔德",
+      "Vladimir Arnold"
+    ],
+    "wikidataId": "Q157642",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q157642"
+  },
+  {
+    "id": "moser",
+    "kind": "person",
+    "name": "莫泽",
+    "nameEn": "Jürgen Moser",
+    "born": 1928,
+    "died": 1999,
+    "country": "德国、美国",
+    "branch": "probability",
+    "wikiTitle": "Jürgen Moser",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser",
+      "https://www.wikidata.org/wiki/Q65209"
+    ],
+    "aliases": [
+      "Moser",
+      "莫泽",
+      "Jürgen Moser"
+    ],
+    "wikidataId": "Q65209",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q65209"
+  },
+  {
+    "id": "smale",
+    "kind": "person",
+    "name": "斯梅尔",
+    "nameEn": "Stephen Smale",
+    "born": 1930,
+    "died": null,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Stephen Smale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Smale",
+      "https://www.wikidata.org/wiki/Q315394"
+    ],
+    "aliases": [
+      "Smale",
+      "斯梅尔",
+      "Stephen Smale"
+    ],
+    "wikidataId": "Q315394",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q315394"
+  },
+  {
+    "id": "sullivan",
+    "kind": "person",
+    "name": "丹尼斯·沙利文",
+    "nameEn": "Dennis Sullivan",
+    "born": 1941,
+    "died": null,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Dennis Sullivan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Sullivan",
+      "https://www.wikidata.org/wiki/Q726376"
+    ],
+    "aliases": [
+      "Sullivan",
+      "丹尼斯·沙利文",
+      "Dennis Sullivan"
+    ],
+    "wikidataId": "Q726376",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q726376"
+  },
+  {
+    "id": "thurston",
+    "kind": "person",
+    "name": "瑟斯顿",
+    "nameEn": "William Thurston",
+    "born": 1946,
+    "died": 2012,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "William Thurston",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Thurston",
+      "https://www.wikidata.org/wiki/Q333927"
+    ],
+    "aliases": [
+      "Thurston",
+      "瑟斯顿",
+      "William Thurston"
+    ],
+    "wikidataId": "Q333927",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333927"
+  },
+  {
+    "id": "milnor",
+    "kind": "person",
+    "name": "米尔诺",
+    "nameEn": "John Milnor",
+    "born": 1931,
+    "died": null,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "John Milnor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Milnor",
+      "https://www.wikidata.org/wiki/Q215765"
+    ],
+    "aliases": [
+      "Milnor",
+      "米尔诺",
+      "John Milnor"
+    ],
+    "wikidataId": "Q215765",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q215765"
+  },
+  {
+    "id": "bott",
+    "kind": "person",
+    "name": "博特",
+    "nameEn": "Raoul Bott",
+    "born": 1923,
+    "died": 2005,
+    "country": "匈牙利、美国",
+    "branch": "topology",
+    "wikiTitle": "Raoul Bott",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raoul_Bott",
+      "https://www.wikidata.org/wiki/Q441185"
+    ],
+    "aliases": [
+      "Bott",
+      "博特",
+      "Raoul Bott"
+    ],
+    "wikidataId": "Q441185",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q441185"
+  },
+  {
+    "id": "atiyah",
+    "kind": "person",
+    "name": "阿蒂亚",
+    "nameEn": "Michael Atiyah",
+    "born": 1929,
+    "died": 2019,
+    "country": "英国",
+    "branch": "geometry",
+    "wikiTitle": "Michael Atiyah",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Atiyah",
+      "https://www.wikidata.org/wiki/Q208356"
+    ],
+    "aliases": [
+      "Atiyah",
+      "阿蒂亚",
+      "Michael Atiyah"
+    ],
+    "wikidataId": "Q208356",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q208356"
+  },
+  {
+    "id": "singer",
+    "kind": "person",
+    "name": "伊萨多尔·辛格",
+    "nameEn": "Isadore Singer",
+    "born": 1924,
+    "died": 2021,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Isadore Singer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isadore_Singer",
+      "https://www.wikidata.org/wiki/Q353407"
+    ],
+    "aliases": [
+      "Singer",
+      "伊萨多尔·辛格",
+      "Isadore Singer"
+    ],
+    "wikidataId": "Q353407",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q353407"
+  },
+  {
+    "id": "hirzebruch",
+    "kind": "person",
+    "name": "希策布鲁赫",
+    "nameEn": "Friedrich Hirzebruch",
+    "born": 1927,
+    "died": 2012,
+    "country": "德国",
+    "branch": "geometry",
+    "wikiTitle": "Friedrich Hirzebruch",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Friedrich_Hirzebruch",
+      "https://www.wikidata.org/wiki/Q61753"
+    ],
+    "aliases": [
+      "Hirzebruch",
+      "希策布鲁赫",
+      "Friedrich Hirzebruch"
+    ],
+    "wikidataId": "Q61753",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61753"
+  },
+  {
+    "id": "chern",
+    "kind": "person",
+    "name": "陈省身",
+    "nameEn": "Shiing-Shen Chern",
+    "born": 1911,
+    "died": 2004,
+    "country": "中国、美国",
+    "branch": "geometry",
+    "wikiTitle": "Shiing-Shen Chern",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shiing-Shen_Chern",
+      "https://www.wikidata.org/wiki/Q328131"
+    ],
+    "aliases": [
+      "Chern",
+      "陈省身",
+      "Shiing-Shen Chern"
+    ],
+    "wikidataId": "Q328131",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q328131"
+  },
+  {
+    "id": "weil",
+    "kind": "person",
+    "name": "安德烈·韦伊",
+    "nameEn": "André Weil",
+    "born": 1906,
+    "died": 1998,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "André Weil",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Weil",
+      "https://www.wikidata.org/wiki/Q323232"
+    ],
+    "aliases": [
+      "Weil",
+      "安德烈·韦伊",
+      "André Weil"
+    ],
+    "wikidataId": "Q323232",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q323232"
+  },
+  {
+    "id": "grothendieck",
+    "kind": "person",
+    "name": "格罗滕迪克",
+    "nameEn": "Alexander Grothendieck",
+    "born": 1928,
+    "died": 2014,
+    "country": "法国",
+    "branch": "algebra",
+    "wikiTitle": "Alexander Grothendieck",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Grothendieck",
+      "https://www.wikidata.org/wiki/Q77141"
+    ],
+    "aliases": [
+      "Grothendieck",
+      "格罗滕迪克",
+      "Alexander Grothendieck"
+    ],
+    "wikidataId": "Q77141",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q77141"
+  },
+  {
+    "id": "serre",
+    "kind": "person",
+    "name": "塞尔",
+    "nameEn": "Jean-Pierre Serre",
+    "born": 1926,
+    "died": null,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "Jean-Pierre Serre",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Pierre_Serre",
+      "https://www.wikidata.org/wiki/Q212063"
+    ],
+    "aliases": [
+      "Serre",
+      "塞尔",
+      "Jean-Pierre Serre"
+    ],
+    "wikidataId": "Q212063",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q212063"
+  },
+  {
+    "id": "deligne",
+    "kind": "person",
+    "name": "德利涅",
+    "nameEn": "Pierre Deligne",
+    "born": 1944,
+    "died": null,
+    "country": "比利时",
+    "branch": "algebra",
+    "wikiTitle": "Pierre Deligne",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pierre_Deligne",
+      "https://www.wikidata.org/wiki/Q334045"
+    ],
+    "aliases": [
+      "Deligne",
+      "德利涅",
+      "Pierre Deligne"
+    ],
+    "wikidataId": "Q334045",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334045"
+  },
+  {
+    "id": "mumford",
+    "kind": "person",
+    "name": "芒福德",
+    "nameEn": "David Mumford",
+    "born": 1937,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "David Mumford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Mumford",
+      "https://www.wikidata.org/wiki/Q334021"
+    ],
+    "aliases": [
+      "Mumford",
+      "芒福德",
+      "David Mumford"
+    ],
+    "wikidataId": "Q334021",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334021"
+  },
+  {
+    "id": "zariski",
+    "kind": "person",
+    "name": "扎里斯基",
+    "nameEn": "Oscar Zariski",
+    "born": 1899,
+    "died": 1986,
+    "country": "俄罗斯、美国",
+    "branch": "algebra",
+    "wikiTitle": "Oscar Zariski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_Zariski",
+      "https://www.wikidata.org/wiki/Q381307"
+    ],
+    "aliases": [
+      "Zariski",
+      "扎里斯基",
+      "Oscar Zariski"
+    ],
+    "wikidataId": "Q381307",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q381307"
+  },
+  {
+    "id": "lefschetz",
+    "kind": "person",
+    "name": "莱夫谢茨",
+    "nameEn": "Solomon Lefschetz",
+    "born": 1884,
+    "died": 1972,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Solomon Lefschetz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Solomon_Lefschetz",
+      "https://www.wikidata.org/wiki/Q371942"
+    ],
+    "aliases": [
+      "Lefschetz",
+      "莱夫谢茨",
+      "Solomon Lefschetz"
+    ],
+    "wikidataId": "Q371942",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q371942"
+  },
+  {
+    "id": "hodge",
+    "kind": "person",
+    "name": "霍奇",
+    "nameEn": "W. V. D. Hodge",
+    "born": 1903,
+    "died": 1975,
+    "country": "英国",
+    "branch": "geometry",
+    "wikiTitle": "W. V. D. Hodge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/W._V._D._Hodge",
+      "https://www.wikidata.org/wiki/Q1356359"
+    ],
+    "aliases": [
+      "Hodge",
+      "霍奇",
+      "W. V. D. Hodge"
+    ],
+    "wikidataId": "Q1356359",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1356359"
+  },
+  {
+    "id": "kodaira",
+    "kind": "person",
+    "name": "小平邦彦",
+    "nameEn": "Kunihiko Kodaira",
+    "born": 1915,
+    "died": 1997,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Kunihiko Kodaira",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kunihiko_Kodaira",
+      "https://www.wikidata.org/wiki/Q333918"
+    ],
+    "aliases": [
+      "Kodaira",
+      "小平邦彦",
+      "Kunihiko Kodaira"
+    ],
+    "wikidataId": "Q333918",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333918"
+  },
+  {
+    "id": "hironaka",
+    "kind": "person",
+    "name": "广中平祐",
+    "nameEn": "Heisuke Hironaka",
+    "born": 1931,
+    "died": 2026,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Heisuke Hironaka",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heisuke_Hironaka",
+      "https://www.wikidata.org/wiki/Q183373"
+    ],
+    "aliases": [
+      "Hironaka",
+      "广中平祐",
+      "Heisuke Hironaka"
+    ],
+    "wikidataId": "Q183373",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q183373"
+  },
+  {
+    "id": "hartshorne",
+    "kind": "person",
+    "name": "哈茨霍恩",
+    "nameEn": "Robin Hartshorne",
+    "born": 1938,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Robin Hartshorne",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robin_Hartshorne",
+      "https://www.wikidata.org/wiki/Q1356332"
+    ],
+    "aliases": [
+      "Hartshorne",
+      "哈茨霍恩",
+      "Robin Hartshorne"
+    ],
+    "wikidataId": "Q1356332",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1356332"
+  },
+  {
+    "id": "griffiths",
+    "kind": "person",
+    "name": "格里菲斯",
+    "nameEn": "Phillip Griffiths",
+    "born": 1938,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Phillip Griffiths",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phillip_Griffiths",
+      "https://www.wikidata.org/wiki/Q1385013"
+    ],
+    "aliases": [
+      "Griffiths",
+      "格里菲斯",
+      "Phillip Griffiths"
+    ],
+    "wikidataId": "Q1385013",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1385013"
+  },
+  {
+    "id": "manin",
+    "kind": "person",
+    "name": "马宁",
+    "nameEn": "Yuri Manin",
+    "born": 1937,
+    "died": 2023,
+    "country": "俄罗斯",
+    "branch": "algebra",
+    "wikiTitle": "Yuri Manin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Manin",
+      "https://www.wikidata.org/wiki/Q65196"
+    ],
+    "aliases": [
+      "Manin",
+      "马宁",
+      "Yuri Manin"
+    ],
+    "wikidataId": "Q65196",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q65196"
+  },
+  {
+    "id": "faltings",
+    "kind": "person",
+    "name": "法尔廷斯",
+    "nameEn": "Gerd Faltings",
+    "born": 1954,
+    "died": null,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Gerd Faltings",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerd_Faltings",
+      "https://www.wikidata.org/wiki/Q77137"
+    ],
+    "aliases": [
+      "Faltings",
+      "法尔廷斯",
+      "Gerd Faltings"
+    ],
+    "wikidataId": "Q77137",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q77137"
+  },
+  {
+    "id": "wiles",
+    "kind": "person",
+    "name": "怀尔斯",
+    "nameEn": "Andrew Wiles",
+    "born": 1953,
+    "died": null,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "Andrew Wiles",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrew_Wiles",
+      "https://www.wikidata.org/wiki/Q184433"
+    ],
+    "aliases": [
+      "Wiles",
+      "怀尔斯",
+      "Andrew Wiles"
+    ],
+    "wikidataId": "Q184433",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q184433"
+  },
+  {
+    "id": "taylor",
+    "kind": "person",
+    "name": "理查德·泰勒",
+    "nameEn": "Richard Taylor",
+    "born": 1962,
+    "died": null,
+    "country": "英国、美国",
+    "branch": "number",
+    "wikiTitle": "Richard Taylor (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Taylor_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q712170"
+    ],
+    "aliases": [
+      "Taylor",
+      "理查德·泰勒",
+      "Richard Taylor"
+    ],
+    "wikidataId": "Q712170",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q712170"
+  },
+  {
+    "id": "ribet",
+    "kind": "person",
+    "name": "里贝特",
+    "nameEn": "Ken Ribet",
+    "born": 1948,
+    "died": null,
+    "country": "美国",
+    "branch": "number",
+    "wikiTitle": "Ken Ribet",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ken_Ribet",
+      "https://www.wikidata.org/wiki/Q535655"
+    ],
+    "aliases": [
+      "Ribet",
+      "里贝特",
+      "Ken Ribet"
+    ],
+    "wikidataId": "Q535655",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q535655"
+  },
+  {
+    "id": "langlands",
+    "kind": "person",
+    "name": "朗兰兹",
+    "nameEn": "Robert Langlands",
+    "born": 1936,
+    "died": null,
+    "country": "加拿大、美国",
+    "branch": "number",
+    "wikiTitle": "Robert Langlands",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Langlands",
+      "https://www.wikidata.org/wiki/Q711278"
+    ],
+    "aliases": [
+      "Langlands",
+      "朗兰兹",
+      "Robert Langlands"
+    ],
+    "wikidataId": "Q711278",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q711278"
+  },
+  {
+    "id": "lang",
+    "kind": "person",
+    "name": "塞尔日·朗",
+    "nameEn": "Serge Lang",
+    "born": 1927,
+    "died": 2005,
+    "country": "法国、美国",
+    "branch": "number",
+    "wikiTitle": "Serge Lang",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Serge_Lang",
+      "https://www.wikidata.org/wiki/Q371948"
+    ],
+    "aliases": [
+      "Lang",
+      "塞尔日·朗",
+      "Serge Lang"
+    ],
+    "wikidataId": "Q371948",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q371948"
+  },
+  {
+    "id": "tate",
+    "kind": "person",
+    "name": "约翰·泰特",
+    "nameEn": "John Tate",
+    "born": 1925,
+    "died": 2019,
+    "country": "美国",
+    "branch": "number",
+    "wikiTitle": "John Tate (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Tate_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q351822"
+    ],
+    "aliases": [
+      "Tate",
+      "约翰·泰特",
+      "John Tate"
+    ],
+    "wikidataId": "Q351822",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q351822"
+  },
+  {
+    "id": "shimura",
+    "kind": "person",
+    "name": "志村五郎",
+    "nameEn": "Goro Shimura",
+    "born": 1930,
+    "died": 2019,
+    "country": "日本",
+    "branch": "number",
+    "wikiTitle": "Goro Shimura",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goro_Shimura",
+      "https://www.wikidata.org/wiki/Q353411"
+    ],
+    "aliases": [
+      "Shimura",
+      "志村五郎",
+      "Goro Shimura"
+    ],
+    "wikidataId": "Q353411",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q353411"
+  },
+  {
+    "id": "taniyama",
+    "kind": "person",
+    "name": "谷山丰",
+    "nameEn": "Yutaka Taniyama",
+    "born": 1927,
+    "died": 1958,
+    "country": "日本",
+    "branch": "number",
+    "wikiTitle": "Yutaka Taniyama",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yutaka_Taniyama",
+      "https://www.wikidata.org/wiki/Q351405"
+    ],
+    "aliases": [
+      "Taniyama",
+      "谷山丰",
+      "Yutaka Taniyama"
+    ],
+    "wikidataId": "Q351405",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q351405"
+  },
+  {
+    "id": "hasse",
+    "kind": "person",
+    "name": "哈塞",
+    "nameEn": "Helmut Hasse",
+    "born": 1898,
+    "died": 1979,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Helmut Hasse",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Helmut_Hasse",
+      "https://www.wikidata.org/wiki/Q61768"
+    ],
+    "aliases": [
+      "Hasse",
+      "哈塞",
+      "Helmut Hasse"
+    ],
+    "wikidataId": "Q61768",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61768"
+  },
+  {
+    "id": "chevalley",
+    "kind": "person",
+    "name": "谢瓦莱",
+    "nameEn": "Claude Chevalley",
+    "born": 1909,
+    "died": 1984,
+    "country": "法国",
+    "branch": "algebra",
+    "wikiTitle": "Claude Chevalley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Chevalley",
+      "https://www.wikidata.org/wiki/Q634850"
+    ],
+    "aliases": [
+      "Chevalley",
+      "谢瓦莱",
+      "Claude Chevalley"
+    ],
+    "wikidataId": "Q634850",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q634850"
+  },
+  {
+    "id": "takagi",
+    "kind": "person",
+    "name": "高木贞治",
+    "nameEn": "Teiji Takagi",
+    "born": 1875,
+    "died": 1960,
+    "country": "日本",
+    "branch": "number",
+    "wikiTitle": "Teiji Takagi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Teiji_Takagi",
+      "https://www.wikidata.org/wiki/Q476959"
+    ],
+    "aliases": [
+      "Takagi",
+      "高木贞治",
+      "Teiji Takagi"
+    ],
+    "wikidataId": "Q476959",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q476959"
+  },
+  {
+    "id": "krull",
+    "kind": "person",
+    "name": "沃尔夫冈·克鲁尔",
+    "nameEn": "Wolfgang Krull",
+    "born": 1899,
+    "died": 1971,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Wolfgang Krull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolfgang_Krull",
+      "https://www.wikidata.org/wiki/Q65185"
+    ],
+    "aliases": [
+      "Krull",
+      "沃尔夫冈·克鲁尔",
+      "Wolfgang Krull"
+    ],
+    "wikidataId": "Q65185",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q65185"
+  },
+  {
+    "id": "nakayama",
+    "kind": "person",
+    "name": "中山正",
+    "nameEn": "Tadashi Nakayama",
+    "born": 1912,
+    "died": 1964,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Tadashi Nakayama (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tadashi_Nakayama_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q324943"
+    ],
+    "aliases": [
+      "Nakayama",
+      "中山正",
+      "Tadashi Nakayama"
+    ],
+    "wikidataId": "Q324943",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q324943"
+  },
+  {
+    "id": "nagata",
+    "kind": "person",
+    "name": "永田雅宜",
+    "nameEn": "Masayoshi Nagata",
+    "born": 1927,
+    "died": 2008,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Masayoshi Nagata",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Masayoshi_Nagata",
+      "https://www.wikidata.org/wiki/Q1381102"
+    ],
+    "aliases": [
+      "Nagata",
+      "永田雅宜",
+      "Masayoshi Nagata"
+    ],
+    "wikidataId": "Q1381102",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1381102"
+  },
+  {
+    "id": "matsumura",
+    "kind": "person",
+    "name": "松村英之",
+    "nameEn": "Hideyuki Matsumura",
+    "born": 1930,
+    "died": 1995,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Hideyuki Matsumura",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hideyuki_Matsumura",
+      "https://www.wikidata.org/wiki/Q59526510"
+    ],
+    "aliases": [
+      "Matsumura",
+      "松村英之",
+      "Hideyuki Matsumura"
+    ],
+    "wikidataId": "Q59526510",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q59526510"
+  },
+  {
+    "id": "kaplansky",
+    "kind": "person",
+    "name": "卡普兰斯基",
+    "nameEn": "Irving Kaplansky",
+    "born": 1917,
+    "died": 2006,
+    "country": "加拿大、美国",
+    "branch": "algebra",
+    "wikiTitle": "Irving Kaplansky",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irving_Kaplansky",
+      "https://www.wikidata.org/wiki/Q129368"
+    ],
+    "aliases": [
+      "Kaplansky",
+      "卡普兰斯基",
+      "Irving Kaplansky"
+    ],
+    "wikidataId": "Q129368",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q129368"
+  },
+  {
+    "id": "jacobson",
+    "kind": "person",
+    "name": "雅各布森",
+    "nameEn": "Nathan Jacobson",
+    "born": 1910,
+    "died": 1999,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Nathan Jacobson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nathan_Jacobson",
+      "https://www.wikidata.org/wiki/Q951276"
+    ],
+    "aliases": [
+      "Jacobson",
+      "雅各布森",
+      "Nathan Jacobson"
+    ],
+    "wikidataId": "Q951276",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q951276"
+  },
+  {
+    "id": "brauer",
+    "kind": "person",
+    "name": "理查德·布劳尔",
+    "nameEn": "Richard Brauer",
+    "born": 1901,
+    "died": 1977,
+    "country": "德国、美国",
+    "branch": "algebra",
+    "wikiTitle": "Richard Brauer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Brauer",
+      "https://www.wikidata.org/wiki/Q65201"
+    ],
+    "aliases": [
+      "Brauer",
+      "理查德·布劳尔",
+      "Richard Brauer"
+    ],
+    "wikidataId": "Q65201",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q65201"
+  },
+  {
+    "id": "burnside",
+    "kind": "person",
+    "name": "伯恩赛德",
+    "nameEn": "William Burnside",
+    "born": 1852,
+    "died": 1927,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "William Burnside",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Burnside",
+      "https://www.wikidata.org/wiki/Q442983"
+    ],
+    "aliases": [
+      "Burnside",
+      "伯恩赛德",
+      "William Burnside"
+    ],
+    "wikidataId": "Q442983",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q442983"
+  },
+  {
+    "id": "schur",
+    "kind": "person",
+    "name": "伊赛·舒尔",
+    "nameEn": "Issai Schur",
+    "born": 1875,
+    "died": 1941,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Issai Schur",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Issai_Schur",
+      "https://www.wikidata.org/wiki/Q72599",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Schur/"
+    ],
+    "aliases": [
+      "Schur",
+      "伊赛·舒尔",
+      "Issai Schur"
+    ],
+    "wikidataId": "Q72599",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q72599",
+    "dateOverrides": {
+      "born": {
+        "value": 1875,
+        "sourceUrl": "https://mathshistory.st-andrews.ac.uk/Biographies/Schur/",
+        "reason": "Wikidata 儒略历声明经 SPARQL 归一化为 1876，与传记来源冲突；依 MacTutor 保留 1875。"
+      }
+    }
+  },
+  {
+    "id": "hall",
+    "kind": "person",
+    "name": "菲利普·霍尔",
+    "nameEn": "Philip Hall",
+    "born": 1904,
+    "died": 1982,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "Philip Hall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Philip_Hall",
+      "https://www.wikidata.org/wiki/Q948396"
+    ],
+    "aliases": [
+      "Hall",
+      "菲利普·霍尔",
+      "Philip Hall"
+    ],
+    "wikidataId": "Q948396",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q948396"
+  },
+  {
+    "id": "john-conway",
+    "kind": "person",
+    "name": "约翰·康威",
+    "nameEn": "John Horton Conway",
+    "born": 1937,
+    "died": 2020,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "John Horton Conway",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Horton_Conway",
+      "https://www.wikidata.org/wiki/Q268961"
+    ],
+    "aliases": [
+      "Conway",
+      "约翰·康威",
+      "John Horton Conway"
+    ],
+    "wikidataId": "Q268961",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q268961"
+  },
+  {
+    "id": "thompson",
+    "kind": "person",
+    "name": "约翰·汤普森",
+    "nameEn": "John G. Thompson",
+    "born": 1932,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "John G. Thompson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_G._Thompson",
+      "https://www.wikidata.org/wiki/Q313168"
+    ],
+    "aliases": [
+      "Thompson",
+      "约翰·汤普森",
+      "John G. Thompson"
+    ],
+    "wikidataId": "Q313168",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q313168"
+  },
+  {
+    "id": "feit",
+    "kind": "person",
+    "name": "费特",
+    "nameEn": "Walter Feit",
+    "born": 1930,
+    "died": 2004,
+    "country": "奥地利、美国",
+    "branch": "algebra",
+    "wikiTitle": "Walter Feit",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walter_Feit",
+      "https://www.wikidata.org/wiki/Q949521"
+    ],
+    "aliases": [
+      "Feit",
+      "费特",
+      "Walter Feit"
+    ],
+    "wikidataId": "Q949521",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q949521"
+  },
+  {
+    "id": "gorenstein",
+    "kind": "person",
+    "name": "戈伦斯坦",
+    "nameEn": "Daniel Gorenstein",
+    "born": 1923,
+    "died": 1992,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Daniel Gorenstein",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Gorenstein",
+      "https://www.wikidata.org/wiki/Q1160901"
+    ],
+    "aliases": [
+      "Gorenstein",
+      "戈伦斯坦",
+      "Daniel Gorenstein"
+    ],
+    "wikidataId": "Q1160901",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1160901"
+  },
+  {
+    "id": "borcherds",
+    "kind": "person",
+    "name": "博切尔兹",
+    "nameEn": "Richard Borcherds",
+    "born": 1959,
+    "died": null,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "Richard Borcherds",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Borcherds",
+      "https://www.wikidata.org/wiki/Q334010"
+    ],
+    "aliases": [
+      "Borcherds",
+      "博切尔兹",
+      "Richard Borcherds"
+    ],
+    "wikidataId": "Q334010",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334010"
+  },
+  {
+    "id": "lusztig",
+    "kind": "person",
+    "name": "卢斯蒂格",
+    "nameEn": "George Lusztig",
+    "born": 1946,
+    "died": null,
+    "country": "罗马尼亚、美国",
+    "branch": "algebra",
+    "wikiTitle": "George Lusztig",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Lusztig",
+      "https://www.wikidata.org/wiki/Q426855"
+    ],
+    "aliases": [
+      "Lusztig",
+      "卢斯蒂格",
+      "George Lusztig"
+    ],
+    "wikidataId": "Q426855",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q426855"
+  },
+  {
+    "id": "kazhdan",
+    "kind": "person",
+    "name": "卡日丹",
+    "nameEn": "David Kazhdan",
+    "born": 1946,
+    "died": null,
+    "country": "以色列、美国",
+    "branch": "algebra",
+    "wikiTitle": "David Kazhdan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Kazhdan",
+      "https://www.wikidata.org/wiki/Q1174945"
+    ],
+    "aliases": [
+      "Kazhdan",
+      "卡日丹",
+      "David Kazhdan"
+    ],
+    "wikidataId": "Q1174945",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1174945"
+  },
+  {
+    "id": "bernstein",
+    "kind": "person",
+    "name": "约瑟夫·伯恩斯坦",
+    "nameEn": "Joseph Bernstein",
+    "born": 1945,
+    "died": null,
+    "country": "以色列",
+    "branch": "algebra",
+    "wikiTitle": "Joseph Bernstein",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph_Bernstein",
+      "https://www.wikidata.org/wiki/Q370530"
+    ],
+    "aliases": [
+      "Bernstein",
+      "约瑟夫·伯恩斯坦",
+      "Joseph Bernstein"
+    ],
+    "wikidataId": "Q370530",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q370530"
+  },
+  {
+    "id": "gelfand",
+    "kind": "person",
+    "name": "盖尔范德",
+    "nameEn": "Israel Gelfand",
+    "born": 1913,
+    "died": 2009,
+    "country": "俄罗斯、美国",
+    "branch": "analysis",
+    "wikiTitle": "Israel Gelfand",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Israel_Gelfand",
+      "https://www.wikidata.org/wiki/Q315414"
+    ],
+    "aliases": [
+      "Gelfand",
+      "盖尔范德",
+      "Israel Gelfand"
+    ],
+    "wikidataId": "Q315414",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q315414"
+  },
+  {
+    "id": "harish-chandra",
+    "kind": "person",
+    "name": "哈里什-钱德拉",
+    "nameEn": "Harish-Chandra",
+    "born": 1923,
+    "died": 1983,
+    "country": "印度、美国",
+    "branch": "algebra",
+    "wikiTitle": "Harish-Chandra",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harish-Chandra",
+      "https://www.wikidata.org/wiki/Q1585395"
+    ],
+    "aliases": [
+      "Harish-Chandra",
+      "哈里什-钱德拉"
+    ],
+    "wikidataId": "Q1585395",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1585395"
+  },
+  {
+    "id": "mackey",
+    "kind": "person",
+    "name": "麦基",
+    "nameEn": "George Mackey",
+    "born": 1916,
+    "died": 2006,
+    "country": "美国",
+    "branch": "analysis",
+    "wikiTitle": "George Mackey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Mackey",
+      "https://www.wikidata.org/wiki/Q1384643"
+    ],
+    "aliases": [
+      "Mackey",
+      "麦基",
+      "George Mackey"
+    ],
+    "wikidataId": "Q1384643",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1384643"
+  },
+  {
+    "id": "howe",
+    "kind": "person",
+    "name": "罗杰·豪",
+    "nameEn": "Roger Howe",
+    "born": 1945,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Roger Evans Howe",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roger_Evans_Howe",
+      "https://www.wikidata.org/wiki/Q2161738"
+    ],
+    "aliases": [
+      "Howe",
+      "罗杰·豪",
+      "Roger Howe",
+      "Roger Evans Howe"
+    ],
+    "wikidataId": "Q2161738",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q2161738"
+  },
+  {
+    "id": "borel-armand",
+    "kind": "person",
+    "name": "阿尔芒·博雷尔",
+    "nameEn": "Armand Borel",
+    "born": 1923,
+    "died": 2003,
+    "country": "瑞士、美国",
+    "branch": "algebra",
+    "wikiTitle": "Armand Borel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Armand_Borel",
+      "https://www.wikidata.org/wiki/Q123474"
+    ],
+    "aliases": [
+      "Borel",
+      "阿尔芒·博雷尔",
+      "Armand Borel"
+    ],
+    "wikidataId": "Q123474",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q123474"
+  },
+  {
+    "id": "sergei-novikov",
+    "kind": "person",
+    "name": "谢尔盖·诺维科夫",
+    "nameEn": "Sergei Novikov",
+    "born": 1938,
+    "died": 2024,
+    "country": "俄罗斯",
+    "branch": "topology",
+    "wikiTitle": "Sergei Novikov (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sergei_Novikov_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q333975"
+    ],
+    "aliases": [
+      "Novikov",
+      "谢尔盖·诺维科夫",
+      "Sergei Novikov"
+    ],
+    "wikidataId": "Q333975",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333975"
+  },
+  {
+    "id": "pontryagin",
+    "kind": "person",
+    "name": "庞特里亚金",
+    "nameEn": "Lev Pontryagin",
+    "born": 1908,
+    "died": 1988,
+    "country": "俄罗斯",
+    "branch": "topology",
+    "wikiTitle": "Lev Pontryagin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lev_Pontryagin",
+      "https://www.wikidata.org/wiki/Q451319"
+    ],
+    "aliases": [
+      "Pontryagin",
+      "庞特里亚金",
+      "Lev Pontryagin"
+    ],
+    "wikidataId": "Q451319",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q451319"
+  },
+  {
+    "id": "pavel-alexandrov",
+    "kind": "person",
+    "name": "帕维尔·亚历山德罗夫",
+    "nameEn": "Pavel Alexandrov",
+    "born": 1896,
+    "died": 1982,
+    "country": "俄罗斯",
+    "branch": "topology",
+    "wikiTitle": "Pavel Alexandrov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pavel_Alexandrov",
+      "https://www.wikidata.org/wiki/Q325696"
+    ],
+    "aliases": [
+      "Alexandrov",
+      "帕维尔·亚历山德罗夫",
+      "Pavel Alexandrov"
+    ],
+    "wikidataId": "Q325696",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q325696"
+  },
+  {
+    "id": "alexander",
+    "kind": "person",
+    "name": "詹姆斯·亚历山大",
+    "nameEn": "James Waddell Alexander II",
+    "born": 1888,
+    "died": 1971,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "James Waddell Alexander II",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Waddell_Alexander_II",
+      "https://www.wikidata.org/wiki/Q723607"
+    ],
+    "aliases": [
+      "II",
+      "詹姆斯·亚历山大",
+      "James Waddell Alexander II"
+    ],
+    "wikidataId": "Q723607",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q723607"
+  },
+  {
+    "id": "hurewicz",
+    "kind": "person",
+    "name": "胡列维茨",
+    "nameEn": "Witold Hurewicz",
+    "born": 1904,
+    "died": 1956,
+    "country": "波兰、美国",
+    "branch": "topology",
+    "wikiTitle": "Witold Hurewicz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witold_Hurewicz",
+      "https://www.wikidata.org/wiki/Q1930684"
+    ],
+    "aliases": [
+      "Hurewicz",
+      "胡列维茨",
+      "Witold Hurewicz"
+    ],
+    "wikidataId": "Q1930684",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1930684"
+  },
+  {
+    "id": "whitney",
+    "kind": "person",
+    "name": "哈斯勒·惠特尼",
+    "nameEn": "Hassler Whitney",
+    "born": 1907,
+    "died": 1989,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Hassler Whitney",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hassler_Whitney",
+      "https://www.wikidata.org/wiki/Q742072"
+    ],
+    "aliases": [
+      "Whitney",
+      "哈斯勒·惠特尼",
+      "Hassler Whitney"
+    ],
+    "wikidataId": "Q742072",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q742072"
+  },
+  {
+    "id": "hopf",
+    "kind": "person",
+    "name": "海因茨·霍普夫",
+    "nameEn": "Heinz Hopf",
+    "born": 1894,
+    "died": 1971,
+    "country": "德国、瑞士",
+    "branch": "topology",
+    "wikiTitle": "Heinz Hopf",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinz_Hopf",
+      "https://www.wikidata.org/wiki/Q78448"
+    ],
+    "aliases": [
+      "Hopf",
+      "海因茨·霍普夫",
+      "Heinz Hopf"
+    ],
+    "wikidataId": "Q78448",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q78448"
+  },
+  {
+    "id": "whitehead",
+    "kind": "person",
+    "name": "约翰·怀特海德",
+    "nameEn": "J. H. C. Whitehead",
+    "born": 1904,
+    "died": 1960,
+    "country": "英国",
+    "branch": "topology",
+    "wikiTitle": "J. H. C. Whitehead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J._H._C._Whitehead",
+      "https://www.wikidata.org/wiki/Q378553"
+    ],
+    "aliases": [
+      "Whitehead",
+      "约翰·怀特海德",
+      "J. H. C. Whitehead"
+    ],
+    "wikidataId": "Q378553",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q378553"
+  },
+  {
+    "id": "steenrod",
+    "kind": "person",
+    "name": "斯廷罗德",
+    "nameEn": "Norman Steenrod",
+    "born": 1910,
+    "died": 1971,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Norman Steenrod",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norman_Steenrod",
+      "https://www.wikidata.org/wiki/Q1385051"
+    ],
+    "aliases": [
+      "Steenrod",
+      "斯廷罗德",
+      "Norman Steenrod"
+    ],
+    "wikidataId": "Q1385051",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1385051"
+  },
+  {
+    "id": "eilenberg",
+    "kind": "person",
+    "name": "艾伦伯格",
+    "nameEn": "Samuel Eilenberg",
+    "born": 1913,
+    "died": 1998,
+    "country": "波兰、美国",
+    "branch": "topology",
+    "wikiTitle": "Samuel Eilenberg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samuel_Eilenberg",
+      "https://www.wikidata.org/wiki/Q535833"
+    ],
+    "aliases": [
+      "Eilenberg",
+      "艾伦伯格",
+      "Samuel Eilenberg"
+    ],
+    "wikidataId": "Q535833",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q535833"
+  },
+  {
+    "id": "mac-lane",
+    "kind": "person",
+    "name": "麦克莱恩",
+    "nameEn": "Saunders Mac Lane",
+    "born": 1909,
+    "died": 2005,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Saunders Mac Lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saunders_Mac_Lane",
+      "https://www.wikidata.org/wiki/Q441223"
+    ],
+    "aliases": [
+      "Lane",
+      "麦克莱恩",
+      "Saunders Mac Lane"
+    ],
+    "wikidataId": "Q441223",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q441223"
+  },
+  {
+    "id": "quillen",
+    "kind": "person",
+    "name": "奎伦",
+    "nameEn": "Daniel Quillen",
+    "born": 1940,
+    "died": 2011,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Daniel Quillen",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_Quillen",
+      "https://www.wikidata.org/wiki/Q369658"
+    ],
+    "aliases": [
+      "Quillen",
+      "奎伦",
+      "Daniel Quillen"
+    ],
+    "wikidataId": "Q369658",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369658"
+  },
+  {
+    "id": "adams",
+    "kind": "person",
+    "name": "弗兰克·亚当斯",
+    "nameEn": "Frank Adams",
+    "born": 1930,
+    "died": 1989,
+    "country": "英国",
+    "branch": "topology",
+    "wikiTitle": "Frank Adams",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_Adams",
+      "https://www.wikidata.org/wiki/Q1385061"
+    ],
+    "aliases": [
+      "Adams",
+      "弗兰克·亚当斯",
+      "Frank Adams"
+    ],
+    "wikidataId": "Q1385061",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1385061"
+  },
+  {
+    "id": "wall",
+    "kind": "person",
+    "name": "查尔斯·沃尔",
+    "nameEn": "C. T. C. Wall",
+    "born": 1936,
+    "died": 2026,
+    "country": "英国",
+    "branch": "topology",
+    "wikiTitle": "C. T. C. Wall",
+    "sources": [
+      "https://en.wikipedia.org/wiki/C._T._C._Wall",
+      "https://www.wikidata.org/wiki/Q527698"
+    ],
+    "aliases": [
+      "Wall",
+      "查尔斯·沃尔",
+      "C. T. C. Wall"
+    ],
+    "wikidataId": "Q527698",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q527698"
+  },
+  {
+    "id": "thom",
+    "kind": "person",
+    "name": "勒内·托姆",
+    "nameEn": "René Thom",
+    "born": 1923,
+    "died": 2002,
+    "country": "法国",
+    "branch": "topology",
+    "wikiTitle": "René Thom",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Thom",
+      "https://www.wikidata.org/wiki/Q164428"
+    ],
+    "aliases": [
+      "Thom",
+      "勒内·托姆",
+      "René Thom"
+    ],
+    "wikidataId": "Q164428",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q164428"
+  },
+  {
+    "id": "haefliger",
+    "kind": "person",
+    "name": "安德烈·阿夫利格",
+    "nameEn": "André Haefliger",
+    "born": 1929,
+    "died": 2023,
+    "country": "瑞士",
+    "branch": "topology",
+    "wikiTitle": "André Haefliger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andr%C3%A9_Haefliger",
+      "https://www.wikidata.org/wiki/Q118872"
+    ],
+    "aliases": [
+      "Haefliger",
+      "安德烈·阿夫利格",
+      "André Haefliger"
+    ],
+    "wikidataId": "Q118872",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q118872"
+  },
+  {
+    "id": "freedman",
+    "kind": "person",
+    "name": "弗里德曼",
+    "nameEn": "Michael Freedman",
+    "born": 1951,
+    "died": null,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Michael Freedman",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Michael_Freedman",
+      "https://www.wikidata.org/wiki/Q333494"
+    ],
+    "aliases": [
+      "Freedman",
+      "弗里德曼",
+      "Michael Freedman"
+    ],
+    "wikidataId": "Q333494",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333494"
+  },
+  {
+    "id": "donaldson",
+    "kind": "person",
+    "name": "唐纳森",
+    "nameEn": "Simon Donaldson",
+    "born": 1957,
+    "died": null,
+    "country": "英国",
+    "branch": "geometry",
+    "wikiTitle": "Simon Donaldson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simon_Donaldson",
+      "https://www.wikidata.org/wiki/Q334039"
+    ],
+    "aliases": [
+      "Donaldson",
+      "唐纳森",
+      "Simon Donaldson"
+    ],
+    "wikidataId": "Q334039",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334039"
+  },
+  {
+    "id": "taubes",
+    "kind": "person",
+    "name": "陶布斯",
+    "nameEn": "Clifford Taubes",
+    "born": 1954,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Clifford Taubes",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clifford_Taubes",
+      "https://www.wikidata.org/wiki/Q544991"
+    ],
+    "aliases": [
+      "Taubes",
+      "陶布斯",
+      "Clifford Taubes"
+    ],
+    "wikidataId": "Q544991",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q544991"
+  },
+  {
+    "id": "uhlenbeck",
+    "kind": "person",
+    "name": "乌伦贝克",
+    "nameEn": "Karen Uhlenbeck",
+    "born": 1942,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Karen Uhlenbeck",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Karen_Uhlenbeck",
+      "https://www.wikidata.org/wiki/Q38636"
+    ],
+    "aliases": [
+      "Uhlenbeck",
+      "乌伦贝克",
+      "Karen Uhlenbeck"
+    ],
+    "wikidataId": "Q38636",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q38636"
+  },
+  {
+    "id": "schoen",
+    "kind": "person",
+    "name": "理查德·舍恩",
+    "nameEn": "Richard Schoen",
+    "born": 1950,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Richard Schoen",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_Schoen",
+      "https://www.wikidata.org/wiki/Q455610"
+    ],
+    "aliases": [
+      "Schoen",
+      "理查德·舍恩",
+      "Richard Schoen"
+    ],
+    "wikidataId": "Q455610",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q455610"
+  },
+  {
+    "id": "yau",
+    "kind": "person",
+    "name": "丘成桐",
+    "nameEn": "Shing-Tung Yau",
+    "born": 1949,
+    "died": null,
+    "country": "中国、美国",
+    "branch": "geometry",
+    "wikiTitle": "Shing-Tung Yau",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shing-Tung_Yau",
+      "https://www.wikidata.org/wiki/Q334760"
+    ],
+    "aliases": [
+      "Yau",
+      "丘成桐",
+      "Shing-Tung Yau"
+    ],
+    "wikidataId": "Q334760",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334760"
+  },
+  {
+    "id": "richard-hamilton",
+    "kind": "person",
+    "name": "理查德·哈密顿",
+    "nameEn": "Richard S. Hamilton",
+    "born": 1943,
+    "died": 2024,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Richard S. Hamilton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_S._Hamilton",
+      "https://www.wikidata.org/wiki/Q239904"
+    ],
+    "aliases": [
+      "Hamilton",
+      "理查德·哈密顿",
+      "Richard S. Hamilton"
+    ],
+    "wikidataId": "Q239904",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q239904"
+  },
+  {
+    "id": "perelman",
+    "kind": "person",
+    "name": "佩雷尔曼",
+    "nameEn": "Grigori Perelman",
+    "born": 1966,
+    "died": null,
+    "country": "俄罗斯",
+    "branch": "geometry",
+    "wikiTitle": "Grigori Perelman",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grigori_Perelman",
+      "https://www.wikidata.org/wiki/Q117346"
+    ],
+    "aliases": [
+      "Perelman",
+      "佩雷尔曼",
+      "Grigori Perelman"
+    ],
+    "wikidataId": "Q117346",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q117346"
+  },
+  {
+    "id": "gromov",
+    "kind": "person",
+    "name": "格罗莫夫",
+    "nameEn": "Mikhail Gromov",
+    "born": 1943,
+    "died": null,
+    "country": "法国、俄罗斯",
+    "branch": "geometry",
+    "wikiTitle": "Mikhael Gromov (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mikhael_Gromov_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q353451"
+    ],
+    "aliases": [
+      "Gromov",
+      "格罗莫夫",
+      "Mikhail Gromov",
+      "Mikhael Gromov"
+    ],
+    "wikidataId": "Q353451",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q353451"
+  },
+  {
+    "id": "cheeger",
+    "kind": "person",
+    "name": "奇格",
+    "nameEn": "Jeff Cheeger",
+    "born": 1943,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Jeff Cheeger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jeff_Cheeger",
+      "https://www.wikidata.org/wiki/Q526247"
+    ],
+    "aliases": [
+      "Cheeger",
+      "奇格",
+      "Jeff Cheeger"
+    ],
+    "wikidataId": "Q526247",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q526247"
+  },
+  {
+    "id": "berger",
+    "kind": "person",
+    "name": "马塞尔·贝尔热",
+    "nameEn": "Marcel Berger",
+    "born": 1927,
+    "died": 2016,
+    "country": "法国",
+    "branch": "geometry",
+    "wikiTitle": "Marcel Berger",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marcel_Berger",
+      "https://www.wikidata.org/wiki/Q553949"
+    ],
+    "aliases": [
+      "Berger",
+      "马塞尔·贝尔热",
+      "Marcel Berger"
+    ],
+    "wikidataId": "Q553949",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q553949"
+  },
+  {
+    "id": "alexandrov",
+    "kind": "person",
+    "name": "亚历山大·亚历山德罗夫",
+    "nameEn": "Aleksandr Danilovich Aleksandrov",
+    "born": 1912,
+    "died": 1999,
+    "country": "俄罗斯",
+    "branch": "geometry",
+    "wikiTitle": "Aleksandr Aleksandrov (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleksandr_Aleksandrov_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q934314"
+    ],
+    "aliases": [
+      "Aleksandrov",
+      "亚历山大·亚历山德罗夫",
+      "Aleksandr Danilovich Aleksandrov",
+      "Aleksandr Aleksandrov"
+    ],
+    "wikidataId": "Q934314",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q934314"
+  },
+  {
+    "id": "peter-sarnak",
+    "kind": "person",
+    "name": "彼得·萨尔纳克",
+    "nameEn": "Peter Sarnak",
+    "born": 1953,
+    "died": null,
+    "country": "南非、美国",
+    "branch": "number",
+    "wikiTitle": "Peter Sarnak",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Sarnak",
+      "https://www.wikidata.org/wiki/Q1384983"
+    ],
+    "aliases": [
+      "Sarnak",
+      "彼得·萨尔纳克",
+      "Peter Sarnak"
+    ],
+    "wikidataId": "Q1384983",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1384983"
+  },
+  {
+    "id": "selberg",
+    "kind": "person",
+    "name": "塞尔伯格",
+    "nameEn": "Atle Selberg",
+    "born": 1917,
+    "died": 2007,
+    "country": "挪威、美国",
+    "branch": "number",
+    "wikiTitle": "Atle Selberg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Atle_Selberg",
+      "https://www.wikidata.org/wiki/Q211041"
+    ],
+    "aliases": [
+      "Selberg",
+      "塞尔伯格",
+      "Atle Selberg"
+    ],
+    "wikidataId": "Q211041",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q211041"
+  },
+  {
+    "id": "erdos",
+    "kind": "person",
+    "name": "埃尔德什",
+    "nameEn": "Paul Erdős",
+    "born": 1913,
+    "died": 1996,
+    "country": "匈牙利",
+    "branch": "number",
+    "wikiTitle": "Paul Erdős",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s",
+      "https://www.wikidata.org/wiki/Q173746"
+    ],
+    "aliases": [
+      "Erdős",
+      "埃尔德什",
+      "Paul Erdős"
+    ],
+    "wikidataId": "Q173746",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q173746"
+  },
+  {
+    "id": "siegel",
+    "kind": "person",
+    "name": "西格尔",
+    "nameEn": "Carl Ludwig Siegel",
+    "born": 1896,
+    "died": 1981,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Carl Ludwig Siegel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carl_Ludwig_Siegel",
+      "https://www.wikidata.org/wiki/Q61721"
+    ],
+    "aliases": [
+      "Siegel",
+      "西格尔",
+      "Carl Ludwig Siegel"
+    ],
+    "wikidataId": "Q61721",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61721"
+  },
+  {
+    "id": "vinogradov",
+    "kind": "person",
+    "name": "伊万·维诺格拉多夫",
+    "nameEn": "Ivan Matveyevich Vinogradov",
+    "born": 1891,
+    "died": 1983,
+    "country": "俄罗斯",
+    "branch": "number",
+    "wikiTitle": "Ivan Vinogradov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ivan_Vinogradov",
+      "https://www.wikidata.org/wiki/Q451330"
+    ],
+    "aliases": [
+      "Vinogradov",
+      "伊万·维诺格拉多夫",
+      "Ivan Matveyevich Vinogradov",
+      "Ivan Vinogradov"
+    ],
+    "wikidataId": "Q451330",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q451330"
+  },
+  {
+    "id": "linnik",
+    "kind": "person",
+    "name": "林尼克",
+    "nameEn": "Yuri Linnik",
+    "born": 1915,
+    "died": 1972,
+    "country": "俄罗斯",
+    "branch": "number",
+    "wikiTitle": "Yuri Linnik",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Linnik",
+      "https://www.wikidata.org/wiki/Q1384632"
+    ],
+    "aliases": [
+      "Linnik",
+      "林尼克",
+      "Yuri Linnik"
+    ],
+    "wikidataId": "Q1384632",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1384632"
+  },
+  {
+    "id": "bombieri",
+    "kind": "person",
+    "name": "邦别里",
+    "nameEn": "Enrico Bombieri",
+    "born": 1940,
+    "died": null,
+    "country": "意大利",
+    "branch": "number",
+    "wikiTitle": "Enrico Bombieri",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enrico_Bombieri",
+      "https://www.wikidata.org/wiki/Q333538"
+    ],
+    "aliases": [
+      "Bombieri",
+      "邦别里",
+      "Enrico Bombieri"
+    ],
+    "wikidataId": "Q333538",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333538"
+  },
+  {
+    "id": "roth",
+    "kind": "person",
+    "name": "克劳斯·罗特",
+    "nameEn": "Klaus Roth",
+    "born": 1925,
+    "died": 2015,
+    "country": "德国、英国",
+    "branch": "number",
+    "wikiTitle": "Klaus Roth",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Klaus_Roth",
+      "https://www.wikidata.org/wiki/Q333968"
+    ],
+    "aliases": [
+      "Roth",
+      "克劳斯·罗特",
+      "Klaus Roth"
+    ],
+    "wikidataId": "Q333968",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333968"
+  },
+  {
+    "id": "schmidt",
+    "kind": "person",
+    "name": "沃尔夫冈·施密特",
+    "nameEn": "Wolfgang M. Schmidt",
+    "born": 1933,
+    "died": null,
+    "country": "奥地利、美国",
+    "branch": "number",
+    "wikiTitle": "Wolfgang M. Schmidt",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolfgang_M._Schmidt",
+      "https://www.wikidata.org/wiki/Q86087"
+    ],
+    "aliases": [
+      "Schmidt",
+      "沃尔夫冈·施密特",
+      "Wolfgang M. Schmidt"
+    ],
+    "wikidataId": "Q86087",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q86087"
+  },
+  {
+    "id": "baker",
+    "kind": "person",
+    "name": "艾伦·贝克",
+    "nameEn": "Alan Baker",
+    "born": 1939,
+    "died": 2018,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "Alan Baker (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Baker_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q310769"
+    ],
+    "aliases": [
+      "Baker",
+      "艾伦·贝克",
+      "Alan Baker"
+    ],
+    "wikidataId": "Q310769",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q310769"
+  },
+  {
+    "id": "schneider",
+    "kind": "person",
+    "name": "特奥多尔·施奈德",
+    "nameEn": "Theodor Schneider",
+    "born": 1911,
+    "died": 1988,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Theodor Schneider",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theodor_Schneider",
+      "https://www.wikidata.org/wiki/Q68512"
+    ],
+    "aliases": [
+      "Schneider",
+      "特奥多尔·施奈德",
+      "Theodor Schneider"
+    ],
+    "wikidataId": "Q68512",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q68512"
+  },
+  {
+    "id": "mahler",
+    "kind": "person",
+    "name": "马勒",
+    "nameEn": "Kurt Mahler",
+    "born": 1903,
+    "died": 1988,
+    "country": "德国、澳大利亚",
+    "branch": "number",
+    "wikiTitle": "Kurt Mahler",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kurt_Mahler",
+      "https://www.wikidata.org/wiki/Q327167"
+    ],
+    "aliases": [
+      "Mahler",
+      "马勒",
+      "Kurt Mahler"
+    ],
+    "wikidataId": "Q327167",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q327167"
+  },
+  {
+    "id": "davenport",
+    "kind": "person",
+    "name": "达文波特",
+    "nameEn": "Harold Davenport",
+    "born": 1907,
+    "died": 1969,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "Harold Davenport",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harold_Davenport",
+      "https://www.wikidata.org/wiki/Q1385023"
+    ],
+    "aliases": [
+      "Davenport",
+      "达文波特",
+      "Harold Davenport"
+    ],
+    "wikidataId": "Q1385023",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1385023"
+  },
+  {
+    "id": "mordell",
+    "kind": "person",
+    "name": "莫德尔",
+    "nameEn": "Louis Mordell",
+    "born": 1888,
+    "died": 1972,
+    "country": "美国、英国",
+    "branch": "number",
+    "wikiTitle": "Louis J. Mordell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Louis_J._Mordell",
+      "https://www.wikidata.org/wiki/Q726833"
+    ],
+    "aliases": [
+      "Mordell",
+      "莫德尔",
+      "Louis Mordell",
+      "Louis J. Mordell"
+    ],
+    "wikidataId": "Q726833",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q726833"
+  },
+  {
+    "id": "vaughan",
+    "kind": "person",
+    "name": "罗伯特·沃恩",
+    "nameEn": "R. C. Vaughan",
+    "born": 1945,
+    "died": null,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "Bob Vaughan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Vaughan",
+      "https://www.wikidata.org/wiki/Q1531312"
+    ],
+    "aliases": [
+      "Vaughan",
+      "罗伯特·沃恩",
+      "R. C. Vaughan",
+      "Bob Vaughan"
+    ],
+    "wikidataId": "Q1531312",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1531312"
+  },
+  {
+    "id": "montgomery",
+    "kind": "person",
+    "name": "休·蒙哥马利",
+    "nameEn": "Hugh Montgomery",
+    "born": 1944,
+    "died": null,
+    "country": "美国",
+    "branch": "number",
+    "wikiTitle": "Hugh Lowell Montgomery",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugh_Lowell_Montgomery",
+      "https://www.wikidata.org/wiki/Q740818"
+    ],
+    "aliases": [
+      "Montgomery",
+      "休·蒙哥马利",
+      "Hugh Montgomery",
+      "Hugh Lowell Montgomery"
+    ],
+    "wikidataId": "Q740818",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q740818"
+  },
+  {
+    "id": "soundararajan",
+    "kind": "person",
+    "name": "桑达拉拉詹",
+    "nameEn": "Kannan Soundararajan",
+    "born": 1973,
+    "died": null,
+    "country": "印度、美国",
+    "branch": "number",
+    "wikiTitle": "Kannan Soundararajan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kannan_Soundararajan",
+      "https://www.wikidata.org/wiki/Q1356865"
+    ],
+    "aliases": [
+      "Soundararajan",
+      "桑达拉拉詹",
+      "Kannan Soundararajan"
+    ],
+    "wikidataId": "Q1356865",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1356865"
+  },
+  {
+    "id": "maynard",
+    "kind": "person",
+    "name": "詹姆斯·梅纳德",
+    "nameEn": "James Maynard",
+    "born": 1987,
+    "died": null,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "James Maynard (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_Maynard_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q19655060"
+    ],
+    "aliases": [
+      "Maynard",
+      "詹姆斯·梅纳德",
+      "James Maynard"
+    ],
+    "wikidataId": "Q19655060",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q19655060"
+  },
+  {
+    "id": "zhang",
+    "kind": "person",
+    "name": "张益唐",
+    "nameEn": "Yitang Zhang",
+    "born": 1955,
+    "died": null,
+    "country": "中国、美国",
+    "branch": "number",
+    "wikiTitle": "Yitang Zhang",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yitang_Zhang",
+      "https://www.wikidata.org/wiki/Q13360454"
+    ],
+    "aliases": [
+      "Zhang",
+      "张益唐",
+      "Yitang Zhang"
+    ],
+    "wikidataId": "Q13360454",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q13360454"
+  },
+  {
+    "id": "ben-green",
+    "kind": "person",
+    "name": "本·格林",
+    "nameEn": "Ben Green",
+    "born": 1977,
+    "died": null,
+    "country": "英国",
+    "branch": "number",
+    "wikiTitle": "Ben Green (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ben_Green_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q792628"
+    ],
+    "aliases": [
+      "Green",
+      "本·格林",
+      "Ben Green"
+    ],
+    "wikidataId": "Q792628",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q792628"
+  },
+  {
+    "id": "gowers",
+    "kind": "person",
+    "name": "高尔斯",
+    "nameEn": "Timothy Gowers",
+    "born": 1963,
+    "died": null,
+    "country": "英国",
+    "branch": "analysis",
+    "wikiTitle": "Timothy Gowers",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Timothy_Gowers",
+      "https://www.wikidata.org/wiki/Q220402"
+    ],
+    "aliases": [
+      "Gowers",
+      "高尔斯",
+      "Timothy Gowers"
+    ],
+    "wikidataId": "Q220402",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q220402"
+  },
+  {
+    "id": "szemeredi",
+    "kind": "person",
+    "name": "塞迈雷迪",
+    "nameEn": "Endre Szemerédi",
+    "born": 1940,
+    "died": null,
+    "country": "匈牙利、美国",
+    "branch": "number",
+    "wikiTitle": "Endre Szemerédi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Endre_Szemer%C3%A9di",
+      "https://www.wikidata.org/wiki/Q439709"
+    ],
+    "aliases": [
+      "Szemerédi",
+      "塞迈雷迪",
+      "Endre Szemerédi"
+    ],
+    "wikidataId": "Q439709",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q439709"
+  },
+  {
+    "id": "lovasz",
+    "kind": "person",
+    "name": "洛瓦兹",
+    "nameEn": "László Lovász",
+    "born": 1948,
+    "died": null,
+    "country": "匈牙利",
+    "branch": "applied",
+    "wikiTitle": "László Lovász",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Lov%C3%A1sz",
+      "https://www.wikidata.org/wiki/Q357918"
+    ],
+    "aliases": [
+      "Lovász",
+      "洛瓦兹",
+      "László Lovász"
+    ],
+    "wikidataId": "Q357918",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q357918"
+  },
+  {
+    "id": "tutte",
+    "kind": "person",
+    "name": "图特",
+    "nameEn": "W. T. Tutte",
+    "born": 1917,
+    "died": 2002,
+    "country": "英国、加拿大",
+    "branch": "applied",
+    "wikiTitle": "W. T. Tutte",
+    "sources": [
+      "https://en.wikipedia.org/wiki/W._T._Tutte",
+      "https://www.wikidata.org/wiki/Q1391861"
+    ],
+    "aliases": [
+      "Tutte",
+      "图特",
+      "W. T. Tutte"
+    ],
+    "wikidataId": "Q1391861",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1391861"
+  },
+  {
+    "id": "ramsey",
+    "kind": "person",
+    "name": "弗兰克·拉姆齐",
+    "nameEn": "Frank Ramsey",
+    "born": 1903,
+    "died": 1930,
+    "country": "英国",
+    "branch": "logic",
+    "wikiTitle": "Frank P. Ramsey",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frank_P._Ramsey",
+      "https://www.wikidata.org/wiki/Q315387"
+    ],
+    "aliases": [
+      "Ramsey",
+      "弗兰克·拉姆齐",
+      "Frank Ramsey",
+      "Frank P. Ramsey"
+    ],
+    "wikidataId": "Q315387",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q315387"
+  },
+  {
+    "id": "polya",
+    "kind": "person",
+    "name": "波利亚",
+    "nameEn": "George Pólya",
+    "born": 1887,
+    "died": 1985,
+    "country": "匈牙利、美国",
+    "branch": "analysis",
+    "wikiTitle": "George Pólya",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_P%C3%B3lya",
+      "https://www.wikidata.org/wiki/Q296259"
+    ],
+    "aliases": [
+      "Pólya",
+      "波利亚",
+      "George Pólya"
+    ],
+    "wikidataId": "Q296259",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q296259"
+  },
+  {
+    "id": "szego",
+    "kind": "person",
+    "name": "塞格",
+    "nameEn": "Gábor Szegő",
+    "born": 1895,
+    "died": 1985,
+    "country": "匈牙利、美国",
+    "branch": "analysis",
+    "wikiTitle": "Gábor Szegő",
+    "sources": [
+      "https://en.wikipedia.org/wiki/G%C3%A1bor_Szeg%C5%91",
+      "https://www.wikidata.org/wiki/Q215974"
+    ],
+    "aliases": [
+      "Szegő",
+      "塞格",
+      "Gábor Szegő"
+    ],
+    "wikidataId": "Q215974",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q215974"
+  },
+  {
+    "id": "rota",
+    "kind": "person",
+    "name": "罗塔",
+    "nameEn": "Gian-Carlo Rota",
+    "born": 1932,
+    "died": 1999,
+    "country": "意大利、美国",
+    "branch": "algebra",
+    "wikiTitle": "Gian-Carlo Rota",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gian-Carlo_Rota",
+      "https://www.wikidata.org/wiki/Q1522271"
+    ],
+    "aliases": [
+      "Rota",
+      "罗塔",
+      "Gian-Carlo Rota"
+    ],
+    "wikidataId": "Q1522271",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1522271"
+  },
+  {
+    "id": "stanley",
+    "kind": "person",
+    "name": "理查德·斯坦利",
+    "nameEn": "Richard P. Stanley",
+    "born": 1944,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Richard P. Stanley",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Richard_P._Stanley",
+      "https://www.wikidata.org/wiki/Q936610"
+    ],
+    "aliases": [
+      "Stanley",
+      "理查德·斯坦利",
+      "Richard P. Stanley"
+    ],
+    "wikidataId": "Q936610",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q936610"
+  },
+  {
+    "id": "schrijver",
+    "kind": "person",
+    "name": "亚历山大·斯赫赖弗",
+    "nameEn": "Alexander Schrijver",
+    "born": 1948,
+    "died": null,
+    "country": "荷兰",
+    "branch": "applied",
+    "wikiTitle": "Alexander Schrijver",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Schrijver",
+      "https://www.wikidata.org/wiki/Q2642999"
+    ],
+    "aliases": [
+      "Schrijver",
+      "亚历山大·斯赫赖弗",
+      "Alexander Schrijver"
+    ],
+    "wikidataId": "Q2642999",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q2642999"
+  },
+  {
+    "id": "alon",
+    "kind": "person",
+    "name": "诺加·阿隆",
+    "nameEn": "Noga Alon",
+    "born": 1956,
+    "died": null,
+    "country": "以色列",
+    "branch": "applied",
+    "wikiTitle": "Noga Alon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Noga_Alon",
+      "https://www.wikidata.org/wiki/Q92927"
+    ],
+    "aliases": [
+      "Alon",
+      "诺加·阿隆",
+      "Noga Alon"
+    ],
+    "wikidataId": "Q92927",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q92927"
+  },
+  {
+    "id": "matousek",
+    "kind": "person",
+    "name": "马托谢克",
+    "nameEn": "Jiří Matoušek",
+    "born": 1963,
+    "died": 2015,
+    "country": "捷克",
+    "branch": "applied",
+    "wikiTitle": "Jiří Matoušek (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ji%C5%99%C3%AD_Matou%C5%A1ek_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q472657"
+    ],
+    "aliases": [
+      "Matoušek",
+      "马托谢克",
+      "Jiří Matoušek"
+    ],
+    "wikidataId": "Q472657",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q472657"
+  },
+  {
+    "id": "margulis",
+    "kind": "person",
+    "name": "马古利斯",
+    "nameEn": "Grigory Margulis",
+    "born": 1946,
+    "died": null,
+    "country": "俄罗斯、美国",
+    "branch": "probability",
+    "wikiTitle": "Grigory Margulis",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grigory_Margulis",
+      "https://www.wikidata.org/wiki/Q325705"
+    ],
+    "aliases": [
+      "Margulis",
+      "马古利斯",
+      "Grigory Margulis"
+    ],
+    "wikidataId": "Q325705",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q325705"
+  },
+  {
+    "id": "furstenberg",
+    "kind": "person",
+    "name": "弗斯滕伯格",
+    "nameEn": "Hillel Furstenberg",
+    "born": 1935,
+    "died": null,
+    "country": "以色列、美国",
+    "branch": "probability",
+    "wikiTitle": "Hillel Furstenberg",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillel_Furstenberg",
+      "https://www.wikidata.org/wiki/Q556862"
+    ],
+    "aliases": [
+      "Furstenberg",
+      "弗斯滕伯格",
+      "Hillel Furstenberg"
+    ],
+    "wikidataId": "Q556862",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q556862"
+  },
+  {
+    "id": "ratner",
+    "kind": "person",
+    "name": "拉特纳",
+    "nameEn": "Marina Ratner",
+    "born": 1938,
+    "died": 2017,
+    "country": "俄罗斯、美国",
+    "branch": "probability",
+    "wikiTitle": "Marina Ratner",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marina_Ratner",
+      "https://www.wikidata.org/wiki/Q450297"
+    ],
+    "aliases": [
+      "Ratner",
+      "拉特纳",
+      "Marina Ratner"
+    ],
+    "wikidataId": "Q450297",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q450297"
+  },
+  {
+    "id": "lindenstrauss",
+    "kind": "person",
+    "name": "埃隆·林登施特劳斯",
+    "nameEn": "Elon Lindenstrauss",
+    "born": 1970,
+    "died": null,
+    "country": "以色列",
+    "branch": "probability",
+    "wikiTitle": "Elon Lindenstrauss",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elon_Lindenstrauss",
+      "https://www.wikidata.org/wiki/Q334069"
+    ],
+    "aliases": [
+      "Lindenstrauss",
+      "埃隆·林登施特劳斯",
+      "Elon Lindenstrauss"
+    ],
+    "wikidataId": "Q334069",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q334069"
+  },
+  {
+    "id": "mirzakhani",
+    "kind": "person",
+    "name": "米尔扎哈尼",
+    "nameEn": "Maryam Mirzakhani",
+    "born": 1977,
+    "died": 2017,
+    "country": "伊朗、美国",
+    "branch": "geometry",
+    "wikiTitle": "Maryam Mirzakhani",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maryam_Mirzakhani",
+      "https://www.wikidata.org/wiki/Q1771279"
+    ],
+    "aliases": [
+      "Mirzakhani",
+      "米尔扎哈尼",
+      "Maryam Mirzakhani"
+    ],
+    "wikidataId": "Q1771279",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1771279"
+  },
+  {
+    "id": "avila",
+    "kind": "person",
+    "name": "阿维拉",
+    "nameEn": "Artur Avila",
+    "born": 1979,
+    "died": null,
+    "country": "巴西、法国",
+    "branch": "probability",
+    "wikiTitle": "Artur Avila",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Artur_Avila",
+      "https://www.wikidata.org/wiki/Q715043"
+    ],
+    "aliases": [
+      "Avila",
+      "阿维拉",
+      "Artur Avila"
+    ],
+    "wikidataId": "Q715043",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q715043"
+  },
+  {
+    "id": "mcmullen",
+    "kind": "person",
+    "name": "麦克马伦",
+    "nameEn": "Curtis T. McMullen",
+    "born": 1958,
+    "died": null,
+    "country": "美国",
+    "branch": "probability",
+    "wikiTitle": "Curtis T. McMullen",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Curtis_T._McMullen",
+      "https://www.wikidata.org/wiki/Q333959"
+    ],
+    "aliases": [
+      "McMullen",
+      "麦克马伦",
+      "Curtis T. McMullen"
+    ],
+    "wikidataId": "Q333959",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333959"
+  },
+  {
+    "id": "yoccoz",
+    "kind": "person",
+    "name": "约科兹",
+    "nameEn": "Jean-Christophe Yoccoz",
+    "born": 1957,
+    "died": 2016,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Jean-Christophe Yoccoz",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jean-Christophe_Yoccoz",
+      "https://www.wikidata.org/wiki/Q369600"
+    ],
+    "aliases": [
+      "Yoccoz",
+      "约科兹",
+      "Jean-Christophe Yoccoz"
+    ],
+    "wikidataId": "Q369600",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369600"
+  },
+  {
+    "id": "reshetikhin",
+    "kind": "person",
+    "name": "尼古拉·雷舍季欣",
+    "nameEn": "Nicolai Reshetikhin",
+    "born": 1958,
+    "died": null,
+    "country": "俄罗斯、美国",
+    "branch": "applied",
+    "wikiTitle": "Nicolai Reshetikhin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nicolai_Reshetikhin",
+      "https://www.wikidata.org/wiki/Q452273"
+    ],
+    "aliases": [
+      "Reshetikhin",
+      "尼古拉·雷舍季欣",
+      "Nicolai Reshetikhin"
+    ],
+    "wikidataId": "Q452273",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q452273"
+  },
+  {
+    "id": "kontsevich",
+    "kind": "person",
+    "name": "孔采维奇",
+    "nameEn": "Maxim Kontsevich",
+    "born": 1964,
+    "died": null,
+    "country": "俄罗斯、法国",
+    "branch": "geometry",
+    "wikiTitle": "Maxim Kontsevich",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maxim_Kontsevich",
+      "https://www.wikidata.org/wiki/Q369588"
+    ],
+    "aliases": [
+      "Kontsevich",
+      "孔采维奇",
+      "Maxim Kontsevich"
+    ],
+    "wikidataId": "Q369588",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369588"
+  },
+  {
+    "id": "witten",
+    "kind": "person",
+    "name": "爱德华·威滕",
+    "nameEn": "Edward Witten",
+    "born": 1951,
+    "died": null,
+    "country": "美国",
+    "branch": "geometry",
+    "wikiTitle": "Edward Witten",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edward_Witten",
+      "https://www.wikidata.org/wiki/Q201513"
+    ],
+    "aliases": [
+      "Witten",
+      "爱德华·威滕",
+      "Edward Witten"
+    ],
+    "wikidataId": "Q201513",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q201513"
+  },
+  {
+    "id": "connes",
+    "kind": "person",
+    "name": "孔涅",
+    "nameEn": "Alain Connes",
+    "born": 1947,
+    "died": null,
+    "country": "法国",
+    "branch": "analysis",
+    "wikiTitle": "Alain Connes",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alain_Connes",
+      "https://www.wikidata.org/wiki/Q313590"
+    ],
+    "aliases": [
+      "Connes",
+      "孔涅",
+      "Alain Connes"
+    ],
+    "wikidataId": "Q313590",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q313590"
+  },
+  {
+    "id": "jones",
+    "kind": "person",
+    "name": "沃恩·琼斯",
+    "nameEn": "Vaughan Jones",
+    "born": 1952,
+    "died": 2020,
+    "country": "新西兰、美国",
+    "branch": "topology",
+    "wikiTitle": "Vaughan Jones",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vaughan_Jones",
+      "https://www.wikidata.org/wiki/Q369638"
+    ],
+    "aliases": [
+      "Jones",
+      "沃恩·琼斯",
+      "Vaughan Jones"
+    ],
+    "wikidataId": "Q369638",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369638"
+  },
+  {
+    "id": "drinfeld",
+    "kind": "person",
+    "name": "德林费尔德",
+    "nameEn": "Vladimir Drinfeld",
+    "born": 1954,
+    "died": null,
+    "country": "乌克兰、美国",
+    "branch": "number",
+    "wikiTitle": "Vladimir Drinfeld",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Drinfeld",
+      "https://www.wikidata.org/wiki/Q369561"
+    ],
+    "aliases": [
+      "Drinfeld",
+      "德林费尔德",
+      "Vladimir Drinfeld"
+    ],
+    "wikidataId": "Q369561",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369561"
+  },
+  {
+    "id": "lafforgue",
+    "kind": "person",
+    "name": "洛朗·拉福格",
+    "nameEn": "Laurent Lafforgue",
+    "born": 1966,
+    "died": null,
+    "country": "法国",
+    "branch": "number",
+    "wikiTitle": "Laurent Lafforgue",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laurent_Lafforgue",
+      "https://www.wikidata.org/wiki/Q315396"
+    ],
+    "aliases": [
+      "Lafforgue",
+      "洛朗·拉福格",
+      "Laurent Lafforgue"
+    ],
+    "wikidataId": "Q315396",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q315396"
+  },
+  {
+    "id": "ngo",
+    "kind": "person",
+    "name": "吴宝珠",
+    "nameEn": "Ngô Bảo Châu",
+    "born": 1972,
+    "died": null,
+    "country": "越南、法国",
+    "branch": "number",
+    "wikiTitle": "Ngô Bảo Châu",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ng%C3%B4_B%E1%BA%A3o_Ch%C3%A2u",
+      "https://www.wikidata.org/wiki/Q216350"
+    ],
+    "aliases": [
+      "Châu",
+      "吴宝珠",
+      "Ngô Bảo Châu"
+    ],
+    "wikidataId": "Q216350",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q216350"
+  },
+  {
+    "id": "scholze",
+    "kind": "person",
+    "name": "舒尔策",
+    "nameEn": "Peter Scholze",
+    "born": 1987,
+    "died": null,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Peter Scholze",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Scholze",
+      "https://www.wikidata.org/wiki/Q98034"
+    ],
+    "aliases": [
+      "Scholze",
+      "舒尔策",
+      "Peter Scholze"
+    ],
+    "wikidataId": "Q98034",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q98034"
+  },
+  {
+    "id": "bhargava",
+    "kind": "person",
+    "name": "巴尔加瓦",
+    "nameEn": "Manjul Bhargava",
+    "born": 1974,
+    "died": null,
+    "country": "加拿大、美国",
+    "branch": "number",
+    "wikiTitle": "Manjul Bhargava",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manjul_Bhargava",
+      "https://www.wikidata.org/wiki/Q1398727"
+    ],
+    "aliases": [
+      "Bhargava",
+      "巴尔加瓦",
+      "Manjul Bhargava"
+    ],
+    "wikidataId": "Q1398727",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1398727"
+  },
+  {
+    "id": "venkatesh",
+    "kind": "person",
+    "name": "阿克谢·文卡特什",
+    "nameEn": "Akshay Venkatesh",
+    "born": 1981,
+    "died": null,
+    "country": "澳大利亚、美国",
+    "branch": "number",
+    "wikiTitle": "Akshay Venkatesh",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Akshay_Venkatesh",
+      "https://www.wikidata.org/wiki/Q176588"
+    ],
+    "aliases": [
+      "Venkatesh",
+      "阿克谢·文卡特什",
+      "Akshay Venkatesh"
+    ],
+    "wikidataId": "Q176588",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q176588"
+  },
+  {
+    "id": "viazovska",
+    "kind": "person",
+    "name": "维亚佐夫斯卡",
+    "nameEn": "Maryna Viazovska",
+    "born": 1984,
+    "died": null,
+    "country": "乌克兰",
+    "branch": "number",
+    "wikiTitle": "Maryna Viazovska",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maryna_Viazovska",
+      "https://www.wikidata.org/wiki/Q23721911"
+    ],
+    "aliases": [
+      "Viazovska",
+      "维亚佐夫斯卡",
+      "Maryna Viazovska"
+    ],
+    "wikidataId": "Q23721911",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q23721911"
+  },
+  {
+    "id": "huh",
+    "kind": "person",
+    "name": "许埈珥",
+    "nameEn": "June Huh",
+    "born": 1983,
+    "died": null,
+    "country": "韩国、美国",
+    "branch": "algebra",
+    "wikiTitle": "June Huh",
+    "sources": [
+      "https://en.wikipedia.org/wiki/June_Huh",
+      "https://www.wikidata.org/wiki/Q32538394"
+    ],
+    "aliases": [
+      "Huh",
+      "许埈珥",
+      "June Huh"
+    ],
+    "wikidataId": "Q32538394",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q32538394"
+  },
+  {
+    "id": "birkar",
+    "kind": "person",
+    "name": "比尔卡尔",
+    "nameEn": "Caucher Birkar",
+    "born": 1978,
+    "died": null,
+    "country": "英国",
+    "branch": "algebra",
+    "wikiTitle": "Caucher Birkar",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caucher_Birkar",
+      "https://www.wikidata.org/wiki/Q4121788"
+    ],
+    "aliases": [
+      "Birkar",
+      "比尔卡尔",
+      "Caucher Birkar"
+    ],
+    "wikidataId": "Q4121788",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q4121788"
+  },
+  {
+    "id": "vojta",
+    "kind": "person",
+    "name": "保罗·沃伊塔",
+    "nameEn": "Paul Vojta",
+    "born": 1957,
+    "died": null,
+    "country": "美国",
+    "branch": "number",
+    "wikiTitle": "Paul Vojta",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Vojta",
+      "https://www.wikidata.org/wiki/Q140045"
+    ],
+    "aliases": [
+      "Vojta",
+      "保罗·沃伊塔",
+      "Paul Vojta"
+    ],
+    "wikidataId": "Q140045",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q140045"
+  },
+  {
+    "id": "mori",
+    "kind": "person",
+    "name": "森重文",
+    "nameEn": "Shigefumi Mori",
+    "born": 1951,
+    "died": null,
+    "country": "日本",
+    "branch": "algebra",
+    "wikiTitle": "Shigefumi Mori",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shigefumi_Mori",
+      "https://www.wikidata.org/wiki/Q206215"
+    ],
+    "aliases": [
+      "Mori",
+      "森重文",
+      "Shigefumi Mori"
+    ],
+    "wikidataId": "Q206215",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q206215"
+  },
+  {
+    "id": "kollar",
+    "kind": "person",
+    "name": "科拉尔",
+    "nameEn": "János Kollár",
+    "born": 1956,
+    "died": null,
+    "country": "匈牙利、美国",
+    "branch": "algebra",
+    "wikiTitle": "János Kollár",
+    "sources": [
+      "https://en.wikipedia.org/wiki/J%C3%A1nos_Koll%C3%A1r",
+      "https://www.wikidata.org/wiki/Q1115371"
+    ],
+    "aliases": [
+      "Kollár",
+      "科拉尔",
+      "János Kollár"
+    ],
+    "wikidataId": "Q1115371",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1115371"
+  },
+  {
+    "id": "voisin",
+    "kind": "person",
+    "name": "克莱尔·瓦赞",
+    "nameEn": "Claire Voisin",
+    "born": 1962,
+    "died": null,
+    "country": "法国",
+    "branch": "algebra",
+    "wikiTitle": "Claire Voisin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claire_Voisin",
+      "https://www.wikidata.org/wiki/Q468049"
+    ],
+    "aliases": [
+      "Voisin",
+      "克莱尔·瓦赞",
+      "Claire Voisin"
+    ],
+    "wikidataId": "Q468049",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q468049"
+  },
+  {
+    "id": "simpson",
+    "kind": "person",
+    "name": "卡洛斯·辛普森",
+    "nameEn": "Carlos Simpson",
+    "born": 1962,
+    "died": null,
+    "country": "美国、法国",
+    "branch": "algebra",
+    "wikiTitle": "Carlos Simpson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Simpson",
+      "https://www.wikidata.org/wiki/Q15433442"
+    ],
+    "aliases": [
+      "Simpson",
+      "卡洛斯·辛普森",
+      "Carlos Simpson"
+    ],
+    "wikidataId": "Q15433442",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q15433442"
+  },
+  {
+    "id": "beilinson",
+    "kind": "person",
+    "name": "贝林松",
+    "nameEn": "Alexander Beilinson",
+    "born": 1957,
+    "died": null,
+    "country": "俄罗斯、美国",
+    "branch": "algebra",
+    "wikiTitle": "Alexander Beilinson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Beilinson",
+      "https://www.wikidata.org/wiki/Q369792"
+    ],
+    "aliases": [
+      "Beilinson",
+      "贝林松",
+      "Alexander Beilinson"
+    ],
+    "wikidataId": "Q369792",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369792"
+  },
+  {
+    "id": "bloch",
+    "kind": "person",
+    "name": "斯宾塞·布洛赫",
+    "nameEn": "Spencer Bloch",
+    "born": 1944,
+    "died": null,
+    "country": "美国",
+    "branch": "algebra",
+    "wikiTitle": "Spencer Bloch",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spencer_Bloch",
+      "https://www.wikidata.org/wiki/Q1602226"
+    ],
+    "aliases": [
+      "Bloch",
+      "斯宾塞·布洛赫",
+      "Spencer Bloch"
+    ],
+    "wikidataId": "Q1602226",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1602226"
+  },
+  {
+    "id": "suslin",
+    "kind": "person",
+    "name": "苏斯林",
+    "nameEn": "Andrei Suslin",
+    "born": 1950,
+    "died": 2018,
+    "country": "俄罗斯、美国",
+    "branch": "algebra",
+    "wikiTitle": "Andrei Suslin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrei_Suslin",
+      "https://www.wikidata.org/wiki/Q501707"
+    ],
+    "aliases": [
+      "Suslin",
+      "苏斯林",
+      "Andrei Suslin"
+    ],
+    "wikidataId": "Q501707",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q501707"
+  },
+  {
+    "id": "voevodsky",
+    "kind": "person",
+    "name": "沃沃茨基",
+    "nameEn": "Vladimir Voevodsky",
+    "born": 1966,
+    "died": 2017,
+    "country": "俄罗斯、美国",
+    "branch": "algebra",
+    "wikiTitle": "Vladimir Voevodsky",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vladimir_Voevodsky",
+      "https://www.wikidata.org/wiki/Q369662"
+    ],
+    "aliases": [
+      "Voevodsky",
+      "沃沃茨基",
+      "Vladimir Voevodsky"
+    ],
+    "wikidataId": "Q369662",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q369662"
+  },
+  {
+    "id": "rost",
+    "kind": "person",
+    "name": "马库斯·罗斯特",
+    "nameEn": "Markus Rost",
+    "born": 1958,
+    "died": null,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Markus Rost",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Markus_Rost",
+      "https://www.wikidata.org/wiki/Q91639"
+    ],
+    "aliases": [
+      "Rost",
+      "马库斯·罗斯特",
+      "Markus Rost"
+    ],
+    "wikidataId": "Q91639",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q91639"
+  },
+  {
+    "id": "lurie",
+    "kind": "person",
+    "name": "卢里",
+    "nameEn": "Jacob Lurie",
+    "born": 1977,
+    "died": null,
+    "country": "美国",
+    "branch": "topology",
+    "wikiTitle": "Jacob Lurie",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jacob_Lurie",
+      "https://www.wikidata.org/wiki/Q6333335"
+    ],
+    "aliases": [
+      "Lurie",
+      "卢里",
+      "Jacob Lurie"
+    ],
+    "wikidataId": "Q6333335",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q6333335"
+  },
+  {
+    "id": "lawvere",
+    "kind": "person",
+    "name": "劳维尔",
+    "nameEn": "William Lawvere",
+    "born": 1937,
+    "died": 2023,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "William Lawvere",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Lawvere",
+      "https://www.wikidata.org/wiki/Q290932"
+    ],
+    "aliases": [
+      "Lawvere",
+      "劳维尔",
+      "William Lawvere"
+    ],
+    "wikidataId": "Q290932",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q290932"
+  },
+  {
+    "id": "cohen",
+    "kind": "person",
+    "name": "保罗·科恩",
+    "nameEn": "Paul Cohen",
+    "born": 1934,
+    "died": 2007,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Paul Cohen",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paul_Cohen",
+      "https://www.wikidata.org/wiki/Q216809"
+    ],
+    "aliases": [
+      "Cohen",
+      "保罗·科恩",
+      "Paul Cohen"
+    ],
+    "wikidataId": "Q216809",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q216809"
+  },
+  {
+    "id": "robinson",
+    "kind": "person",
+    "name": "亚伯拉罕·鲁滨逊",
+    "nameEn": "Abraham Robinson",
+    "born": 1918,
+    "died": 1974,
+    "country": "以色列、美国",
+    "branch": "logic",
+    "wikiTitle": "Abraham Robinson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abraham_Robinson",
+      "https://www.wikidata.org/wiki/Q330567"
+    ],
+    "aliases": [
+      "Robinson",
+      "亚伯拉罕·鲁滨逊",
+      "Abraham Robinson"
+    ],
+    "wikidataId": "Q330567",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q330567"
+  },
+  {
+    "id": "julia-robinson",
+    "kind": "person",
+    "name": "朱莉娅·鲁滨逊",
+    "nameEn": "Julia Robinson",
+    "born": 1919,
+    "died": 1985,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Julia Robinson",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julia_Robinson",
+      "https://www.wikidata.org/wiki/Q452116"
+    ],
+    "aliases": [
+      "Robinson",
+      "朱莉娅·鲁滨逊",
+      "Julia Robinson"
+    ],
+    "wikidataId": "Q452116",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q452116"
+  },
+  {
+    "id": "martin-davis",
+    "kind": "person",
+    "name": "马丁·戴维斯",
+    "nameEn": "Martin Davis",
+    "born": 1928,
+    "died": 2023,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Martin Davis (mathematician)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Davis_%28mathematician%29",
+      "https://www.wikidata.org/wiki/Q1239172"
+    ],
+    "aliases": [
+      "Davis",
+      "马丁·戴维斯",
+      "Martin Davis"
+    ],
+    "wikidataId": "Q1239172",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1239172"
+  },
+  {
+    "id": "matiyasevich",
+    "kind": "person",
+    "name": "马季亚谢维奇",
+    "nameEn": "Yuri Matiyasevich",
+    "born": 1947,
+    "died": null,
+    "country": "俄罗斯",
+    "branch": "logic",
+    "wikiTitle": "Yuri Matiyasevich",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yuri_Matiyasevich",
+      "https://www.wikidata.org/wiki/Q707119"
+    ],
+    "aliases": [
+      "Matiyasevich",
+      "马季亚谢维奇",
+      "Yuri Matiyasevich"
+    ],
+    "wikidataId": "Q707119",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q707119"
+  },
+  {
+    "id": "kleene",
+    "kind": "person",
+    "name": "克利尼",
+    "nameEn": "Stephen Cole Kleene",
+    "born": 1909,
+    "died": 1994,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Stephen Cole Kleene",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Cole_Kleene",
+      "https://www.wikidata.org/wiki/Q335148"
+    ],
+    "aliases": [
+      "Kleene",
+      "克利尼",
+      "Stephen Cole Kleene"
+    ],
+    "wikidataId": "Q335148",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q335148"
+  },
+  {
+    "id": "post",
+    "kind": "person",
+    "name": "埃米尔·波斯特",
+    "nameEn": "Emil Post",
+    "born": 1897,
+    "died": 1954,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Emil Leon Post",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emil_Leon_Post",
+      "https://www.wikidata.org/wiki/Q351366"
+    ],
+    "aliases": [
+      "Post",
+      "埃米尔·波斯特",
+      "Emil Post",
+      "Emil Leon Post"
+    ],
+    "wikidataId": "Q351366",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q351366"
+  },
+  {
+    "id": "gentzen",
+    "kind": "person",
+    "name": "根岑",
+    "nameEn": "Gerhard Gentzen",
+    "born": 1909,
+    "died": 1945,
+    "country": "德国",
+    "branch": "logic",
+    "wikiTitle": "Gerhard Gentzen",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerhard_Gentzen",
+      "https://www.wikidata.org/wiki/Q60502"
+    ],
+    "aliases": [
+      "Gentzen",
+      "根岑",
+      "Gerhard Gentzen"
+    ],
+    "wikidataId": "Q60502",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q60502"
+  },
+  {
+    "id": "skolem",
+    "kind": "person",
+    "name": "斯科伦",
+    "nameEn": "Thoralf Skolem",
+    "born": 1887,
+    "died": 1963,
+    "country": "挪威",
+    "branch": "logic",
+    "wikiTitle": "Thoralf Skolem",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thoralf_Skolem",
+      "https://www.wikidata.org/wiki/Q548080"
+    ],
+    "aliases": [
+      "Skolem",
+      "斯科伦",
+      "Thoralf Skolem"
+    ],
+    "wikidataId": "Q548080",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q548080"
+  },
+  {
+    "id": "fraenkel",
+    "kind": "person",
+    "name": "弗兰克尔",
+    "nameEn": "Abraham Fraenkel",
+    "born": 1891,
+    "died": 1965,
+    "country": "德国、以色列",
+    "branch": "logic",
+    "wikiTitle": "Abraham Fraenkel",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abraham_Fraenkel",
+      "https://www.wikidata.org/wiki/Q61043"
+    ],
+    "aliases": [
+      "Fraenkel",
+      "弗兰克尔",
+      "Abraham Fraenkel"
+    ],
+    "wikidataId": "Q61043",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q61043"
+  },
+  {
+    "id": "shelah",
+    "kind": "person",
+    "name": "谢拉",
+    "nameEn": "Saharon Shelah",
+    "born": 1945,
+    "died": null,
+    "country": "以色列",
+    "branch": "logic",
+    "wikiTitle": "Saharon Shelah",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saharon_Shelah",
+      "https://www.wikidata.org/wiki/Q448592"
+    ],
+    "aliases": [
+      "Shelah",
+      "谢拉",
+      "Saharon Shelah"
+    ],
+    "wikidataId": "Q448592",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q448592"
+  },
+  {
+    "id": "hrushovski",
+    "kind": "person",
+    "name": "赫鲁绍夫斯基",
+    "nameEn": "Ehud Hrushovski",
+    "born": 1959,
+    "died": null,
+    "country": "以色列",
+    "branch": "logic",
+    "wikiTitle": "Ehud Hrushovski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ehud_Hrushovski",
+      "https://www.wikidata.org/wiki/Q949349"
+    ],
+    "aliases": [
+      "Hrushovski",
+      "赫鲁绍夫斯基",
+      "Ehud Hrushovski"
+    ],
+    "wikidataId": "Q949349",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q949349"
+  },
+  {
+    "id": "woodin",
+    "kind": "person",
+    "name": "伍丁",
+    "nameEn": "W. Hugh Woodin",
+    "born": 1955,
+    "died": null,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "W. Hugh Woodin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/W._Hugh_Woodin",
+      "https://www.wikidata.org/wiki/Q1389897"
+    ],
+    "aliases": [
+      "Woodin",
+      "伍丁",
+      "W. Hugh Woodin"
+    ],
+    "wikidataId": "Q1389897",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1389897"
+  },
+  {
+    "id": "solovay",
+    "kind": "person",
+    "name": "索洛维",
+    "nameEn": "Robert M. Solovay",
+    "born": 1938,
+    "died": null,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Robert M. Solovay",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_M._Solovay",
+      "https://www.wikidata.org/wiki/Q1395607"
+    ],
+    "aliases": [
+      "Solovay",
+      "索洛维",
+      "Robert M. Solovay"
+    ],
+    "wikidataId": "Q1395607",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1395607"
+  },
+  {
+    "id": "keisler",
+    "kind": "person",
+    "name": "凯斯勒",
+    "nameEn": "H. Jerome Keisler",
+    "born": 1936,
+    "died": null,
+    "country": "美国",
+    "branch": "logic",
+    "wikiTitle": "Howard Jerome Keisler",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Howard_Jerome_Keisler",
+      "https://www.wikidata.org/wiki/Q1284005"
+    ],
+    "aliases": [
+      "Keisler",
+      "凯斯勒",
+      "H. Jerome Keisler",
+      "Howard Jerome Keisler"
+    ],
+    "wikidataId": "Q1284005",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1284005"
+  },
+  {
+    "id": "martinlof",
+    "kind": "person",
+    "name": "佩尔·马丁-勒夫",
+    "nameEn": "Per Martin-Löf",
+    "born": 1942,
+    "died": null,
+    "country": "瑞典",
+    "branch": "logic",
+    "wikiTitle": "Per Martin-Löf",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Per_Martin-L%C3%B6f",
+      "https://www.wikidata.org/wiki/Q2067227"
+    ],
+    "aliases": [
+      "Martin-Löf",
+      "佩尔·马丁-勒夫",
+      "Per Martin-Löf"
+    ],
+    "wikidataId": "Q2067227",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q2067227"
+  },
+  {
+    "id": "smirnov",
+    "kind": "person",
+    "name": "斯坦尼斯拉夫·斯米尔诺夫",
+    "nameEn": "Stanislav Smirnov",
+    "born": 1970,
+    "died": null,
+    "country": "俄罗斯",
+    "branch": "probability",
+    "wikiTitle": "Stanislav Smirnov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanislav_Smirnov",
+      "https://www.wikidata.org/wiki/Q333948"
+    ],
+    "aliases": [
+      "Smirnov",
+      "斯坦尼斯拉夫·斯米尔诺夫",
+      "Stanislav Smirnov"
+    ],
+    "wikidataId": "Q333948",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q333948"
+  },
+  {
+    "id": "werner",
+    "kind": "person",
+    "name": "温德林·韦尔纳",
+    "nameEn": "Wendelin Werner",
+    "born": 1968,
+    "died": null,
+    "country": "德国、法国",
+    "branch": "probability",
+    "wikiTitle": "Wendelin Werner",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wendelin_Werner",
+      "https://www.wikidata.org/wiki/Q164369"
+    ],
+    "aliases": [
+      "Werner",
+      "温德林·韦尔纳",
+      "Wendelin Werner"
+    ],
+    "wikidataId": "Q164369",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q164369"
+  },
+  {
+    "id": "hairer",
+    "kind": "person",
+    "name": "马丁·海雷尔",
+    "nameEn": "Martin Hairer",
+    "born": 1975,
+    "died": null,
+    "country": "奥地利、英国",
+    "branch": "probability",
+    "wikiTitle": "Martin Hairer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Hairer",
+      "https://www.wikidata.org/wiki/Q89332"
+    ],
+    "aliases": [
+      "Hairer",
+      "马丁·海雷尔",
+      "Martin Hairer"
+    ],
+    "wikidataId": "Q89332",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q89332"
+  },
+  {
+    "id": "duminil-copin",
+    "kind": "person",
+    "name": "雨果·迪米尼尔-科潘",
+    "nameEn": "Hugo Duminil-Copin",
+    "born": 1985,
+    "died": null,
+    "country": "法国",
+    "branch": "probability",
+    "wikiTitle": "Hugo Duminil-Copin",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hugo_Duminil-Copin",
+      "https://www.wikidata.org/wiki/Q15461028"
+    ],
+    "aliases": [
+      "Duminil-Copin",
+      "雨果·迪米尼尔-科潘",
+      "Hugo Duminil-Copin"
+    ],
+    "wikidataId": "Q15461028",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q15461028"
+  },
+  {
+    "id": "kesten",
+    "kind": "person",
+    "name": "凯斯滕",
+    "nameEn": "Harry Kesten",
+    "born": 1931,
+    "died": 2019,
+    "country": "荷兰、美国",
+    "branch": "probability",
+    "wikiTitle": "Harry Kesten",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Kesten",
+      "https://www.wikidata.org/wiki/Q635373"
+    ],
+    "aliases": [
+      "Kesten",
+      "凯斯滕",
+      "Harry Kesten"
+    ],
+    "wikidataId": "Q635373",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q635373"
+  },
+  {
+    "id": "schramm",
+    "kind": "person",
+    "name": "施拉姆",
+    "nameEn": "Oded Schramm",
+    "born": 1961,
+    "died": 2008,
+    "country": "以色列、美国",
+    "branch": "probability",
+    "wikiTitle": "Oded Schramm",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oded_Schramm",
+      "https://www.wikidata.org/wiki/Q923813"
+    ],
+    "aliases": [
+      "Schramm",
+      "施拉姆",
+      "Oded Schramm"
+    ],
+    "wikidataId": "Q923813",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q923813"
+  },
+  {
+    "id": "lawler",
+    "kind": "person",
+    "name": "格雷戈里·劳勒",
+    "nameEn": "Gregory Lawler",
+    "born": 1955,
+    "died": null,
+    "country": "美国",
+    "branch": "probability",
+    "wikiTitle": "Greg Lawler",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greg_Lawler",
+      "https://www.wikidata.org/wiki/Q1545334"
+    ],
+    "aliases": [
+      "Lawler",
+      "格雷戈里·劳勒",
+      "Gregory Lawler",
+      "Greg Lawler"
+    ],
+    "wikidataId": "Q1545334",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1545334"
+  },
+  {
+    "id": "stroock",
+    "kind": "person",
+    "name": "斯特鲁克",
+    "nameEn": "Daniel Stroock",
+    "born": 1940,
+    "died": 2025,
+    "country": "美国",
+    "branch": "probability",
+    "wikiTitle": "Daniel W. Stroock",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daniel_W._Stroock",
+      "https://www.wikidata.org/wiki/Q1162797"
+    ],
+    "aliases": [
+      "Stroock",
+      "斯特鲁克",
+      "Daniel Stroock",
+      "Daniel W. Stroock"
+    ],
+    "wikidataId": "Q1162797",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q1162797"
+  },
+  {
+    "id": "varadhan",
+    "kind": "person",
+    "name": "瓦拉丹",
+    "nameEn": "S. R. Srinivasa Varadhan",
+    "born": 1940,
+    "died": null,
+    "country": "印度、美国",
+    "branch": "probability",
+    "wikiTitle": "S. R. Srinivasa Varadhan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/S._R._Srinivasa_Varadhan",
+      "https://www.wikidata.org/wiki/Q370247"
+    ],
+    "aliases": [
+      "Varadhan",
+      "瓦拉丹",
+      "S. R. Srinivasa Varadhan"
+    ],
+    "wikidataId": "Q370247",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q370247"
+  },
+  {
+    "id": "okounkov",
+    "kind": "person",
+    "name": "奥昆科夫",
+    "nameEn": "Andrei Okounkov",
+    "born": 1969,
+    "died": null,
+    "country": "俄罗斯、美国",
+    "branch": "probability",
+    "wikiTitle": "Andrei Okounkov",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrei_Okounkov",
+      "https://www.wikidata.org/wiki/Q315425"
+    ],
+    "aliases": [
+      "Okounkov",
+      "奥昆科夫",
+      "Andrei Okounkov"
+    ],
+    "wikidataId": "Q315425",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q315425"
+  },
+  {
+    "id": "vershik",
+    "kind": "person",
+    "name": "韦尔希克",
+    "nameEn": "Anatoly Vershik",
+    "born": 1933,
+    "died": 2024,
+    "country": "俄罗斯",
+    "branch": "probability",
+    "wikiTitle": "Anatoly Vershik",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anatoly_Vershik",
+      "https://www.wikidata.org/wiki/Q451652"
+    ],
+    "aliases": [
+      "Vershik",
+      "韦尔希克",
+      "Anatoly Vershik"
+    ],
+    "wikidataId": "Q451652",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q451652"
+  },
+  {
+    "id": "kac",
+    "kind": "person",
+    "name": "马克·卡茨",
+    "nameEn": "Mark Kac",
+    "born": 1914,
+    "died": 1984,
+    "country": "波兰、美国",
+    "branch": "probability",
+    "wikiTitle": "Mark Kac",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mark_Kac",
+      "https://www.wikidata.org/wiki/Q736380"
+    ],
+    "aliases": [
+      "Kac",
+      "马克·卡茨",
+      "Mark Kac"
+    ],
+    "wikidataId": "Q736380",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q736380"
+  },
+  {
+    "id": "ulam",
+    "kind": "person",
+    "name": "乌拉姆",
+    "nameEn": "Stanislaw Ulam",
+    "born": 1909,
+    "died": 1984,
+    "country": "波兰、美国",
+    "branch": "applied",
+    "wikiTitle": "Stanisław Ulam",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Ulam",
+      "https://www.wikidata.org/wiki/Q234357"
+    ],
+    "aliases": [
+      "Ulam",
+      "乌拉姆",
+      "Stanislaw Ulam",
+      "Stanisław Ulam"
+    ],
+    "wikidataId": "Q234357",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q234357"
+  },
+  {
+    "id": "shannon",
+    "kind": "person",
+    "name": "克劳德·香农",
+    "nameEn": "Claude Shannon",
+    "born": 1916,
+    "died": 2001,
+    "country": "美国",
+    "branch": "applied",
+    "wikiTitle": "Claude Shannon",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "https://www.wikidata.org/wiki/Q92760"
+    ],
+    "aliases": [
+      "Shannon",
+      "克劳德·香农",
+      "Claude Shannon"
+    ],
+    "wikidataId": "Q92760",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q92760"
+  },
+  {
+    "id": "lovelace",
+    "kind": "person",
+    "name": "阿达·洛夫莱斯",
+    "nameEn": "Ada Lovelace",
+    "born": 1815,
+    "died": 1852,
+    "country": "英国",
+    "branch": "applied",
+    "wikiTitle": "Ada Lovelace",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ada_Lovelace",
+      "https://www.wikidata.org/wiki/Q7259"
+    ],
+    "aliases": [
+      "Lovelace",
+      "阿达·洛夫莱斯",
+      "Ada Lovelace"
+    ],
+    "wikidataId": "Q7259",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q7259"
+  },
+  {
+    "id": "cartwright",
+    "kind": "person",
+    "name": "玛丽·卡特赖特",
+    "nameEn": "Mary Cartwright",
+    "born": 1900,
+    "died": 1998,
+    "country": "英国",
+    "branch": "analysis",
+    "wikiTitle": "Mary Cartwright",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mary_Cartwright",
+      "https://www.wikidata.org/wiki/Q452158"
+    ],
+    "aliases": [
+      "Cartwright",
+      "玛丽·卡特赖特",
+      "Mary Cartwright"
+    ],
+    "wikidataId": "Q452158",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q452158"
+  },
+  {
+    "id": "maschke",
+    "kind": "person",
+    "name": "海因里希·马施克",
+    "nameEn": "Heinrich Maschke",
+    "born": 1853,
+    "died": 1908,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Heinrich Maschke",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinrich_Maschke",
+      "https://www.wikidata.org/wiki/Q84754"
+    ],
+    "aliases": [
+      "Maschke",
+      "海因里希·马施克",
+      "Heinrich Maschke"
+    ],
+    "wikidataId": "Q84754",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q84754"
+  },
+  {
+    "id": "lindemann",
+    "kind": "person",
+    "name": "林德曼",
+    "nameEn": "Ferdinand von Lindemann",
+    "born": 1852,
+    "died": 1939,
+    "country": "德国",
+    "branch": "number",
+    "wikiTitle": "Ferdinand von Lindemann",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferdinand_von_Lindemann",
+      "https://www.wikidata.org/wiki/Q77203"
+    ],
+    "aliases": [
+      "Lindemann",
+      "林德曼",
+      "Ferdinand von Lindemann"
+    ],
+    "wikidataId": "Q77203",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q77203"
+  },
+  {
+    "id": "weber",
+    "kind": "person",
+    "name": "海因里希·韦伯",
+    "nameEn": "Heinrich Martin Weber",
+    "born": 1842,
+    "died": 1913,
+    "country": "德国",
+    "branch": "algebra",
+    "wikiTitle": "Heinrich Martin Weber",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heinrich_Martin_Weber",
+      "https://www.wikidata.org/wiki/Q77512"
+    ],
+    "aliases": [
+      "Weber",
+      "海因里希·韦伯",
+      "Heinrich Martin Weber"
+    ],
+    "wikidataId": "Q77512",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q77512"
+  },
+  {
+    "id": "ostrowski",
+    "kind": "person",
+    "name": "奥斯特洛夫斯基",
+    "nameEn": "Alexander Ostrowski",
+    "born": 1893,
+    "died": 1986,
+    "country": "乌克兰、瑞士",
+    "branch": "number",
+    "wikiTitle": "Alexander Ostrowski",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexander_Ostrowski",
+      "https://www.wikidata.org/wiki/Q64975"
+    ],
+    "aliases": [
+      "Ostrowski",
+      "奥斯特洛夫斯基",
+      "Alexander Ostrowski"
+    ],
+    "wikidataId": "Q64975",
+    "sourceChecked": "2026-12-08",
+    "qid": "Q64975"
+  }
+]

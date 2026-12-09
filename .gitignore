@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.sites-runtime/
+.wikidata-cache/
+__pycache__/
+*.log
+.DS_Store
+.cache/

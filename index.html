@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07090e" />
+    <meta name="description" content="漫游数学思想的星空：探索 300 位数学家、逾百项核心理论与跨越三个世纪的学术传承。交互式 3D 数学知识图谱。" />
+    <meta property="og:title" content="CONSTELLATIONS · 数学群星" />
+    <meta property="og:description" content="让思想，成为星群。一个关于数学家、理论与学术传承的三维观测站。" />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="dark" />
+    <title>CONSTELLATIONS · 数学群星</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d15'/%3E%3Cg fill='none' stroke='%23c9b58e' stroke-width='1.5'%3E%3Ccircle cx='32' cy='32' r='20'/%3E%3Cellipse cx='32' cy='32' rx='10' ry='26' transform='rotate(42 32 32)'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='3' fill='%23f0e5cd'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <a class="skip-link" href="#search-input">跳至搜索</a>
+
+    <main id="app" aria-label="数学群星交互式知识图谱">
+      <div class="observatory-background" aria-hidden="true"></div>
+      <div id="graph" role="img" aria-label="三维数学家与理论网络；也可通过搜索与详情标签浏览"></div>
+
+      <div class="ambient-geometry" aria-hidden="true">
+        <svg class="poincare-disk" viewBox="0 0 600 600" fill="none">
+          <defs>
+            <clipPath id="disk-clip"><circle cx="300" cy="300" r="246" /></clipPath>
+          </defs>
+          <circle cx="300" cy="300" r="246" />
+          <circle cx="300" cy="300" r="254" class="disk-outer" />
+          <g clip-path="url(#disk-clip)">
+            <circle cx="300" cy="-48" r="246" />
+            <circle cx="300" cy="648" r="246" />
+            <circle cx="-48" cy="300" r="246" />
+            <circle cx="648" cy="300" r="246" />
+            <circle cx="54" cy="54" r="246" />
+            <circle cx="546" cy="54" r="246" />
+            <circle cx="54" cy="546" r="246" />
+            <circle cx="546" cy="546" r="246" />
+            <circle cx="300" cy="-294" r="540" />
+            <circle cx="300" cy="894" r="540" />
+            <circle cx="-294" cy="300" r="540" />
+            <circle cx="894" cy="300" r="540" />
+            <path d="M54 300h492M300 54v492M126 126l348 348M126 474l348-348" />
+          </g>
+          <g class="disk-ticks">
+            <path d="M300 34v13M300 553v13M34 300h13M553 300h13M112 112l9 9M479 479l9 9M112 488l9-9M479 121l9-9" />
+          </g>
+        </svg>
+        <div class="ambient-equation">ds<sup>2</sup> = <span>4 |dz|<sup>2</sup></span> / (1 − |z|<sup>2</sup>)<sup>2</sup></div>
+      </div>
+      <div class="canvas-vignette" aria-hidden="true"></div>
+
+      <header class="masthead">
+        <a class="brand" href="./" aria-label="数学群星首页">
+          <svg class="brand-mark" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+            <circle cx="26" cy="26" r="17" />
+            <ellipse cx="26" cy="26" rx="10" ry="24" transform="rotate(42 26 26)" />
+            <path d="M4 26h44M26 4v44" class="brand-axis" />
+            <circle cx="26" cy="26" r="2.6" class="brand-center" />
+            <circle cx="40.1" cy="16.4" r="2" class="brand-satellite" />
+          </svg>
+          <span class="brand-copy"><span class="brand-name">CONSTELLATIONS</span><span class="brand-subtitle">数学群星 <span class="brand-divider">/</span> AN ATLAS OF IDEAS</span></span>
+        </a>
+
+        <nav class="view-switcher" aria-label="图谱视图">
+          <button class="view-button is-active" type="button" data-mode="concept" aria-pressed="true">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 2-4 8-6-10Zm0 0-2 9 8 1"/><circle cx="5" cy="5" r="2"/><circle cx="15" cy="7" r="2"/><circle cx="11" cy="15" r="2"/><circle cx="3" cy="14" r="1.4"/></svg>
+            <span>思想星图</span>
+          </button>
+          <button class="view-button" type="button" data-mode="genealogy" aria-pressed="false">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 6v4M4 14v-4h12v4"/><circle cx="10" cy="4" r="2"/><circle cx="4" cy="16" r="2"/><circle cx="16" cy="16" r="2"/></svg>
+            <span>学术谱系</span>
+          </button>
+          <button class="view-button" type="button" data-mode="timeline" aria-pressed="false">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 10h16M5 4v12M10 7v6M15 4v12"/></svg>
+            <span>时间长河</span>
+          </button>
+        </nav>
+
+        <div class="header-actions">
+          <button id="mobile-filters" class="icon-button mobile-filter-button" type="button" aria-label="打开搜索与学科筛选" aria-expanded="false" aria-controls="sidebar">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg>
+          </button>
+          <button id="open-about" class="about-button" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.3"/><path d="M10 9v5M10 5.6v.2"/></svg>
+            <span>关于星图</span>
+          </button>
+        </div>
+      </header>
+
+      <aside id="sidebar" class="explore-panel glass-panel" aria-label="探索与筛选">
+        <div class="panel-eyebrow"><span class="eyebrow-line"></span>EXPLORE THE ATLAS</div>
+        <label class="search-box" for="search-input">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/></svg>
+          <input id="search-input" type="search" placeholder="寻找数学家或理论…" aria-label="搜索数学家或理论，支持中英文" aria-controls="search-results" aria-autocomplete="list" autocomplete="off" spellcheck="false" />
+          <kbd class="search-shortcut">/</kbd>
+        </label>
+        <div id="search-results" class="search-results" role="listbox" aria-label="搜索结果" hidden></div>
+
+        <div class="filter-heading">
+          <span>学科星系</span>
+          <button id="collapse-filters" class="subtle-icon-button" type="button" aria-label="折叠学科筛选" aria-expanded="true" aria-controls="branch-filters">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m6 12 4-4 4 4" /></svg>
+          </button>
+        </div>
+        <div id="branch-filters" class="branch-filters" aria-label="选择数学分支"></div>
+
+        <div id="genealogy-options" class="genealogy-options" hidden>
+          <label><input id="include-influences" type="checkbox" checked /><span>显示学术影响</span></label>
+          <label><input id="include-collaborators" type="checkbox" checked /><span>显示合作关系</span></label>
+        </div>
+
+        <div class="node-key" aria-label="节点形状说明">
+          <span><i class="key-person" aria-hidden="true"></i>数学家</span>
+          <span><i class="key-theory" aria-hidden="true"></i>理论与成果</span>
+        </div>
+        <button id="random-node" class="discovery-button" type="button">
+          <svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="m11 2 2.5 6.5L20 11l-6.5 2.5L11 20l-2.5-6.5L2 11l6.5-2.5L11 2Z"/><path d="m11 7 1.1 2.9L15 11l-2.9 1.1L11 15l-1.1-2.9L7 11l2.9-1.1L11 7Z"/></svg>
+          <span>邂逅一颗星</span><span class="discovery-note">DISCOVER</span>
+        </button>
+      </aside>
+
+      <div class="canvas-heading" aria-live="polite">
+        <span class="canvas-heading-line"></span>
+        <div class="canvas-heading-copy">
+          <div class="canvas-heading-topline"><span id="view-caption">思想星图 <span class="caption-separator">/</span> CONCEPTUAL NETWORK</span><span id="visible-count" class="visible-count"></span></div>
+          <p id="mode-description">数学家与理论之间，思想的联结渐次显现。</p>
+        </div>
+      </div>
+
+      <section class="editorial-caption" aria-label="星图简介">
+        <p class="editorial-kicker">THREE CENTURIES. ONE UNIVERSE.</p>
+        <h1>让思想，<br /><em>成为星群。</em></h1>
+        <p class="editorial-description">循着一次证明、一段传承，<br />发现数学世界隐秘的联系。</p>
+        <div class="atlas-stats" aria-label="图谱数据规模">
+          <div><strong id="count-people">—</strong><span>数学家</span></div>
+          <i aria-hidden="true"></i>
+          <div><strong id="count-theories">—</strong><span>核心理论</span></div>
+          <i aria-hidden="true"></i>
+          <div><strong id="count-links">—</strong><span>思想联结</span></div>
+        </div>
+      </section>
+
+      <div class="graph-controls glass-panel" role="group" aria-label="三维视图控制">
+        <button id="zoom-in" class="icon-button" type="button" aria-label="放大" title="放大"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></button>
+        <button id="zoom-out" class="icon-button" type="button" aria-label="缩小" title="缩小"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+        <span class="control-separator" aria-hidden="true"></span>
+        <button id="reset-camera" class="icon-button" type="button" aria-label="重置视角" title="重置视角"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/><circle cx="12" cy="12" r="3.5"/></svg></button>
+        <button id="toggle-rotation" class="icon-button" type="button" aria-label="开启自动旋转" aria-pressed="false" title="自动旋转"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 10a8 8 0 0 0-13.7-5L3 8m0-5v5h5M4 14a8 8 0 0 0 13.7 5L21 16m0 5v-5h-5"/></svg></button>
+        <button id="toggle-labels" class="icon-button is-active" type="button" aria-label="隐藏节点名称" aria-pressed="true" title="节点名称"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16M12 5v14M8 19h8M4 5v3M20 5v3" /></svg></button>
+      </div>
+
+      <section id="timeline-panel" class="timeline-panel glass-panel" aria-label="年代范围筛选">
+        <div class="timeline-label">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 5v5l3 2"/></svg>
+          <span>时代范围</span>
+        </div>
+        <div class="timeline-range">
+          <div class="range-values"><output id="year-start-label" for="year-min">1700</output><span class="range-caption">出生年份 / 理论年代</span><output id="year-end-label" for="year-max">2000</output></div>
+          <div class="dual-range">
+            <div class="range-track" aria-hidden="true"><div id="range-selected"></div></div>
+            <input id="year-min" type="range" min="1700" max="2000" step="1" value="1700" aria-label="起始年代" />
+            <input id="year-max" type="range" min="1700" max="2000" step="1" value="2000" aria-label="结束年代" />
+          </div>
+          <div class="range-ticks" aria-hidden="true"><span>1700</span><span>1800</span><span>1900</span><span>2000</span></div>
+        </div>
+        <button id="reset-filters" class="reset-filter-button" type="button" title="重置年代与学科筛选">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M16.5 9a6.6 6.6 0 1 1-2-4.2L17 7M17 3v4h-4" /></svg><span>重置</span>
+        </button>
+      </section>
+
+      <footer class="canvas-footer">
+        <span class="footer-coordinate">MATHEMATICS, CONNECTED.</span>
+        <p class="gesture-guide"><span>拖动旋转</span><i>·</i><span>滚轮缩放</span><i>·</i><span>右键平移</span><i>·</i><span>点击探索</span></p>
+        <span class="footer-edition">EST. 1707 — PRESENT</span>
+      </footer>
+
+      <aside id="detail-panel" class="detail-panel glass-panel" aria-label="节点详情" hidden>
+        <div class="detail-topbar"><span>THE OBSERVATION ROOM</span><button id="close-detail" class="icon-button" type="button" aria-label="关闭详情"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+        <div id="detail-content" class="detail-content"></div>
+        <div class="detail-footer"><span class="detail-footer-mark">✧</span><span>每一次联结，都是思想的延伸</span></div>
+      </aside>
+
+      <div id="node-tooltip" class="node-tooltip" role="tooltip" hidden></div>
+      <div id="empty-state" class="empty-state glass-panel" role="status" hidden></div>
+      <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+      <div id="loading-screen" class="loading-screen" role="status" aria-live="polite">
+        <div class="loading-orbit" aria-hidden="true"><span></span><span></span><i></i></div>
+        <span class="loading-wordmark">CONSTELLATIONS</span>
+        <p id="loading-status">正在点亮数学的星空…</p>
+      </div>
+    </main>
+
+    <dialog id="about-dialog" class="about-dialog glass-panel" aria-labelledby="about-title">
+      <div class="about-header"><span class="panel-eyebrow">ABOUT THE ATLAS</span><button id="close-about" class="icon-button" type="button" aria-label="关闭关于星图"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+      <h2 id="about-title">在思想之间，<br /><em>看见星光。</em></h2>
+      <div id="about-content" class="about-content"></div>
+    </dialog>
+
+    <noscript><div class="noscript-message">数学群星需要启用 JavaScript。启用后即可探索数学家、核心理论与学术谱系。</div></noscript>
+    <script type="module" src="/src/app.ts"></script>
+  </body>
+</html>

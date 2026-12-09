@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-08T14:25:50.450Z",
+  "people": 300,
+  "theories": 132,
+  "links": 1093,
+  "relationsByType": {
+    "advisor": 126,
+    "influence": 32,
+    "collaborator": 40,
+    "contribution": 712,
+    "theory-link": 183
+  },
+  "wikidataPeople": 300,
+  "verifiedWikidataEdges": 194,
+  "components": [
+    432
+  ],
+  "conceptualComponents": [
+    432
+  ],
+  "isolates": [],
+  "formulas": 132,
+  "errors": [],
+  "warnings": []
+}
