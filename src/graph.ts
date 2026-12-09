@@ -5,6 +5,7 @@ import { branchById, branches, endpointId } from './catalog.js';
 import type { AtlasNode, AtlasLink, Relation, ViewMode, BranchId } from './types';
 
 type Vec = { x: number; y: number; z: number };
+type CameraFlight = { start:number; duration:number; from:Vec; to:Vec; fromTarget:Vec; target:Vec; anchor?: {node:AtlasNode; origin:Vec} };
 type Visual = { group: THREE.Group; body: THREE.Mesh; halo: THREE.Sprite; label?: HTMLSpanElement; radius: number };
 type LabelBox = { left: number; right: number; top: number; bottom: number };
 type Orbit = { target: THREE.Vector3; autoRotate: boolean; autoRotateSpeed: number; enableDamping: boolean; dampingFactor: number; minDistance: number; maxDistance: number; addEventListener: (event: string, callback: () => void) => void; };
@@ -53,7 +54,7 @@ export class Observatory {
   private timelineGroup=new THREE.Group();
   private animation=0;
   private needsHighlight=false;
-  private fly: { start:number; duration:number; from:Vec; to:Vec; fromTarget:Vec; target:Vec }|null=null;
+  private fly: CameraFlight|null=null;
   private resizeObserver: ResizeObserver;
   private bloom: UnrealBloomPass;
   private labelLayer: HTMLElement;
@@ -111,10 +112,13 @@ export class Observatory {
     for (const branch of branches) { const label=document.createElement('div');label.className='cluster-label';label.style.setProperty('--cluster-color',branch.color);label.innerHTML=`<span>${branch.nameEn}</span><small>${branch.name}</small>`;this.labelLayer.append(label);this.clusterLabels.set(branch.id as BranchId,label); }
     this.resizeObserver=new ResizeObserver(()=>{
       const {clientWidth:width,clientHeight:height}=element;
+      if(!width||!height)return;
+      const resized=this.graph.width()!==width||this.graph.height()!==height;
       const ratio=Math.min(devicePixelRatio,width<700?1.3:1.7,Math.sqrt(3400000/(width*height)));
       renderer.setPixelRatio(ratio);
       composer.setPixelRatio(ratio);
       this.graph.width(width).height(height);
+      if(resized&&this.selected)this.focusCamera(this.nodeMap.get(this.selected)!);
     });
     this.resizeObserver.observe(element);
     document.addEventListener('visibilitychange',()=>{if(document.hidden)this.graph.pauseAnimation();else this.graph.resumeAnimation();});
@@ -240,6 +244,10 @@ export class Observatory {
   focus(id:string) {
     const n=this.nodeMap.get(id);if(!n)return;
     this.selected=id;this.hovered=null;this.highlight();this.setRotation(false);
+    this.focusCamera(n);
+  }
+
+  private focusCamera(node:AtlasNode){
     const camera=this.graph.camera() as THREE.PerspectiveCamera;
     const distance=340;
     const {clientWidth:width,clientHeight:height}=this.element;
@@ -248,10 +256,11 @@ export class Observatory {
     const desiredX=!compact&&drawer?.width?(Math.min(width>900?280:20,drawer.left/2)+drawer.left)/2:width/2;
     const desiredY=compact&&drawer?.height?Math.max(150,(drawer.top+150)/2):height/2;
     const unitsPerPixel=2*distance*Math.tan(THREE.MathUtils.degToRad(camera.fov/2))/height;
-    const target=new THREE.Vector3(n.x||0,n.y||0,n.z||0);
+    const origin={x:node.x||0,y:node.y||0,z:node.z||0};
+    const target=new THREE.Vector3(origin.x,origin.y,origin.z);
     target.add(new THREE.Vector3(width/2-desiredX,desiredY-height/2,0).multiplyScalar(unitsPerPixel).applyQuaternion(camera.quaternion));
     const to=new THREE.Vector3(0,0,distance).applyQuaternion(camera.quaternion).add(target);
-    this.flyTo(to,target,1150);
+    this.flyTo(to,target,1150,{node,origin});
   }
 
   clearSelection(){this.selected=null;this.hovered=null;this.highlight();}
@@ -262,7 +271,7 @@ export class Observatory {
   getVisibleIds(){return this.visibleNodes.map(n=>n.id);}
   project(id:string){const n=this.nodeMap.get(id);return n?this.graph.graph2ScreenCoords(n.x||0,n.y||0,n.z||0):null;}
 
-  private flyTo(to:Vec,target:Vec,duration:number){const t=(this.graph.controls() as Orbit).target;this.fly={start:performance.now(),duration:this.reducedMotion?0:duration,from:{...this.graph.cameraPosition()},to,fromTarget:{x:t.x,y:t.y,z:t.z},target};}
+  private flyTo(to:Vec,target:Vec,duration:number,anchor?:CameraFlight['anchor']){const t=(this.graph.controls() as Orbit).target;this.fly={start:performance.now(),duration:this.reducedMotion?0:duration,from:{...this.graph.cameraPosition()},to,fromTarget:{x:t.x,y:t.y,z:t.z},target,anchor};}
 
   private addEnvironment() {
     const rnd=random(37),points=new Float32Array(2200*3);
@@ -280,7 +289,23 @@ export class Observatory {
     this.animation=requestAnimationFrame(this.tick);
     if(document.hidden)return;
     if(this.needsHighlight){this.needsHighlight=false;this.highlight();}
-    if(this.fly){const elapsed=this.fly.duration?(performance.now()-this.fly.start)/this.fly.duration:1;const p=ease(Math.min(1,elapsed));this.graph.cameraPosition(mix(this.fly.from,this.fly.to,p),mix(this.fly.fromTarget,this.fly.target,p),0);if(elapsed>=1)this.fly=null;}
+    if(this.fly){
+      const flight=this.fly;
+      const elapsed=flight.duration?(performance.now()-flight.start)/flight.duration:1;
+      const progress=ease(Math.min(1,elapsed));
+      const position=mix(flight.from,flight.to,progress);
+      const target=mix(flight.fromTarget,flight.target,progress);
+      if(flight.anchor){
+        const {node,origin}=flight.anchor;
+        const dx=((node.x??origin.x)-origin.x)*progress;
+        const dy=((node.y??origin.y)-origin.y)*progress;
+        const dz=((node.z??origin.z)-origin.z)*progress;
+        position.x+=dx;position.y+=dy;position.z+=dz;
+        target.x+=dx;target.y+=dy;target.z+=dz;
+      }
+      this.graph.cameraPosition(position,target,0);
+      if(elapsed>=1)this.fly=null;
+    }
     const active=this.hovered||this.selected;
     const focused=active?this.nodeMap.get(active):undefined;
     if(focused){
